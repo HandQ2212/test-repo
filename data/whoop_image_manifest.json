@@ -700,5 +700,364 @@
     "png_matches_current_svg": false,
     "png_sha256": null,
     "sha256": null
+  },
+  "WHOOP-ART-30": {
+    "id": "WHOOP-ART-30",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S01",
+      "S04",
+      "S60",
+      "S61"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-31": {
+    "id": "WHOOP-ART-31",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S01",
+      "S02",
+      "S58",
+      "S63"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-32": {
+    "id": "WHOOP-ART-32",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S01",
+      "S02",
+      "S40",
+      "S60"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-33": {
+    "id": "WHOOP-ART-33",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S06",
+      "S07",
+      "S58",
+      "S59"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-34": {
+    "id": "WHOOP-ART-34",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S06",
+      "S07",
+      "S58",
+      "S63"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-35": {
+    "id": "WHOOP-ART-35",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S06",
+      "S07",
+      "S58",
+      "S63"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-36": {
+    "id": "WHOOP-ART-36",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S06",
+      "S07",
+      "S58",
+      "S59",
+      "S63"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-37": {
+    "id": "WHOOP-ART-37",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S06",
+      "S07",
+      "S58",
+      "S59"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-38": {
+    "id": "WHOOP-ART-38",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S07",
+      "S59",
+      "S48",
+      "S83"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-39": {
+    "id": "WHOOP-ART-39",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S59",
+      "S58",
+      "S06",
+      "S48"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-40": {
+    "id": "WHOOP-ART-40",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S61",
+      "S67",
+      "S12",
+      "S73"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-41": {
+    "id": "WHOOP-ART-41",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S89",
+      "S12",
+      "S27",
+      "S61"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-42": {
+    "id": "WHOOP-ART-42",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S61",
+      "S12",
+      "S67",
+      "S59"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-43": {
+    "id": "WHOOP-ART-43",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S14",
+      "S68",
+      "S13",
+      "S69"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-44": {
+    "id": "WHOOP-ART-44",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S85",
+      "S68",
+      "S74",
+      "S04",
+      "S36"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-45": {
+    "id": "WHOOP-ART-45",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S15",
+      "S17",
+      "S18",
+      "S70",
+      "S71",
+      "S84"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-46": {
+    "id": "WHOOP-ART-46",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S22",
+      "S73",
+      "S74",
+      "S72"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-47": {
+    "id": "WHOOP-ART-47",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S86",
+      "S87",
+      "S73",
+      "S74"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-48": {
+    "id": "WHOOP-ART-48",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S20",
+      "S25",
+      "S67",
+      "S75"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-49": {
+    "id": "WHOOP-ART-49",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S20",
+      "S24",
+      "S47",
+      "S72",
+      "S74",
+      "S85"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-50": {
+    "id": "WHOOP-ART-50",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S20",
+      "S67",
+      "S75",
+      "S77"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
+  },
+  "WHOOP-ART-51": {
+    "id": "WHOOP-ART-51",
+    "active": false,
+    "file": null,
+    "sha256": null,
+    "source_ids": [
+      "S47",
+      "S72",
+      "S73",
+      "S74",
+      "S88"
+    ],
+    "third_party_pixels": false,
+    "is_measured_data": false,
+    "png_matches_current_svg": false,
+    "png_path": null
   }
 }

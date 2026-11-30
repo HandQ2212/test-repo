@@ -9,7 +9,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Cách tính điểm tải vận động Strain"
   },
   {
     "id": "S02",
@@ -21,7 +22,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Phân biệt tải trong ngày và tải từng hoạt động"
   },
   {
     "id": "S03",
@@ -33,7 +35,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Hướng dẫn về dữ liệu bước chân"
   },
   {
     "id": "S04",
@@ -45,7 +48,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Khuyến nghị vận động thể lực của WHO"
   },
   {
     "id": "S05",
@@ -64,7 +68,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/40883040/",
       "doi": "10.1016/S2468-2667(25)00199-9",
       "note": "PubMed xác nhận có đính chính nhưng không có abstract; chưa đối chiếu được toàn văn đính chính. Bản thảo không sử dụng phần trăm giảm nguy cơ hoặc ngưỡng kê đơn từ nghiên cứu này."
-    }
+    },
+    "display_label": "Tổng quan nghiên cứu về số bước và sức khỏe, năm 2025"
   },
   {
     "id": "S06",
@@ -76,7 +81,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Giải thích các vùng nhịp tim"
   },
   {
     "id": "S07",
@@ -88,7 +94,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Cách đặt nhịp tim tối đa và vùng nhịp tim"
   },
   {
     "id": "S08",
@@ -100,7 +107,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Phương pháp ước tính năng lượng tiêu hao"
   },
   {
     "id": "S09",
@@ -112,7 +120,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Giải thích năng lượng ăn vào và tiêu hao"
   },
   {
     "id": "S10",
@@ -125,7 +134,8 @@
     "checked_on": "2026-10-26",
     "doi": "10.3390/jpm7020003",
     "pmid": "28538708",
-    "bibliographic_citation": "Shcherbina A, Mattsson CM, Waggott D, et al. J Pers Med. 2017;7(2):3."
+    "bibliographic_citation": "Shcherbina A, Mattsson CM, Waggott D, et al. J Pers Med. 2017;7(2):3.",
+    "display_label": "Nghiên cứu năm 2017 về sai số nhịp tim và năng lượng trên thiết bị đeo"
   },
   {
     "id": "S11",
@@ -137,7 +147,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Thang điểm và màu phục hồi trong hệ thống tham khảo"
   },
   {
     "id": "S12",
@@ -149,7 +160,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Hướng dẫn về Recovery và dữ liệu ngủ trong hệ thống tham khảo"
   },
   {
     "id": "S13",
@@ -161,7 +173,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Cách đọc HRV theo mức nền cá nhân"
   },
   {
     "id": "S14",
@@ -174,7 +187,8 @@
     "checked_on": "2026-10-26",
     "doi": "",
     "pmid": "8598068",
-    "bibliographic_citation": "Task Force of the ESC and NASPE. Circulation. 1996;93(5):1043–1065."
+    "bibliographic_citation": "Task Force of the ESC and NASPE. Circulation. 1996;93(5):1043–1065.",
+    "display_label": "Khuyến nghị chuyên môn về phép đo HRV"
   },
   {
     "id": "S15",
@@ -186,7 +200,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Phương pháp ước tính nhịp thở khi ngủ"
   },
   {
     "id": "S16",
@@ -198,7 +213,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "MedlinePlus: các dấu hiệu sinh tồn"
   },
   {
     "id": "S17",
@@ -210,7 +226,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Đọc thay đổi nhịp thở so với mức nền"
   },
   {
     "id": "S18",
@@ -222,7 +239,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "MedlinePlus: thở nhanh và nông"
   },
   {
     "id": "S19",
@@ -234,7 +252,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Phân biệt các chỉ số giấc ngủ"
   },
   {
     "id": "S20",
@@ -246,7 +265,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "NINDS: kiến thức về giấc ngủ và các giai đoạn ngủ"
   },
   {
     "id": "S21",
@@ -259,7 +279,8 @@
     "checked_on": "2026-10-26",
     "doi": "10.1080/02640414.2020.1797448",
     "pmid": "32713257",
-    "bibliographic_citation": "Miller DJ, Lastella M, Scanlan AT, et al. J Sports Sci. 2020;38(22):2631–2636."
+    "bibliographic_citation": "Miller DJ, Lastella M, Scanlan AT, et al. J Sports Sci. 2020;38(22):2631–2636.",
+    "display_label": "Nghiên cứu năm 2020 đối chiếu một thiết bị đeo với đa ký giấc ngủ"
   },
   {
     "id": "S22",
@@ -271,7 +292,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Tính đều đặn của lịch ngủ"
   },
   {
     "id": "S23",
@@ -283,7 +305,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Giải thích chỉ số nợ ngủ"
   },
   {
     "id": "S24",
@@ -295,7 +318,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "NHLBI: thiếu ngủ và ảnh hưởng sức khỏe"
   },
   {
     "id": "S25",
@@ -307,7 +331,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Định nghĩa nhóm thời gian ngủ sâu và REM trong sản phẩm tham khảo"
   },
   {
     "id": "S26",
@@ -319,7 +344,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Nguồn dữ liệu cân nặng và thành phần cơ thể"
   },
   {
     "id": "S27",
@@ -331,7 +357,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "NIDDK: thay đổi thói quen để chăm sóc sức khỏe"
   },
   {
     "id": "S28",
@@ -344,7 +371,8 @@
     "checked_on": "2026-10-26",
     "doi": "10.7326/0003-4819-153-7-201010050-00006",
     "pmid": "20921542",
-    "bibliographic_citation": "Nedeltcheva AV, Kilkus JM, Imperial J, Schoeller DA, Penev PD. Ann Intern Med. 2010;153(7):435–441."
+    "bibliographic_citation": "Nedeltcheva AV, Kilkus JM, Imperial J, Schoeller DA, Penev PD. Ann Intern Med. 2010;153(7):435–441.",
+    "display_label": "Thử nghiệm năm 2010 về ngủ và thành phần khối lượng giảm"
   },
   {
     "id": "S29",
@@ -356,7 +384,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Giải thích carbohydrate, protein và chất béo"
   },
   {
     "id": "S30",
@@ -368,7 +397,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "NIH: dinh dưỡng và thực phẩm bổ sung trong vận động"
   },
   {
     "id": "S31",
@@ -380,7 +410,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Nguyên lý điểm stress sinh lý"
   },
   {
     "id": "S32",
@@ -392,7 +423,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Phân biệt điểm stress và thời gian trong vùng"
   },
   {
     "id": "S33",
@@ -404,7 +436,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Stress và giấc ngủ trong tài liệu tham khảo"
   },
   {
     "id": "S34",
@@ -416,7 +449,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "NIMH: stress, lo âu và khi nào nên tìm hỗ trợ"
   },
   {
     "id": "S35",
@@ -428,7 +462,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Các hướng quản lý stress trong sinh hoạt"
   },
   {
     "id": "S36",
@@ -441,7 +476,8 @@
     "checked_on": "2026-10-26",
     "doi": "10.1016/j.xcrm.2022.100895",
     "pmid": "36630953",
-    "bibliographic_citation": "Balban MY, Neri E, Kogon MM, et al. Cell Rep Med. 2023;4(1):100895."
+    "bibliographic_citation": "Balban MY, Neri E, Kogon MM, et al. Cell Rep Med. 2023;4(1):100895.",
+    "display_label": "Thử nghiệm về bài thở có cấu trúc và trạng thái cảm xúc"
   },
   {
     "id": "S37",
@@ -453,7 +489,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Các thành phần của nhu cầu ngủ và công cụ lập kế hoạch"
   },
   {
     "id": "S38",
@@ -465,7 +502,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Bảng theo dõi sức khỏe và báo cáo của hệ thống tham khảo"
   },
   {
     "id": "S39",
@@ -477,7 +515,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "FDA: máy đo oxy ngoại vi và giới hạn sử dụng"
   },
   {
     "id": "S40",
@@ -489,7 +528,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Các cách ước tính tải tim mạch và tải cơ"
   },
   {
     "id": "S41",
@@ -501,7 +541,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Tuổi mô hình và Pace of Aging trong hệ thống tham khảo"
   },
   {
     "id": "S42",
@@ -513,7 +554,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Hướng dẫn và giới hạn ECG của thiết bị trong nguồn"
   },
   {
     "id": "S43",
@@ -525,7 +567,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Hướng dẫn thông báo nhịp tim không đều của thiết bị trong nguồn"
   },
   {
     "id": "S44",
@@ -537,7 +580,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Khả dụng tính năng theo khu vực của sản phẩm tham khảo"
   },
   {
     "id": "S45",
@@ -549,7 +593,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Điều kiện và giới hạn tính năng ước tính huyết áp tham khảo"
   },
   {
     "id": "S46",
@@ -561,7 +606,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "AHA: theo dõi huyết áp tại nhà bằng máy đo vòng bít"
   },
   {
     "id": "S47",
@@ -573,7 +619,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "NHLBI: điều trị mất ngủ và CBT-I"
   },
   {
     "id": "S48",
@@ -585,7 +632,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Cách đeo và những yếu tố ảnh hưởng chất lượng tín hiệu"
   },
   {
     "id": "S49",
@@ -597,7 +645,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Thời gian ngủ, lần thức và cách xử lý ngủ trưa trong hệ thống tham khảo"
   },
   {
     "id": "S50",
@@ -609,7 +658,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Danh sách hoạt động được tính tải cơ và thời gian sức mạnh trong nguồn"
   },
   {
     "id": "S51",
@@ -621,7 +671,8 @@
     "verification_method": "search_index",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Điều kiện và giới hạn của ước tính VO₂ max trong nguồn"
   },
   {
     "id": "S52",
@@ -633,7 +684,8 @@
     "verification_method": "direct_pdf",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Hồ sơ FDA K243236: chức năng ECG của thiết bị tham chiếu"
   },
   {
     "id": "S53",
@@ -645,7 +697,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Thư cảnh báo FDA năm 2025 về sản phẩm ước tính huyết áp tham chiếu"
   },
   {
     "id": "S54",
@@ -657,7 +710,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Thư FDA tháng 6/2026 về sản phẩm ước tính huyết áp đã sửa đổi"
   },
   {
     "id": "S55",
@@ -669,7 +723,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Báo cáo của nhà sản xuất về ước tính huyết áp và hiệu chuẩn"
   },
   {
     "id": "S56",
@@ -681,7 +736,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "NHLBI: đánh giá và chẩn đoán ngưng thở khi ngủ"
   },
   {
     "id": "S57",
@@ -693,7 +749,8 @@
     "verification_method": "direct_page",
     "checked_on": "2026-10-26",
     "doi": "",
-    "pmid": ""
+    "pmid": "",
+    "display_label": "Thông tin mục đích sử dụng và cảm biến của tính năng thông báo nhịp"
   },
   {
     "id": "S58",
@@ -1026,5 +1083,99 @@
     "doi": "",
     "pmid": "",
     "display_label": "AHA: xử trí huyết áp rất cao"
+  },
+  {
+    "id": "S83",
+    "title": "Age-predicted maximal heart rate revisited",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11153730/",
+    "publisher": "Tanaka et al.; Journal of the American College of Cardiology",
+    "kind": "primary_study",
+    "supports": "Phương trình ước tính HRmax theo tuổi (208 − 0,7 × tuổi) và độ phân tán đáng kể giữa từng cá nhân.",
+    "verification_method": "direct_page",
+    "checked_on": "2026-11-30",
+    "doi": "10.1016/s0735-1097(00)01054-8",
+    "pmid": "11153730",
+    "bibliographic_citation": "Tanaka H, Monahan KD, Seals DR. J Am Coll Cardiol. 2001;37(1):153–156.",
+    "display_label": "Nghiên cứu công thức ước tính nhịp tim tối đa theo tuổi"
+  },
+  {
+    "id": "S84",
+    "title": "Analyzing changes in respiratory rate to predict the risk of COVID-19 infection",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33301493/",
+    "publisher": "Miller et al.; PLoS ONE",
+    "kind": "primary_study",
+    "supports": "Nhịp thở khi ngủ thường ổn định ở người khỏe mạnh và có thể tăng khi có nhiễm trùng hô hấp; theo dõi xu hướng không thay thế xét nghiệm hay chẩn đoán y khoa.",
+    "verification_method": "direct_page",
+    "checked_on": "2026-11-30",
+    "doi": "10.1371/journal.pone.0243693",
+    "pmid": "33301493",
+    "bibliographic_citation": "Miller DJ, Capodilupo JV, Lastella M, et al. PLoS One. 2020;15(12):e0243693.",
+    "display_label": "Nghiên cứu xu hướng nhịp thở qua đêm khi nhiễm trùng hô hấp"
+  },
+  {
+    "id": "S85",
+    "title": "Acute Effect of Alcohol Intake on Cardiovascular Autonomic Regulation During the First Hours of Sleep in a Large Real-World Sample of Finnish Employees: Observational Study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29549064/",
+    "publisher": "Pietilä et al.; JMIR Mental Health",
+    "kind": "primary_study",
+    "supports": "Nghiên cứu quan sát ghi nhận rượu bia trước khi ngủ liên quan đến giảm HRV và tăng nhịp tim nghỉ trong những giờ ngủ đầu theo mức sử dụng.",
+    "verification_method": "direct_page",
+    "checked_on": "2026-11-30",
+    "doi": "10.2196/mental.9519",
+    "pmid": "29549064",
+    "bibliographic_citation": "Pietilä J, Helander E, Korhonen I, et al. JMIR Ment Health. 2018;5(1):e23.",
+    "display_label": "Nghiên cứu ảnh hưởng của rượu bia lên HRV và nhịp tim khi ngủ"
+  },
+  {
+    "id": "S86",
+    "title": "Circadian Rhythms",
+    "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms",
+    "publisher": "NIGMS / NIH",
+    "kind": "public_health",
+    "supports": "Định nghĩa nhịp sinh học 24 giờ, vai trò nhân trên chéo thị (SCN), ánh sáng và hormone như melatonin trong điều hòa ngủ–thức.",
+    "verification_method": "direct_page",
+    "checked_on": "2026-11-30",
+    "doi": "",
+    "pmid": "",
+    "display_label": "NIGMS / NIH: kiến thức cơ bản về nhịp sinh học"
+  },
+  {
+    "id": "S87",
+    "title": "Circadian Rhythm Disorders",
+    "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders",
+    "publisher": "NHLBI / NIH",
+    "kind": "medical_reference",
+    "supports": "Rối loạn nhịp sinh học khi đồng hồ sinh học lệch với lịch sinh hoạt (làm ca, lệch múi giờ) và khi nào cần đánh giá y tế.",
+    "verification_method": "direct_page",
+    "checked_on": "2026-11-30",
+    "doi": "",
+    "pmid": "",
+    "display_label": "NHLBI: rối loạn nhịp sinh học và ảnh hưởng sức khỏe"
+  },
+  {
+    "id": "S88",
+    "title": "About Sleep",
+    "url": "https://www.cdc.gov/sleep/about/index.html",
+    "publisher": "CDC",
+    "kind": "public_health",
+    "supports": "Vai trò của giấc ngủ đủ và đều đặn đối với phục hồi, chú ý ban ngày và thói quen vệ sinh giấc ngủ.",
+    "verification_method": "direct_page",
+    "checked_on": "2026-11-30",
+    "doi": "",
+    "pmid": "",
+    "display_label": "CDC: tổng quan về giấc ngủ và thói quen ngủ lành mạnh"
+  },
+  {
+    "id": "S89",
+    "title": "WHOOP Journal Overview",
+    "url": "https://support.whoop.com/s/article/WHOOP-Journal-Overview?language=en_US",
+    "publisher": "WHOOP Support",
+    "kind": "product",
+    "supports": "Cách ghi nhận hành vi hằng ngày trong nhật ký thói quen để đối chiếu mối liên hệ thống kê với giấc ngủ và phục hồi; tương quan không chứng minh nhân quả.",
+    "verification_method": "direct_page",
+    "checked_on": "2026-11-30",
+    "doi": "",
+    "pmid": "",
+    "display_label": "Tài liệu hệ thống tham khảo về nhật ký thói quen hằng ngày"
   }
 ]

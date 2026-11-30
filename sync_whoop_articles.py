@@ -158,6 +158,13 @@ CARD_LABELS = [
     'Theo dõi stress', 'Stress và giấc ngủ', 'Dấu hiệu stress', 'Quản lý stress',
     'Nhu cầu và tính liên tục của giấc ngủ', 'Các chỉ số sức khỏe',
     'Nhật ký tập sức mạnh', 'Tuổi sinh học', 'Điện tâm đồ và nhịp tim', 'Huyết áp',
+    'Hiểu tải tập toàn diện', 'Khái niệm tải tập', 'Cách tính tải tập',
+    'Vùng nhịp tim 1', 'Vùng nhịp tim 2', 'Vùng nhịp tim 3', 'Vùng nhịp tim 4',
+    'Vùng nhịp tim 5', 'Khái niệm nhịp tim tối đa', 'Nhịp tim trung bình',
+    'Phục hồi và lối sống', 'Nhật ký thói quen hằng ngày', 'Khái niệm phục hồi',
+    'Khái niệm HRV', 'Thói quen hỗ trợ HRV', 'Nhịp thở khi nhiễm trùng',
+    'Tính nhất quán giấc ngủ', 'Nhịp sinh học', 'Khái niệm ngủ phục hồi',
+    'Hỗ trợ ngủ sâu và REM', 'Giấc ngủ REM', 'Ba bước cải thiện giấc ngủ',
 ]
 
 
@@ -264,6 +271,117 @@ def import_research(research):
     return records
 
 
+def sync_video_articles():
+    from data.video_articles_catalog import NEW_SOURCES, VIDEO_ARTICLES
+    records = read(BASE/'data/whoop_article_records.json')[:29]
+    assert len(records) == 29
+    sources_list = read(BASE/'data/whoop_sources.json')
+    sources = {s['id']: s for s in sources_list}
+    labels_path = BASE.parent / 'WHOOP_Content_Research' / 'public_source_labels.json'
+    source_labels = read(labels_path) if labels_path.exists() else {}
+    for s in NEW_SOURCES:
+        sources[s['id']] = deepcopy(s)
+    for sid, s in sources.items():
+        if s.get('display_label'):
+            source_labels[sid] = s['display_label']
+        elif sid in source_labels:
+            s['display_label'] = source_labels[sid]
+    legacy = {a['id']: a for a in read(BASE/'articles.json') if not a['id'].startswith(PREFIX)}
+    assert len(legacy) == 83
+    reviewed_images = read(BASE/'data/whoop_image_manifest.json')
+    if isinstance(reviewed_images, list):
+        reviewed_images = {x['id']: x for x in reviewed_images}
+
+    for item in VIDEO_ARTICLES:
+        n = item['n']
+        aid = f'{PREFIX}{n:02d}'
+        ref_list = []
+        for sid in item['sources']:
+            s = sources[sid]
+            ref_list.append(dict(
+                id='whoop_' + sid, title=s['title'], url=s['url'], kind=s['kind'],
+                display_label_vi=source_labels[sid],
+                support_vi=s['supports'], support_en=s['supports'],
+                checked_date=s['checked_on'], verification_method=s['verification_method'],
+                publisher=s['publisher'], pmid=s.get('pmid', ''), doi=s.get('doi', '')
+            ))
+        body = cite(item['body'], sources)
+        body += '\n\n## Nguồn tham khảo và phạm vi hỗ trợ\n\n'
+        for sid in item['sources']:
+            s = sources[sid]
+            bibliography = s.get('bibliographic_citation', '')
+            ids = (' PMID ' + s['pmid'] + '.') if s.get('pmid') else ''
+            ids += (' DOI ' + s['doi'] + '.') if s.get('doi') else ''
+            scope = re.sub('WHOOP', 'thiết bị trong nguồn', s['supports'], flags=re.I)
+            body += f'- **{sid}** — {bibliography} [{source_labels[sid]}]({s["url"]}).{ids} Phạm vi tài liệu: {scope}\n'
+            if s.get('related_correction'):
+                r = s['related_correction']
+                body += f'  Có [đính chính liên quan]({r["url"]}); chưa đối chiếu được toàn văn đính chính.\n'
+        body += ('\n> Bài biên soạn độc lập bởi Pulse & Vitality. Nội dung biên soạn ngày 30/11/2026; '
+                 'nguồn đối chiếu 2026-11-30. Liên kết được đặt tên theo chủ đề; tên tài liệu gốc và đơn vị phát hành có trên trang nguồn.\n')
+
+        source_art, role = item['hero_ref']
+        hero = deepcopy(next(x for x in legacy[source_art]['image_attributions'] if x['role'] == role))
+        hero.update(
+            article_id=aid, role='hero',
+            caption_vi=item['hero_caption_vi'], caption_en=item['hero_caption_en'],
+            alt_vi=item['hero_caption_vi'], alt_en=item['hero_caption_en']
+        )
+        if hero['asset'].lower().endswith(('.jpg', '.jpeg')):
+            hero['fit'] = 'cover'
+        else:
+            hero['fit'] = 'contain'
+
+        category = item['category']
+        limitation = 'Điểm số và ước tính của thiết bị cần được đọc đúng bối cảnh; bài viết không xác nhận khả năng chẩn đoán hoặc điều trị.'
+        en_body = '> **Vietnamese edition:** This article is currently available in Vietnamese. The English heading is an editorial title, not a full English translation.\n\n' + body
+        records.append(dict(
+            id=aid, type='Learn more', category=category, sub_topic=item['sub_topic'],
+            gender='All', screen=category + ' Screen', metric=item['metric'],
+            trigger='Educational reading on wearable metrics',
+            title=item['title_en'], title_vi=item['title_vi'],
+            description='Vietnamese edition: ' + item['title_en'] + '.',
+            description_vi=item['summary_vi'],
+            content=en_body, content_vi=body,
+            takeaway='Vietnamese edition. ' + item['title_en'] + '.',
+            takeaway_vi=item['takeaway_vi'],
+            reading_time=item['read_time'], reading_time_vi=item['read_time'],
+            thumbnail=hero.get('asset', ''), hero_image=hero.get('asset', ''),
+            hero_image_fit=hero.get('fit', 'cover'),
+            hero_image_source_url=hero.get('source_page', ''),
+            hero_caption=hero.get('caption_en', ''), hero_caption_vi=hero.get('caption_vi', ''),
+            inline_image='', inline_image_source_url='', inline_caption='', inline_caption_vi='',
+            source_name=source_labels[item['sources'][0]], source_url=ref_list[0]['url'],
+            references=ref_list, source_checked_date='2026-11-30', published_on='2026-11-30',
+            editorial_review_status='Independent Vietnamese rewrite; sources and limitations checked',
+            clinical_review_status='Not recorded', available_languages=['vi'], content_language='vi',
+            evidence_limitations_vi=limitation,
+            evidence_limitations_en='Device estimates require context. This Vietnamese education article does not establish diagnostic or treatment capability.',
+            image_attributions=[hero],
+            image_provenance='Selected licensed illustration only where useful; text-card diagrams replaced with prose and tables.',
+            image_review_status='Subject-specific media retained with credits; no decorative text-card diagrams',
+            independent_rewrite=True, collection='App Health Education', research_content_id=aid,
+            reader_revision=5, reader_revision_date='2026-11-30',
+            visual_policy='prose_first_no_text_card_diagram',
+            research_body_sha256=sha256(item['body'].encode()).hexdigest(),
+            original_whoop_card_title=item['original_title'],
+            original_whoop_source_match='Chuyển từ thẻ Video sang Articles; biên soạn độc lập theo chủ đề với nguồn đã đối chiếu',
+            public_url=f'{LIVE}/posts/{aid}.html?lang=vi',
+            deep_review_round=2,
+        ))
+        reviewed_images[aid] = {
+            'id': aid, 'active': False, 'file': None, 'sha256': None,
+            'source_ids': item['sources'], 'third_party_pixels': False,
+            'is_measured_data': False, 'png_matches_current_svg': False, 'png_path': None,
+        }
+
+    ordered_sources = [sources[k] for k in sorted(sources.keys(), key=lambda x: int(x[1:]))]
+    save(BASE/'data/whoop_article_records.json', records)
+    save(BASE/'data/whoop_sources.json', ordered_sources)
+    save(BASE/'data/whoop_image_manifest.json', reviewed_images)
+    return records
+
+
 def merge_whoop_articles():
     path=BASE/'data/whoop_article_records.json'
     if not path.exists():
@@ -271,9 +389,9 @@ def merge_whoop_articles():
     records=read(path)
     current=read(BASE/'articles.json')
     legacy=[a for a in current if not a['id'].startswith(PREFIX)]
-    assert len(legacy)==83 and len(records)==29
+    assert len(legacy)==83 and len(records)==51
     merged=legacy+records
-    assert len({a['id'] for a in merged})==112
+    assert len({a['id'] for a in merged})==134
     save(BASE/'articles.json',merged)
     (BASE/'articles_data.js').write_text('const articles = '+json.dumps(merged,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
     manifest=read(BASE/'images/image_manifest.json')
@@ -291,8 +409,11 @@ def merge_whoop_articles():
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--import-research',type=Path)
+    parser.add_argument('--sync-videos',action='store_true')
     args=parser.parse_args()
     if args.import_research:
         import_research(args.import_research.resolve())
+    if args.sync_videos:
+        sync_video_articles()
     records=merge_whoop_articles()
-    print(f'WHOOP collection merged: {len(records)} original Vietnamese articles; 112 total blog records.')
+    print(f'WHOOP collection merged: {len(records)} original Vietnamese articles; 134 total blog records.')

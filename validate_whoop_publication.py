@@ -31,17 +31,18 @@ def main():
     records=json.loads((BASE/'data/whoop_article_records.json').read_text())
     refs={s['id']:s for s in json.loads((BASE/'data/whoop_sources.json').read_text())}
     figures=json.loads((BASE/'data/whoop_image_manifest.json').read_text())
-    assert len(articles)==len({a['id'] for a in articles})==112
-    assert len(records)==29
+    assert len(articles)==len({a['id'] for a in articles})==134
+    assert len(records)==51
     assert [a['metric'] for a in records]==CARD_LABELS
     assert len(set(CARD_LABELS))==len(CARD_LABELS)
-    assert {a['id'] for a in records}=={f'WHOOP-ART-{n:02d}' for n in range(1,30)}
+    assert {a['id'] for a in records}=={f'WHOOP-ART-{n:02d}' for n in range(1,52)}
     assert [a for a in articles if a['id'].startswith('WHOOP-ART-')]==records
     source_data=(BASE/'articles_data.js').read_text().strip()
     assert json.loads(source_data.removeprefix('const articles = ').removesuffix(';'))==articles
-    for a in records:
+    for idx, a in enumerate(records, 1):
         assert a['available_languages']==['vi'] and a['content_language']=='vi'
-        assert a['independent_rewrite'] and a['published_on']=='2026-10-27'
+        expected_pub='2026-10-27' if idx<=29 else '2026-11-30'
+        assert a['independent_rewrite'] and a['published_on']==expected_pub, (a['id'], a['published_on'])
         assert a['clinical_review_status']=='Not recorded'
         assert 'Vietnamese edition' in a['content']
         assert a['content_vi'] in a['content']
@@ -84,6 +85,8 @@ def main():
         previous_images={a['id']:a for a in json.loads(image_baseline.read_text())}
         checked=set()
         for current in articles:
+            if current['id'] not in previous_images:
+                continue
             prior=previous_images[current['id']]
             for role,field in [('hero','hero_image'),('inline','inline_image')]:
                 key=f'{current["id"]}:{role}'
@@ -121,13 +124,13 @@ def main():
             assert normalized==prior,current['id']
     previous=BASE.parent/'audit/app-content-revision-2026-10-27/before/Health_Blog_Demo/data/whoop_article_records.json'
     if previous.exists():
-        for old,new in zip(json.loads(previous.read_text()),records):
+        for old,new in zip(json.loads(previous.read_text()),records[:29]):
             assert old['id']==new['id'] and old['public_url']==new['public_url']
             if new.get('reader_revision', 3) == 3:
                 assert [r['url'] for r in old['references']]==[r['url'] for r in new['references']],(new['id'],'Reference URLs changed')
             else:
                 assert len(new['references']) >= 2, (new['id'], 'Too few references')
-    print('PASS: 29 revised articles; literal app placeholder; no visible WHOOP branding; source URLs preserved; no text-card diagrams; optional licensed images; 83 existing records checked; only approved content and photo-framing changes.')
+    print('PASS: 51 revised/converted articles; literal app placeholder; no visible WHOOP branding; source URLs preserved; no text-card diagrams; optional licensed images; 83 existing records checked; only approved content and photo-framing changes.')
 
 
 if __name__=='__main__':
