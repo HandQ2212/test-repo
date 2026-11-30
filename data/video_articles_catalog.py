@@ -110,47 +110,106 @@ VIDEO_ARTICLES = [
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Hiểu tải tập toàn diện',
-        'title_vi': 'Nhìn tải tập trong bức tranh toàn ngày: không chỉ là chuyện phòng tập',
-        'title_en': 'Viewing daily training strain in the context of total life load',
-        'summary_vi': 'Đặt gắng sức vận động cạnh áp lực công việc, giấc ngủ và cảm nhận mệt để chọn cường độ tập bền vững thay vì chạy theo điểm số.',
-        'takeaway_vi': 'Xem tải tập cùng áp lực sinh hoạt và mức phục hồi của ngày hôm đó trước khi quyết định tăng cường độ.',
-        'read_time': '5–6 phút',
-        'sources': ['S01', 'S04', 'S60', 'S61'],
+        'title_vi': 'Ngày bận rộn có làm buổi tập nặng hơn? Đọc tải tập trong bức tranh cả ngày',
+        'title_en': 'Reading training strain in the context of your whole day',
+        'summary_vi': 'Cùng một lịch tập có thể nặng nhẹ khác nhau tùy giấc ngủ, công việc và cảm nhận cơ thể. Bài viết giúp bạn đặt điểm tải tập cạnh những yếu tố đó để chọn cường độ phù hợp.',
+        'summary_en': 'The same training plan can feel lighter or heavier depending on your sleep, your workload and how your body feels. This article helps you set your strain score alongside those factors so you can choose the right intensity.',
+        'takeaway_vi': 'Trước khi tăng cường độ, hãy đặt điểm tải tập cạnh giấc ngủ, mức đi lại trong ngày và cảm nhận gắng sức của chính bạn.',
+        'takeaway_en': "Before you push the intensity, look at your strain score alongside your sleep, how much you've moved around today and how hard the effort actually feels to you.",
+        'read_time': '4–5 phút',
+        'read_time_en': '4–5 min',
+        'sources': ['S01', 'S02', 'S04', 'S60', 'S61', 'S81'],
         'hero_ref': ('DM_AC_02', 'hero'),
-        'hero_caption_vi': 'Dụng cụ tập luyện trên sàn phòng tập; lựa chọn tải phù hợp bắt đầu từ việc hiểu tổng gánh nặng trong ngày.',
-        'hero_caption_en': 'Workout equipment on a gym floor; choosing training load starts with understanding total daily demands.',
-        'body': '''Nhiều người nghĩ tải tập chỉ bắt đầu khi bấm nút ghi bài chạy hoặc bước vào phòng gym. Thực tế, cơ thể không tách biệt giữa một giờ nâng tạ và tám giờ đi lại, mang vác hay căng thẳng kéo dài trước đó. Hiểu tải tập toàn diện giúp bạn tránh rơi vào vòng lặp tập quá sức dù lịch tập trên giấy trông có vẻ vừa phải.
+        'hero_caption_vi': 'Xách đồ leo cầu thang giữa phố: những việc thường ngày như vậy cũng góp vào tải cả ngày, không chỉ buổi tập.',
+        'hero_caption_en': 'Carrying bags up city stairs: everyday tasks like this add to whole-day strain, not only workouts.',
+        'body': '''Tuần trước, bạn chạy 40 phút và về nhà vẫn thấy khỏe. Tuần này vẫn bài chạy ấy, nhưng sau một ngày họp liên tục, chạy việc ngoài đường và đêm trước chỉ ngủ được năm tiếng, đôi chân nặng trĩu ngay từ phút thứ mười.
 
-Trên <Tên App/>, điểm tải là tín hiệu tóm tắt giúp bạn nhìn lại mức độ đòi hỏi của cả ngày, rồi đối chiếu với khả năng đáp ứng hiện tại của cơ thể.
+Bài tập không đổi, nhưng cơ thể bạn hôm đó đã khác. Bài viết này giúp bạn đọc điểm tải tập trên <Tên App/> trong bối cảnh cả ngày, để chọn cường độ hợp lý thay vì cố đạt một con số.
 
-## Tải đến từ cả vận động lẫn đời sống thường nhật
+## Vì sao cùng một bài tập mà hôm nay thấy nặng hơn?
 
-Trong khoa học thể thao, **tải bên ngoài** là khối lượng công việc thực hiện (số phút chạy, quãng đường, số hiệp tạ), còn **tải bên trong** là phản ứng sinh lý và cảm nhận của bạn trước công việc đó. [S60]
+Khoa học thể thao phân biệt hai loại tải. **Tải bên ngoài** là phần việc bạn làm: số phút, quãng đường, số hiệp tạ. **Tải bên trong** là cách cơ thể phản ứng với phần việc đó, thể hiện qua nhịp tim và cảm nhận gắng sức. [S60]
 
-Một ngày phải đi bộ nhiều ngoài công trường hoặc thiếu ngủ từ đêm trước sẽ làm phản ứng tim mạch và cảm giác gắng sức ở cùng một bài tập tăng lên rõ rệt. Trong hệ thống tham khảo sử dụng thang Strain 0–21, tải cả ngày (Day Strain) phản ánh phần cộng dồn từ cả hoạt động ngoài buổi tập lẫn các phiên tập chính thức. [S01]
+Hai loại tải này không phải lúc nào cũng đi cùng nhau. Tuyên bố đồng thuận về phục hồi trong thể thao nhấn mạnh rằng áp lực ngoài tập luyện cũng ảnh hưởng đến cân bằng giữa tải và hồi phục. Phản ứng còn khác nhau giữa người này với người kia, và ở chính một người qua từng giai đoạn. [S61]
 
-## So sánh hai tuần cùng một lịch tập
+## Điểm tải tập có tính cả lúc bạn không tập?
 
-Giả sử bạn giữ nguyên 3 buổi chạy 40 phút mỗi tuần, nhưng hoàn cảnh hai tuần hoàn toàn khác nhau:
+Có. Theo tài liệu của nhà sản xuất thang tải 0–21, điểm tải được ghi liên tục trong ngày, còn mỗi buổi tập có điểm riêng. [S01] [S02] Vì vậy, đi bộ nhiều, leo cầu thang hay bế con cũng có thể góp vào điểm tải cả ngày dù bạn chưa bấm ghi buổi tập nào. [S01]
 
-| Tình huống | Hoạt động tập chính | Áp lực ngoài buổi tập | Phản ứng thường gặp |
-|---|---|---|---|
-| Tuần ổn định | 3 buổi chạy 40 phút, RPE 5/10 | Ngủ 7,5 giờ/đêm, việc văn phòng nhẹ | Hồi phục đều, cảm giác chân nhẹ |
-| Tuần bận rộn | 3 buổi chạy 40 phút, nhưng thấy RPE 8/10 | Ngủ 5,5 giờ/đêm, di chuyển nhiều cả ngày | Nhịp tim lên nhanh hơn, mệt kéo dài |
+Tuy vậy, con số không cho bạn biết *vì sao* hôm nay mình mệt: do thiếu ngủ, áp lực công việc hay sắp ốm. Phần đó bạn cần tự ghi nhận. Đây cũng là ước tính của thiết bị, không phải phép đo y khoa.
 
-Nếu chỉ nhìn vào quãng đường chạy, hai tuần giống nhau. Nhưng xét theo tổng gánh nặng và cân bằng phục hồi, tuần thứ hai đòi hỏi điều chỉnh giảm cường độ hoặc thêm ngày nghỉ để cơ thể kịp thích nghi. [S61]
+## Ví dụ: hai tuần, cùng một lịch tập
 
-## Cách phối hợp tải tập và phục hồi trong tuần
+Số liệu dưới đây chỉ để minh họa, không phải kết quả đo thực tế:
 
-Tài liệu đồng thuận về phục hồi trong thể thao nhấn mạnh rằng tiến bộ bền vững diễn ra khi có sự xen kẽ hợp lý giữa kích thích vận động và thời gian tái cân bằng, đồng thời tính đến áp lực ngoài thể thao. [S61]
+| | Tuần nhẹ nhàng | Tuần bận rộn |
+|---|---|---|
+| Lịch tập | 3 buổi chạy 40 phút | 3 buổi chạy 40 phút |
+| Giấc ngủ | Khoảng 7,5 giờ/đêm | Khoảng 5,5 giờ/đêm |
+| Ngoài giờ tập | Làm văn phòng, ít đi lại | Chạy việc ngoài đường cả ngày |
+| Cảm nhận gắng sức (0–10) | Khoảng 5 | Khoảng 8 |
 
-1. **Giữ các ngày nhẹ đúng nghĩa nhẹ:** Sau một ngày tải cao hoặc ngủ ngắn, ưu tiên đi bộ thư giãn, giãn cơ hoặc nghỉ hoàn toàn thay vì cố đẩy nhịp tim lên cao.
-2. **Đa dạng hình thức vận động:** Tổ chức Y tế Thế giới (WHO) khuyến nghị người trưởng thành kết hợp vận động hiếu khí đều đặn và ít nhất hai ngày tập tăng cường sức mạnh các nhóm cơ lớn mỗi tuần, điều chỉnh theo thể trạng cá nhân. [S04]
-3. **Đặt cảm nhận ngang hàng với con số:** Khi điểm tải trên <Tên App/> ở mức thấp nhưng bạn thấy đau nhói cơ khớp, nặng chân bất thường hoặc suy giảm hiệu suất liên tiếp, hãy ưu tiên giảm tải.
+Nhìn quãng đường, hai tuần giống hệt nhau. Nhưng nếu tính tải theo cảm nhận, tức số phút nhân điểm gắng sức 0–10 [S60], mỗi buổi tuần đầu là 40 × 5 = 200 đơn vị, còn tuần sau là 40 × 8 = 320 đơn vị. Cùng lịch tập, tải bên trong tăng khoảng 60%.
 
-## Giới hạn cần nhớ và khi nào cần dừng tập
+Trong tình huống như tuần thứ hai, giảm cường độ hoặc thêm một ngày nghỉ thường hợp lý hơn cố giữ tốc độ cũ, vì tiến bộ cần sự cân bằng giữa tải và hồi phục. [S61]
 
-Các chỉ số tổng hợp trên thiết bị đeo không đo trực tiếp tổn thương vi thể ở gân, cơ hay trạng thái tâm lý. Đau ngực, chóng mặt, hụt hơi bất thường hoặc tim đập loạn nhịp khi gắng sức là dấu hiệu cần dừng vận động ngay và đi khám y tế, bất kể điểm tải đang hiển thị ở mức nào.''',
+## Làm gì tiếp để cân bằng tải và hồi phục?
+
+- **Hỏi nhanh trước khi tập:** Đêm qua ngủ thế nào? Hôm nay đã đi lại nhiều chưa? Cơ thể đang thấy ra sao?
+- **Ghi điểm gắng sức sau buổi tập:** Đặt điểm 0–10 của bạn cạnh điểm tải trên <Tên App/>. Hai con số lệch nhau nhiều là tín hiệu đáng để ý.
+- **Giữ ngày nhẹ cho thật nhẹ:** Đi bộ thư giãn, giãn cơ hoặc nghỉ hẳn sau ngày nặng hay đêm ngủ ngắn.
+- **Đa dạng hình thức vận động:** WHO khuyến nghị người trưởng thành vận động aerobic đều đặn và tập tăng cường các nhóm cơ lớn ít nhất 2 ngày mỗi tuần. [S04]
+- **Nhìn xu hướng theo tuần:** Một ngày điểm cao hay thấp chưa nói lên nhiều; chuỗi nhiều ngày mới cho bạn bức tranh rõ hơn.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Thiết bị đeo không đo được tổn thương ở gân, cơ hay tình trạng tinh thần của bạn. Nếu một chỗ đau tăng dần qua nhiều buổi, hoặc mệt kéo dài dù đã giảm tải, hãy gặp nhân viên y tế.
+
+Dừng tập ngay nếu bạn bị đau ngực, choáng, khó thở bất thường hoặc tim đập loạn khi gắng sức, bất kể điểm tải đang ở mức nào. Đau ngực dữ dội có thể là dấu hiệu cấp cứu, cần gọi hỗ trợ y tế ngay. [S81]''',
+        'body_en': '''Last week you ran for 40 minutes and got home feeling great. This week it's the same run, but after a day of back-to-back meetings, errands all over town and only five hours of sleep the night before, your legs feel like lead from the tenth minute.
+
+The workout hasn't changed, but your body that day has. This article helps you read the strain score on <Tên App/> in the context of your whole day, so you can choose a sensible intensity instead of chasing a number.
+
+## Why does the same workout feel harder today?
+
+Sports science separates two kinds of load. **External load** is the work you do: minutes, distance, sets. **Internal load** is how your body responds to that work, as shown by your heart rate and how hard the effort feels. [S60]
+
+The two don't always move together. A consensus statement on recovery in sport stresses that stress outside training also affects the balance between load and recovery. Responses also vary from person to person, and within the same person over time. [S61]
+
+## Does your strain score count time when you're not training?
+
+Yes. According to the device maker's documentation for the 0–21 strain scale, strain is recorded continuously throughout the day, and each workout also gets its own score. [S01] [S02] So lots of walking, climbing stairs or carrying your child can all add to your day's strain, even if you haven't logged a single workout. [S01]
+
+Still, the number can't tell you *why* you're tired today: lack of sleep, work stress or a cold coming on. That part is up to you to notice. It's also the device's estimate, not a medical measurement.
+
+## Example: two weeks, same training plan
+
+The figures below are for illustration only, not real measurements:
+
+| | Easy week | Busy week |
+|---|---|---|
+| Training plan | 3 runs of 40 minutes | 3 runs of 40 minutes |
+| Sleep | About 7.5 hours a night | About 5.5 hours a night |
+| Outside training | Office work, little moving around | Running errands all day |
+| Perceived exertion (0–10) | About 5 | About 8 |
+
+On distance alone, the two weeks look identical. But if you calculate load from perceived effort, that is, minutes multiplied by a 0–10 exertion rating [S60], each session in the first week comes to 40 × 5 = 200 units, while in the second week it's 40 × 8 = 320 units. Same plan, but internal load rises by about 60%.
+
+In a week like the second one, easing the intensity or adding a rest day usually makes more sense than forcing your usual pace, because progress depends on a balance between load and recovery. [S61]
+
+## What to do next to balance load and recovery
+
+- **Run a quick check before training:** How did you sleep last night? Have you been on your feet a lot today? How does your body feel right now?
+- **Rate your effort after each workout:** Put your own 0–10 rating next to the strain score on <Tên App/>. A big gap between the two is worth paying attention to.
+- **Keep easy days truly easy:** Go for a relaxed walk, stretch or take a full rest after a hard day or a short night.
+- **Mix up how you move:** The WHO recommends that adults do regular aerobic activity and strengthen the major muscle groups on at least 2 days a week. [S04]
+- **Look at weekly trends:** One high or low day doesn't say much; a run of several days gives you a clearer picture.
+
+## When should you stop training or see a doctor?
+
+A wearable can't measure damage to your tendons or muscles, or your mental state. If a sore spot gets steadily worse over several sessions, or you stay tired even after cutting back, see a health professional.
+
+Stop exercising immediately if you get chest pain, dizziness, unusual shortness of breath or an irregular heartbeat during exertion, whatever your strain score says. Severe chest pain can be a sign of an emergency and needs immediate medical help. [S81]''',
     },
     {
         'n': 31,
@@ -158,44 +217,110 @@ Các chỉ số tổng hợp trên thiết bị đeo không đo trực tiếp t�
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Khái niệm tải tập',
-        'title_vi': 'Tải tập (Strain) là gì? Phân biệt tải cả ngày và tải từng buổi',
-        'title_en': 'What training strain measures across sessions and the whole day',
-        'summary_vi': 'Hiểu bản chất thang đo gắng sức, vì sao tải cả ngày khác tổng cộng các buổi tập và cách dùng chỉ số đúng vai trò.',
-        'takeaway_vi': 'Tải tập đo mức gắng sức tích lũy, không phải thước đo số calo đốt cháy hay mức độ đau nhức cơ.',
-        'read_time': '5 phút',
-        'sources': ['S01', 'S02', 'S58', 'S63'],
+        'title_vi': 'Tải tập (Strain) là gì? Đọc đúng điểm cả ngày và điểm từng buổi',
+        'title_en': 'What training strain measures: day strain versus activity strain',
+        'summary_vi': 'Điểm tải tập cho biết cơ thể đã phải gắng sức đến đâu so với mức nền của chính bạn, không phải số calo hay độ đau cơ. Bài viết giải thích thang 0–21, khác biệt giữa điểm cả ngày và điểm từng buổi, và cách dùng chỉ số đúng vai trò.',
+        'summary_en': "Your strain score shows how hard your body has had to work relative to your own baseline, not how many calories you burned or how sore your muscles are. This article explains the 0–21 scale, the difference between your whole-day score and your per-workout score, and how to use the metric for what it's meant for.",
+        'takeaway_vi': 'Điểm tải tập đo mức gắng sức tương đối của riêng bạn; hãy dùng nó để nhìn xu hướng, không phải để chấm điểm buổi tập.',
+        'takeaway_en': 'Your strain score measures your own relative effort; use it to spot trends, not to grade your workouts.',
+        'read_time': '4–5 phút',
+        'read_time_en': '4–5 min',
+        'sources': ['S01', 'S02', 'S48', 'S58', 'S63', 'S71', 'S81'],
         'hero_ref': ('WH_17', 'hero'),
-        'hero_caption_vi': 'Hai quả tạ đặt trên thảm tập; mọi hình thức vận động đều tạo ra một phần tải lên hệ tim mạch hoặc hệ cơ.',
-        'hero_caption_en': 'Two dumbbells on an exercise mat; every movement contributes cardiovascular or muscular demand.',
-        'body': '''Khi bắt đầu sử dụng thiết bị theo dõi vận động, nhiều người hay nhầm lẫn tải tập (Strain) với quãng đường, số phút tập hoặc lượng calo tiêu hao. Thực chất, đây là một chỉ số tóm tắt **mức độ gắng sức mà hệ tim mạch và cơ thể phải đáp ứng** trong một khoảng thời gian.
+        'hero_caption_vi': 'Chạy bộ trên cầu trong thành phố; điểm tải tập tóm tắt mức gắng sức của từng buổi và của cả ngày.',
+        'hero_caption_en': 'Jogging across a city bridge; strain summarises effort for each session and for the whole day.',
+        'body': '''Hôm nay bạn đi bộ khá nhiều, tối tập thêm 45 phút yoga, nhưng điểm tải trên <Tên App/> vẫn ở mức thấp. Đồng nghiệp chạy 30 phút thì điểm cao hơn hẳn. Vậy ai đã tập "tốt" hơn?
 
-Trên <Tên App/>, việc phân biệt rõ tải của từng hoạt động với tải tích lũy suốt cả ngày giúp bạn đọc biểu đồ chính xác hơn và không tự tạo áp lực phải đạt cùng một con số mỗi ngày.
+Câu hỏi này không có đáp án, vì điểm tải không chấm điểm buổi tập. Nó cho biết cơ thể bạn đã phải gắng sức đến đâu. Hiểu đúng điều đó, bạn sẽ đọc biểu đồ nhẹ nhõm hơn nhiều.
 
-## Tải của từng buổi (Activity Strain) và tải cả ngày (Day Strain)
+## Điểm tải tập đo cái gì?
 
-Trong tài liệu tham khảo của hệ thống sử dụng thang Strain 0–21, **Activity Strain** phản ánh mức gắng sức riêng của một phiên vận động cụ thể, còn **Day Strain** tổng hợp toàn bộ gánh nặng thể lực từ lúc bắt đầu chu kỳ ngày đến khi kết thúc. [S01] [S02]
+Theo tài liệu của nhà sản xuất, điểm tải (Strain) nằm trên thang 0–21, dựa trên thang cảm nhận gắng sức Borg, và được tính theo mức nền của từng người. [S02] Điểm phản ánh cả tải lên tim mạch lẫn tải lên cơ bắp. [S01]
 
-Điểm đáng chú ý là các buổi vận động nhẹ xen kẽ như dọn nhà, leo cầu thang, bế con hoặc đi bộ nhanh giữa giờ làm việc đều góp phần vào tải cả ngày, dù bạn không bấm bắt đầu một bài tập nào. [S01]
+Thang được chia thành bốn nhóm: nhẹ (0–9), vừa (10–13), cao (14–17) và hết sức (18–21). [S02] Đây là cách nhà sản xuất mô tả thiết bị, không phải tiêu chuẩn y khoa.
 
-## Cường độ tương đối quyết định mức gắng sức
+Điểm tải *không* phải số calo đã đốt, quãng đường đã đi hay mức độ đau mỏi cơ ngày hôm sau.
 
-Theo hướng dẫn đo lường cường độ vận động của CDC, cùng một tốc độ đi bộ có thể là nhẹ với người chạy bộ lâu năm nhưng lại là mức gắng sức đáng kể với người mới bắt đầu tập luyện. [S58] Vì thế, hai người cùng chạy 5 km trong 35 phút có thể ghi nhận mức tải rất khác nhau tùy theo nhịp tim nền và thể lực tim mạch của từng người.
+## Điểm cả ngày khác điểm từng buổi thế nào?
 
-| Khái niệm | Nội dung chính | Điều chỉ số không nói lên |
+| | Điểm từng buổi (Activity Strain) | Điểm cả ngày (Day Strain) |
 |---|---|---|
-| Tải từng buổi | Mức gắng sức trong một phiên tập cụ thể | Chất lượng kỹ thuật hay độ đúng động tác |
-| Tải cả ngày | Tổng hợp gắng sức tim mạch và vận động suốt 24 giờ | Mức độ căng thẳng tinh thần thuần túy |
-| Khuyến nghị vận động | Tối thiểu 150 phút mức vừa hoặc 75 phút mức mạnh/tuần cho người lớn [S63] | Một con số Strain cố định phải đạt hằng ngày |
+| Ghi khi nào | Trong một buổi tập được ghi lại | Liên tục suốt ngày [S02] |
+| Gồm những gì | Gắng sức của riêng buổi đó | Cả buổi tập lẫn đi lại, việc nhà, leo cầu thang [S01] |
+| Dùng để | Xem buổi tập đã nặng đến đâu | Xem cả ngày đòi hỏi cơ thể nhiều hay ít |
 
-## Dùng chỉ số tải tập thế nào cho hợp lý?
+Lưu ý: điểm cả ngày không phải phép cộng thẳng các buổi tập. Lý do nằm ở cách thang đo được xây dựng, được giải thích trong bài về cách tính tải tập.
 
-1. **Nhìn xu hướng theo tuần:** CDC khuyến nghị người trưởng thành tích lũy tối thiểu 150 phút hoạt động hiếu khí cường độ vừa (hoặc 75 phút cường độ mạnh) cùng ít nhất 2 ngày tập sức mạnh mỗi tuần. [S63] Hãy dùng tải tập để kiểm tra xem nhịp vận động cả tuần có phân bố đều và xen kẽ ngày hồi phục hay không.
-2. **Không đồng nhất điểm cao với buổi tập tốt:** Một buổi tập kỹ thuật, giãn cơ hoặc đi bộ phục hồi vẫn rất có giá trị dù điểm tải thấp.
-3. **Kiểm tra cách đeo khi số liệu bất thường:** Nếu dây đeo lỏng hoặc đặt sai vị trí trong lúc cử động cổ tay mạnh, cảm biến nhịp tim có thể ghi nhận thiếu ổn định làm sai lệch ước tính tải.
+## Vì sao hai người cùng bài tập lại có điểm khác nhau?
 
-## Dấu hiệu cần lưu ý
+CDC gợi ý tự chấm cường độ trên thang 0–10, trong đó mức vừa khoảng 5–6 và mức mạnh bắt đầu từ 7–8. [S58] Đây là cường độ *tương đối*: cùng một tốc độ, người này thấy nhẹ, người kia thấy nặng.
 
-Tải tập không thay thế đánh giá chấn thương cơ xương khớp hay tình trạng tim mạch. Nếu xuất hiện đau ngực, choáng váng, buồn nôn khi gắng sức hoặc đau khớp tăng dần qua nhiều buổi, hãy dừng tập và trao đổi với nhân viên y tế.''',
+Ví dụ minh họa: Lan và Minh cùng chạy 5 km trong 35 phút. Lan chạy bộ nhiều năm, thấy buổi chạy khá nhẹ. Minh mới tập được hai tháng, gần như phải gắng hết sức. Vì điểm tải tính theo mức nền của từng người [S02], điểm của Minh nhiều khả năng cao hơn Lan, dù hai người đi cùng quãng đường.
+
+## Điểm cao hơn có phải là buổi tập tốt hơn?
+
+Không nhất thiết. Một buổi tập kỹ thuật, giãn cơ hay đi bộ phục hồi vẫn có giá trị dù điểm thấp.
+
+Khuyến nghị của CDC cho người trưởng thành tính theo phút và cường độ trong cả tuần: ít nhất 150 phút mức vừa hoặc 75 phút mức mạnh, cùng 2 ngày tập tăng cường cơ bắp. [S63] Không có khuyến nghị nào yêu cầu bạn đạt một điểm tải cố định mỗi ngày.
+
+## Làm gì tiếp?
+
+- **Xem xu hướng theo tuần:** Tuần của bạn có xen kẽ ngày nặng và ngày nhẹ không?
+- **Đặt mục tiêu theo mục đích buổi tập:** Buổi phục hồi mà điểm thấp nghĩa là bạn đã làm đúng.
+- **Ghi đúng loại hoạt động:** Giúp bạn đọc lại lịch sử rõ ràng hơn.
+- **Kiểm tra cách đeo khi số liệu bất thường:** Độ vừa của dây, vị trí đeo và chuyển động mạnh đều có thể ảnh hưởng dữ liệu. [S48]
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Điểm tải không thay thế việc đánh giá chấn thương hay tình trạng tim mạch. Nếu đau khớp tăng dần qua nhiều buổi, hãy trao đổi với nhân viên y tế.
+
+Dừng tập ngay nếu bạn đau ngực, choáng váng, buồn nôn khi gắng sức hoặc khó thở nặng. Đau ngực dữ dội và khó thở nặng đột ngột là những tình huống cần gọi cấp cứu. [S71] [S81]''',
+        'body_en': '''Today you walked quite a lot and added 45 minutes of yoga in the evening, yet your strain score on <Tên App/> is still low. A colleague ran for 30 minutes and scored much higher. So who had the "better" workout?
+
+There's no answer, because a strain score doesn't grade workouts. It tells you how hard your body had to work. Once you understand that, reading your charts becomes a lot more relaxed.
+
+## What does a strain score measure?
+
+According to the device maker's documentation, strain sits on a 0–21 scale, is based on the Borg scale of perceived exertion, and is calculated relative to each person's own baseline. [S02] The score reflects both cardiovascular load and muscular load. [S01]
+
+The scale is divided into four bands: light (0–9), moderate (10–13), high (14–17) and all out (18–21). [S02] This is how the device maker describes its product, not a medical standard.
+
+A strain score is *not* the calories you burned, the distance you covered or how sore your muscles feel the next day.
+
+## How is the whole-day score different from the per-workout score?
+
+| | Per-workout score (Activity Strain) | Whole-day score (Day Strain) |
+|---|---|---|
+| When it's recorded | During a logged workout | Continuously throughout the day [S02] |
+| What it includes | The effort of that workout alone | Workouts plus walking, housework, climbing stairs [S01] |
+| Use it to | See how hard a workout was | See how much the whole day asked of your body |
+
+Note: the whole-day score isn't simply the workouts added together. The reason lies in how the scale is built, which is explained in the article on how strain is calculated.
+
+## Why do two people doing the same workout get different scores?
+
+The CDC suggests rating your intensity on a 0–10 scale, where moderate is around 5–6 and vigorous starts at 7–8. [S58] This is *relative* intensity: at the same pace, one person finds it easy and another finds it hard.
+
+An illustrative example: Lan and Minh both run 5 km in 35 minutes. Lan has been running for years and finds the run fairly easy. Minh started training just two months ago and has to give nearly everything. Because strain is calculated relative to each person's baseline [S02], Minh's score is likely to be higher than Lan's, even though they covered the same distance.
+
+## Does a higher score mean a better workout?
+
+Not necessarily. A technique session, a stretching session or a recovery walk is still valuable even with a low score.
+
+The CDC's recommendations for adults are counted in minutes and intensity across the whole week: at least 150 minutes of moderate or 75 minutes of vigorous activity, plus 2 days of muscle-strengthening. [S63] No recommendation asks you to hit a fixed strain score every day.
+
+## What to do next
+
+- **Look at your weekly trend:** Does your week mix hard days with easy ones?
+- **Set targets by the purpose of the workout:** A low score on a recovery day means you did it right.
+- **Log the right activity type:** It makes your history clearer when you look back.
+- **Check how you're wearing the device when the data looks odd:** Strap fit, wearing position and vigorous movement can all affect the data. [S48]
+
+## When should you stop training or see a doctor?
+
+A strain score is no substitute for assessing an injury or your heart health. If joint pain gets steadily worse over several sessions, talk to a health professional.
+
+Stop exercising immediately if you have chest pain, light-headedness, nausea during exertion or severe shortness of breath. Severe chest pain and sudden severe breathlessness are situations that call for emergency help. [S71] [S81]''',
     },
     {
         'n': 32,
@@ -203,46 +328,112 @@ Tải tập không thay thế đánh giá chấn thương cơ xương khớp hay
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Cách tính tải tập',
-        'title_vi': 'Tải tập được tính thế nào? Vì sao thang đo không cộng tuyến tính',
-        'title_en': 'How strain is calculated: duration, heart rate response and nonlinearity',
-        'summary_vi': 'Giải thích cơ chế ước tính tải từ nhịp tim, thời lượng, tính phi tuyến 0–21 và lý do cần bổ sung thông tin cho bài tập sức mạnh.',
-        'takeaway_vi': 'Tải tập phụ thuộc đồng thời vào thời lượng và vùng nhịp tim; đạt thêm điểm ở ngưỡng cao khó hơn nhiều so với ngưỡng thấp.',
-        'read_time': '5–6 phút',
-        'sources': ['S01', 'S02', 'S40', 'S60'],
+        'title_vi': 'Tải tập được tính thế nào? Vì sao hai buổi 8 điểm không thành 16',
+        'title_en': 'How strain is calculated: heart rate, muscular load and a non-linear scale',
+        'summary_vi': 'Điểm tải tập dựa trên nhịp tim so với mức nền cá nhân và ước tính tải cơ, trên một thang 0–21 càng lên cao càng khó tăng. Bài viết giải thích vì sao điểm không cộng thẳng và cách bổ sung dữ liệu cho buổi tập sức mạnh.',
+        'summary_en': "Your strain score is based on your heart rate relative to your personal baseline plus an estimate of muscular load, on a 0–21 scale that gets harder to climb the higher you go. This article explains why scores don't simply add up and how to add extra data for strength sessions.",
+        'takeaway_vi': 'Thang tải tập không tuyến tính: lên thêm một điểm ở mức cao đòi hỏi nhiều hơn ở mức thấp, nên đừng cộng hay quy đổi điểm như phép tính thông thường.',
+        'takeaway_en': "The strain scale isn't linear: gaining one point near the top takes more than gaining one near the bottom, so don't add up or convert scores like ordinary numbers.",
+        'read_time': '5 phút',
+        'read_time_en': '5 min',
+        'sources': ['S01', 'S02', 'S07', 'S40', 'S48', 'S50', 'S60'],
         'hero_ref': ('WH_30', 'inline'),
-        'hero_caption_vi': 'Tạ tay và tạ đeo cổ chân trên thảm tập; các buổi tập sức mạnh cần ghi nhận thêm hiệp và mức tạ vì nhịp tim không phản ánh hết tải cơ.',
-        'hero_caption_en': 'Dumbbells and ankle weights on an exercise mat; strength sessions benefit from logging sets and loads beyond heart rate alone.',
-        'body': '''Một thắc mắc rất phổ biến là: “Tại sao sáng tập đạt 8 điểm, chiều tập thêm một buổi 8 điểm nữa mà tổng cả ngày lại chỉ quanh 11–12 điểm chứ không phải 16?”. Câu trả lời nằm ở bản chất **phi tuyến (logarit)** của thang đo tải trong các hệ thống tham khảo.
+        'hero_caption_vi': 'Nâng tạ đòn: nhịp tim hạ xuống khi nghỉ giữa hiệp, nên tải cơ cần được ghi thêm bằng số hiệp, số lần lặp và mức tạ.',
+        'hero_caption_en': 'Barbell training: heart rate drops between sets, so muscular load is best logged with sets, reps and weight.',
+        'body': '''Buổi sáng bạn chạy, <Tên App/> báo điểm tải buổi đó là 8. Buổi chiều bạn đạp xe thêm một buổi tương tự, cũng khoảng 8 điểm. Tối mở app, điểm cả ngày không phải 16, mà thấp hơn.
 
-Khi theo dõi trên <Tên App/>, hiểu cách kết hợp thời lượng, vùng nhịp tim và tải cơ sẽ giúp bạn tránh đọc sai ý nghĩa các con số.
+App không tính sai. Thang đo được thiết kế như vậy. Hiểu cách nó hoạt động sẽ giúp bạn không đọc nhầm các con số.
 
-## Ba đầu vào cốt lõi của phép tính tải
+## Thang 0–21 "khó dần" ở phía trên nghĩa là gì?
 
-1. **Thời gian tim hoạt động ở các vùng nhịp tim cao:** Thời gian duy trì ở Zone 3–5 đóng góp trọng số lớn hơn nhiều so với thời gian ở Zone 1–2. [S01]
-2. **Mức dự trữ nhịp tim cá nhân:** Hệ thống đối chiếu nhịp tim ghi được với nhịp tim nghỉ và nhịp tim tối đa của chính bạn để ước tính mức gắng sức tương đối. [S01] [S02]
-3. **Ước tính tải cơ (Muscular Load):** Với những bài tập có lực kháng như nâng tạ mà nhịp tim không duy trì cao liên tục, một số hệ thống tính thêm tải cơ dựa trên gia tốc kế hoặc nhật ký bài tập (hiệp, lần lặp, mức tạ). [S40]
+Theo tài liệu của nhà sản xuất, thang tải không tuyến tính: để lên từ 16 lên 17 cần nhiều gắng sức hơn so với lên từ 4 lên 5. [S02]
 
-## Vì sao thang 0–21 không cộng thẳng?
+Hãy hình dung một con dốc càng lên càng dựng đứng. Ở chân dốc, vài bước đã lên thêm một nấc. Gần đỉnh, bạn phải đi rất lâu mới lên thêm được một nấc. Vì vậy, một buổi 8 điểm thứ hai không đẩy điểm cả ngày lên gấp đôi.
 
-Trong mô hình tham khảo, mức tải được thiết kế theo đường cong phi tuyến: việc tăng từ mức 5 lên mức 6 đòi hỏi ít công sức tim mạch hơn rất nhiều so với việc tăng từ mức 15 lên mức 16. [S01] [S02]
+Nhà sản xuất không công bố công thức đầy đủ, nên bạn không thể tự tính chính xác điểm cả ngày từ điểm các buổi. Điều chắc chắn duy nhất là phép cộng thẳng không áp dụng.
 
-| Hình thức so sánh | Cách tính cộng tuyến tính (như sRPE AU) | Thang thuật toán phi tuyến 0–21 |
-|---|---|---|
-| Hai buổi bằng nhau | 120 AU + 120 AU = 240 AU [S60] | Buổi 8 + Buổi 8 ≈ 11–12 điểm (không bằng 16) [S01] |
-| Đặc điểm | Tỷ lệ thuận với phút × RPE [S60] | Càng lên cao càng khó tăng thêm từng điểm [S01] |
-| Điểm mạnh | Dễ tính thủ công với mọi môn tập | Tóm tắt mức quá tải tim mạch cực đại rõ rệt hơn |
+## Thiết bị dựa vào những thông tin nào?
 
-Do khác biệt đơn vị và cấu trúc toán học này, bạn không nên chia tỷ lệ để quy đổi điểm sRPE (AU) sang thang 0–21 hoặc ngược lại. [S60]
+1. **Nhịp tim so với mức nền của bạn:** Điểm tải được tính theo mức nền từng người [S02], dựa trên nhịp tim dự trữ (HRR), tức khoảng giữa nhịp tim nghỉ và nhịp tim tối đa của bạn. [S07]
+2. **Mức và thời gian tim làm việc:** Điểm phản ánh tải tim mạch tích lũy trong buổi tập và suốt ngày. [S01]
+3. **Tải cơ bắp:** Với một số hoạt động, tải cơ được ước tính tự động theo loại và thời lượng hoạt động; bạn cũng có thể ghi số hiệp, số lần lặp và mức tạ. [S40] Không phải hoạt động nào cũng có ước tính tải cơ tự động. [S50]
 
-## Vì sao nâng tạ nặng đôi khi vẫn ra điểm tim mạch thấp?
+## Vì sao không nên quy đổi sang các cách tính khác?
 
-Khi tập sức mạnh với thời gian nghỉ giữa các hiệp từ 2–3 phút, nhịp tim có thể vọt lên ngắn rồi hạ nhanh khi bạn nghỉ ngơi. Nếu chỉ dựa vào cảm biến quang học trên cổ tay, phần áp lực lớn lên cơ bắp và hệ thần kinh vận động có thể bị đánh giá thấp hơn thực tế. [S40]
+Một cách tính tải phổ biến trong thể thao là **session-RPE**: lấy số phút nhân với điểm cảm nhận gắng sức 0–10. [S60]
 
-Vì vậy, ghi chú lại số hiệp, số lần lặp và cảm giác gắng sức (RPE) ngay sau buổi tập sức mạnh trên <Tên App/> là cách bù đắp khoảng trống dữ liệu rất hữu ích. [S40] [S60]
+Ví dụ minh họa: hai buổi, mỗi buổi 40 phút, điểm cảm nhận 6. Mỗi buổi được 40 × 6 = 240 đơn vị, hai buổi là 480 đơn vị. Cách này cộng thẳng, rất dễ tính tay.
 
-## Lưu ý sai số và an toàn
+Thang 0–21 thì không cộng thẳng. Hai hệ thống có đơn vị và cấu trúc khác nhau, nên đừng chia tỷ lệ để đổi điểm từ thang này sang thang kia. Điểm cảm nhận và điểm dựa trên nhịp tim cũng không mang cùng giá trị tuyệt đối. [S60]
 
-Cử động gập cổ tay mạnh khi chống đẩy, kéo xà hoặc cầm tạ dễ tạo nhiễu lên cảm biến quang học. Đeo dây chắc chắn cao hơn xương cổ tay 1–2 cm giúp cải thiện tín hiệu, nhưng thiết bị đeo vẫn chỉ cung cấp ước tính tham khảo. Nếu có đau ngực, choáng hoặc mệt kiệt bất thường, cần dừng tập và kiểm tra y tế.''',
+## Vì sao nâng tạ nặng mà điểm tải lại thấp?
+
+Khi tập tạ, bạn thường nghỉ vài phút giữa các hiệp. Nhịp tim tăng lên trong hiệp tập rồi hạ xuống lúc nghỉ, nên phần gắng sức tim mạch có thể trông thấp, dù cơ bắp đã làm việc rất nặng.
+
+Gập cổ tay mạnh khi chống đẩy, kéo xà hay cầm tạ cũng có thể gây nhiễu tín hiệu. Độ vừa của dây và vị trí đeo đều ảnh hưởng đến dữ liệu. [S48]
+
+Vì vậy, ghi lại số hiệp, số lần lặp và mức tạ là cách bổ sung dữ liệu hữu ích cho buổi tập sức mạnh. [S40]
+
+## Làm gì tiếp?
+
+- **Đọc điểm cả ngày như một tổng thể,** đừng cộng điểm các buổi để kiểm tra app.
+- **Ghi nhật ký buổi tạ** (hiệp, lần lặp, mức tạ) ngay sau khi tập.
+- **Ghi thêm điểm cảm nhận 0–10** cho mỗi buổi để có góc nhìn thứ hai.
+- **Đeo đúng theo hướng dẫn của thiết bị,** nhất là khi tập các bài gập cổ tay nhiều.
+- **So sánh điểm của bạn với chính bạn** theo thời gian, không so với người khác.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Điểm tải là ước tính tham khảo, không cho biết cơ hay khớp có bị tổn thương. Đau tăng dần qua nhiều buổi tập là lý do nên gặp nhân viên y tế.
+
+Dừng tập ngay nếu có đau ngực, choáng, khó thở bất thường hoặc mệt kiệt bất thường, dù điểm tải trên màn hình đang thấp.''',
+        'body_en': '''You go for a run in the morning and <Tên App/> gives that session a strain score of 8. In the afternoon you add a similar bike ride, also around 8. When you open the app that evening, your whole-day score isn't 16. It's lower.
+
+The app hasn't made a mistake. The scale is designed that way. Understanding how it works will stop you misreading the numbers.
+
+## What does it mean that the 0–21 scale gets "harder" at the top?
+
+According to the device maker's documentation, the strain scale is non-linear: going from 16 to 17 takes more effort than going from 4 to 5. [S02]
+
+Picture a hill that gets steeper the higher you climb. At the bottom, a few steps take you up a level. Near the top, you have to keep going for a long time to gain one more level. That's why a second session scoring 8 doesn't double your whole-day score.
+
+The device maker doesn't publish the full formula, so you can't work out your whole-day score exactly from your session scores. The only certainty is that simple addition doesn't apply.
+
+## What information does the device rely on?
+
+1. **Your heart rate relative to your baseline:** Strain is calculated relative to each person's baseline [S02], based on heart rate reserve (HRR), the range between your resting heart rate and your maximum heart rate. [S07]
+2. **How hard and how long your heart works:** The score reflects cardiovascular load accumulated during workouts and throughout the day. [S01]
+3. **Muscular load:** For some activities, muscular load is estimated automatically from the activity type and duration; you can also log your sets, reps and weights. [S40] Not every activity gets an automatic muscular load estimate. [S50]
+
+## Why shouldn't you convert to other methods?
+
+A common way of calculating training load in sport is **session-RPE**: multiply the number of minutes by a 0–10 perceived exertion rating. [S60]
+
+An illustrative example: two sessions, each 40 minutes with an effort rating of 6. Each session comes to 40 × 6 = 240 units, so the two together make 480 units. This method adds up in a straight line and is easy to work out by hand.
+
+The 0–21 scale doesn't add up in a straight line. The two systems have different units and structures, so don't scale scores proportionally to convert from one to the other. Perceived-effort scores and heart-rate-based scores don't carry the same absolute value either. [S60]
+
+## Why is your strain score low after lifting heavy weights?
+
+In strength training you usually rest a few minutes between sets. Your heart rate rises during the set and drops during the rest, so the cardiovascular part of the effort can look low even though your muscles have worked very hard.
+
+Bending your wrist sharply during push-ups, pull-ups or while gripping weights can also disrupt the signal. Strap fit and wearing position both affect the data. [S48]
+
+That's why logging your sets, reps and weights is a useful way to add data for strength sessions. [S40]
+
+## What to do next
+
+- **Read your whole-day score as a whole,** and don't add up your session scores to check the app.
+- **Log your strength sessions** (sets, reps, weights) right after training.
+- **Add a 0–10 effort rating** for each session for a second point of view.
+- **Wear the device as its instructions describe,** especially for exercises with a lot of wrist bending.
+- **Compare your scores with your own** over time, not with other people's.
+
+## When should you stop training or see a doctor?
+
+A strain score is a rough estimate for reference and can't tell you whether a muscle or joint has been injured. Pain that gets steadily worse over several sessions is a reason to see a health professional.
+
+Stop exercising immediately if you have chest pain, dizziness, unusual shortness of breath or unusual exhaustion, even if the strain score on screen is low.''',
     },
     {
         'n': 33,
@@ -250,43 +441,120 @@ Cử động gập cổ tay mạnh khi chống đẩy, kéo xà hoặc cầm t�
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Vùng nhịp tim 1',
-        'title_vi': 'Vùng nhịp tim 1 (Zone 1): vai trò khởi động, hạ nhịp và phục hồi chủ động',
-        'title_en': 'Heart Rate Zone 1: gentle movement, warm-ups and active recovery',
-        'summary_vi': 'Giải thích ngưỡng Zone 1 (40–60% HRR), cách tính bằng nhịp tim nghỉ và tối đa, cùng cách dùng Zone 1 để khởi động và phục hồi.',
-        'takeaway_vi': 'Zone 1 là mức gắng sức rất nhẹ giúp cơ thể làm nóng hoặc hồi phục tuần hoàn mà không tạo thêm mệt mỏi lớn.',
-        'read_time': '4–5 phút',
-        'sources': ['S06', 'S07', 'S58', 'S59'],
+        'title_vi': 'Zone 1 là gì? Vùng nhịp tim nhẹ cho khởi động, hạ nhịp và ngày phục hồi',
+        'title_en': 'Heart Rate Zone 1: warm-ups, cool-downs and active recovery',
+        'summary_vi': 'Zone 1 là khoảng 40% đến dưới 60% nhịp tim dự trữ. Bài viết hướng dẫn tính mốc Zone 1 của riêng bạn, giải thích vì sao vùng nhẹ vẫn có giá trị và cách dùng nó trước, sau buổi tập và vào ngày nghỉ.',
+        'summary_en': 'Zone 1 runs from about 40% to just under 60% of your heart rate reserve. This article shows you how to work out your own Zone 1 range, explains why an easy zone still has value, and how to use it before and after workouts and on rest days.',
+        'takeaway_vi': 'Thời gian ở Zone 1 không phải tập "chưa đủ": đó là phần khởi động, hạ nhịp và phục hồi giúp bạn tập đều được lâu dài.',
+        'takeaway_en': 'Time in Zone 1 isn\'t training that\'s "not enough": it\'s the warm-up, cool-down and recovery that help you keep training consistently for the long run.',
+        'read_time': '4 phút',
+        'read_time_en': '4 min',
+        'sources': ['S04', 'S06', 'S07', 'S59', 'S81'],
         'hero_ref': ('WH_27', 'hero'),
-        'hero_caption_vi': 'Đôi giày thể thao trên sàn gỗ; đi bộ nhẹ nhàng và khởi động là những hoạt động điển hình đưa nhịp tim vào Zone 1.',
-        'hero_caption_en': 'Sneakers on a wooden floor; light walking and warm-up movements typically place heart rate in Zone 1.',
-        'body': '''Nhiều người khi thấy biểu đồ tập luyện hiển thị phần lớn thời gian ở Zone 1 thường nghĩ mình đã tập “chưa đủ nặng”. Thực tế, vùng nhịp tim thấp nhất này giữ vai trò nền tảng cho khởi động, thả lỏng cuối buổi và những ngày phục hồi chủ động.
+        'hero_caption_vi': 'Hai người đi bộ thong thả trong công viên; vận động nhẹ kiểu này thường dùng để khởi động, hạ nhịp hoặc phục hồi chủ động.',
+        'hero_caption_en': 'A couple walking in a park; easy movement like this is used for warm-ups, cool-downs and active recovery.',
+        'body': '''Bạn đi bộ nhanh 20 phút sau bữa tối, mở <Tên App/> và thấy biểu đồ gần như toàn màu Zone 1. Câu hỏi đầu tiên thường là: "Vậy có tính là tập không?"
 
-Trên <Tên App/>, đọc đúng thời gian ở Zone 1 giúp bạn đánh giá liệu cơ thể có được làm nóng và hạ nhiệt hợp lý hay không.
+Có. Và Zone 1 còn làm được nhiều việc hơn bạn nghĩ, nhất là khi bạn biết dùng nó đúng lúc.
 
-## Zone 1 nằm ở khoảng nhịp tim nào?
+## Zone 1 là bao nhiêu nhịp tim với bạn?
 
-Theo phương pháp tính theo dự trữ nhịp tim (HRR — công thức Karvonen) được dùng trong tài liệu tham khảo, **Zone 1 tương ứng 40% đến dưới 60% HRR**. [S06] [S07]
+Các vùng trên <Tên App/> được tính theo **nhịp tim dự trữ (HRR)**, tức khoảng giữa nhịp tim nghỉ (RHR) và nhịp tim tối đa (HRmax). Zone 1 là từ 40% đến dưới 60% HRR. [S06] [S07]
 
-Cách tính minh họa cho một người có **RHR = 60 bpm** và **HRmax = 190 bpm** (tức **HRR = 190 − 60 = 130 bpm**):
+Công thức: **Nhịp tim tại mốc = RHR + tỷ lệ × (HRmax − RHR).**
 
-- **Ngưỡng dưới Zone 1 (40% HRR):** 60 + 0,40 × 130 = **112 bpm**
-- **Ngưỡng trên Zone 1 (60% HRR):** 60 + 0,60 × 130 = **138 bpm**
+Ví dụ với RHR 60 và HRmax 190 lần/phút, HRR là 190 − 60 = 130:
 
-Như vậy, với cấu hình HRR này, khoảng **112–137 bpm** nằm trong Zone 1. Lưu ý rằng một số ứng dụng hoặc đồng hồ khác tính theo % HRmax thuần túy nên mốc số có thể khác; luôn kiểm tra phương pháp tính đang bật trên thiết bị. [S07] [S59]
+- Mốc 40%: 60 + 0,40 × 130 = **112 lần/phút**
+- Mốc 60%: 60 + 0,60 × 130 = **138 lần/phút**
 
-## Cảm giác thực tế khi ở Zone 1
+Vậy Zone 1 của người này là **112 đến dưới 138 lần/phút**. Dưới 112 là Zone 0, gồm lúc nghỉ hoặc vận động rất nhẹ.
 
-Theo bài kiểm tra khả năng trò chuyện (talk test) của CDC, ở cường độ nhẹ bạn có thể thở đều đặn, nói trọn cả câu dài mạch lạc hoặc thậm chí hát nhỏ mà không bị hụt hơi. [S58] Các hoạt động phổ biến gồm đi bộ thong thả, đạp xe nhẹ trên đường bằng, tập giãn cơ động hoặc bơi nhẹ.
+Nếu bạn đọc tài liệu khác dùng % nhịp tim tối đa, con số sẽ thấp hơn nhiều: 60% của 190 chỉ là 114. Hai cách tính khác nhau, nên luôn kiểm tra nguồn đang nói %HRR hay %HRmax. [S07]
 
-## Ba thời điểm Zone 1 phát huy giá trị rõ nhất
+## Zone 1 cảm thấy như thế nào?
 
-1. **5–10 phút khởi động đầu buổi:** Giúp tăng dần lưu lượng máu tới cơ, làm ấm khớp và chuẩn bị hệ tim mạch trước khi bước vào các vùng cao hơn.
-2. **5–10 phút thả lỏng cuối buổi:** Hỗ trợ nhịp tim hạ xuống êm dịu sau các đoạn chạy nhanh hoặc tập ngắt quãng, thay vì dừng đột ngột.
-3. **Ngày phục hồi chủ động:** Khi vừa trải qua buổi tập nặng hôm trước, 20–30 phút đi bộ nhẹ ở Zone 1 giúp cơ thể bớt cứng mỏi mà không cộng thêm gánh nặng phục hồi lớn.
+Thường bạn thở đều, nói chuyện thoải mái thành câu dài. Đi bộ thong thả, đạp xe nhẹ trên đường bằng, bơi chậm hay giãn cơ động thường rơi vào vùng này. Đây chỉ là mô tả tham khảo; cảm nhận của mỗi người có thể khác.
 
-## Lưu ý khi sử dụng
+## Ba thời điểm Zone 1 hữu ích nhất
 
-Nếu nhịp tim ở mức nghỉ ban ngày vốn tăng cao do thiếu ngủ, uống caffeine, thời tiết nóng hoặc mới hồi phục sau ốm, bạn có thể bước vào Zone 1 chỉ với đi bộ chậm. Hãy dùng cả cảm giác hơi thở (talk test) cùng số bpm trên <Tên App/> để điều chỉnh, và dừng vận động nếu thấy choáng hay khó thở bất thường.''',
+1. **Khởi động đầu buổi:** Vài phút ở Zone 1 giúp bạn chuyển từ trạng thái nghỉ sang vận động từ từ, trước khi lên các vùng cao hơn.
+2. **Hạ nhịp cuối buổi:** Thay vì dừng đột ngột sau đoạn chạy nhanh, đi bộ chậm vài phút để nhịp tim hạ xuống dần.
+3. **Ngày phục hồi chủ động:** Sau một buổi nặng, đi bộ nhẹ hay đạp xe chậm giúp bạn vẫn vận động mà không cộng thêm nhiều gánh nặng.
+
+Ngay cả khi chỉ ở vùng nhẹ, vận động vẫn tốt hơn không vận động. [S04]
+
+## Ví dụ một buổi phục hồi
+
+Ví dụ minh họa cho ngày sau buổi chạy nặng: 30 phút đi bộ ngoài công viên, nhịp tim chủ yếu quanh 115–130 lần/phút với người có RHR 60, HRmax 190. Biểu đồ phần lớn là Zone 1, có thể lẫn một ít Zone 0 khi bạn dừng chờ đèn đỏ. Với mục đích phục hồi, đó là kết quả đúng.
+
+## Vì sao đi bộ chậm mà vẫn lên Zone 1?
+
+Trời nóng, mệt mỏi hay một số loại thuốc có thể làm nhịp tim khác ngày thường. [S59] Nhịp tim nghỉ và nhịp tim tối đa trên thiết bị cũng được cập nhật từ dữ liệu của bạn, nên các mốc vùng có thể dịch chuyển theo thời gian. [S07]
+
+## Làm gì tiếp?
+
+- **Tính mốc Zone 1 của bạn** từ RHR và HRmax đang hiển thị trên <Tên App/>.
+- **Thêm 5–10 phút đầu và cuối buổi** ở Zone 1 (gợi ý thực hành, có thể điều chỉnh).
+- **Lên lịch một ngày phục hồi chủ động** sau buổi nặng nhất tuần.
+- **Kết hợp con số với cảm giác hơi thở;** khi hai thứ mâu thuẫn, ưu tiên cảm giác.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Nếu bạn có bệnh tim hoặc dùng thuốc ảnh hưởng nhịp tim, hãy hỏi nhân viên y tế về khoảng nhịp tim phù hợp. [S59]
+
+Dừng ngay nếu bạn choáng, khó thở bất thường hoặc đau ngực, dù chỉ đang ở Zone 1. Đau ngực dữ dội cần được xử trí cấp cứu. [S81]''',
+        'body_en': '''You take a 20-minute brisk walk after dinner, open <Tên App/> and see a chart that's almost entirely Zone 1. The first question is usually: "So does that even count as exercise?"
+
+It does. And Zone 1 can do more than you might think, especially when you know when to use it.
+
+## What heart rate is Zone 1 for you?
+
+The zones on <Tên App/> are based on **heart rate reserve (HRR)**, the range between your resting heart rate (RHR) and your maximum heart rate (HRmax). Zone 1 is 40% to just under 60% of HRR. [S06] [S07]
+
+The formula: **Heart rate at a threshold = RHR + percentage × (HRmax − RHR).**
+
+For example, with an RHR of 60 and an HRmax of 190 bpm, HRR is 190 − 60 = 130:
+
+- 40% threshold: 60 + 0.40 × 130 = **112 bpm**
+- 60% threshold: 60 + 0.60 × 130 = **138 bpm**
+
+So this person's Zone 1 is **112 to just under 138 bpm**. Below 112 is Zone 0, which covers resting and very light movement.
+
+If you read other material that uses % of maximum heart rate, the numbers will be much lower: 60% of 190 is only 114. The two methods differ, so always check whether a source is talking about %HRR or %HRmax. [S07]
+
+## What does Zone 1 feel like?
+
+You usually breathe steadily and can chat comfortably in long sentences. A leisurely walk, easy cycling on flat ground, slow swimming or dynamic stretching usually fall into this zone. This is only a rough description; everyone's sense of effort can differ.
+
+## Three times when Zone 1 is most useful
+
+1. **Warming up at the start:** A few minutes in Zone 1 helps you ease from rest into movement before moving up to higher zones.
+2. **Cooling down at the end:** Instead of stopping abruptly after a fast stretch, walk slowly for a few minutes so your heart rate comes down gradually.
+3. **Active recovery days:** After a hard session, an easy walk or a slow bike ride keeps you moving without adding much extra load.
+
+Even if it's only in the easy zone, moving is still better than not moving. [S04]
+
+## Example of a recovery session
+
+An illustrative example for the day after a hard run: 30 minutes walking in the park, with heart rate mostly around 115–130 bpm for someone with an RHR of 60 and HRmax of 190. The chart is mostly Zone 1, perhaps with a little Zone 0 while you wait at red lights. For a recovery session, that's exactly the right result.
+
+## Why does a slow walk still put you in Zone 1?
+
+Hot weather, fatigue or some medications can make your heart rate differ from usual. [S59] Your resting and maximum heart rates on the device are also updated from your data, so your zone thresholds can shift over time. [S07]
+
+## What to do next
+
+- **Work out your Zone 1 range** from the RHR and HRmax shown on <Tên App/>.
+- **Add 5–10 minutes at the start and end of a session** in Zone 1 (a practical suggestion you can adjust).
+- **Schedule an active recovery day** after your hardest session of the week.
+- **Combine the numbers with how your breathing feels;** when the two disagree, go with how you feel.
+
+## When should you stop training or see a doctor?
+
+If you have a heart condition or take medication that affects your heart rate, ask a health professional what heart rate range is right for you. [S59]
+
+Stop immediately if you feel dizzy, unusually short of breath or have chest pain, even if you're only in Zone 1. Severe chest pain needs emergency care. [S81]''',
     },
     {
         'n': 34,
@@ -294,45 +562,132 @@ Nếu nhịp tim ở mức nghỉ ban ngày vốn tăng cao do thiếu ngủ, u�
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Vùng nhịp tim 2',
-        'title_vi': 'Vùng nhịp tim 2 (Zone 2): xây nền tảng sức bền mà không quá tải',
-        'title_en': 'Heart Rate Zone 2: building aerobic endurance sustainably',
-        'summary_vi': 'Hiểu ngưỡng 60–70% HRR của Zone 2, cách nhận biết bằng bài kiểm tra trò chuyện và cách sắp xếp vào lịch tập hằng tuần.',
-        'takeaway_vi': 'Zone 2 là cường độ vừa ổn định giúp xây dựng sức bền tim mạch lâu dài với chi phí hồi phục tương đối thấp.',
-        'read_time': '5 phút',
-        'sources': ['S06', 'S07', 'S58', 'S63'],
+        'title_vi': 'Zone 2 là gì? Vì sao chạy "nhẹ" đúng vùng lại khó hơn bạn nghĩ',
+        'title_en': 'Heart Rate Zone 2: steady endurance work and why easy is hard',
+        'summary_vi': 'Zone 2 là khoảng 60% đến dưới 70% nhịp tim dự trữ. Bài viết giúp bạn tính mốc Zone 2, hiểu vì sao các nguồn khác nhau gọi tên vùng này khác nhau và cách giữ nhịp khi nhịp tim cứ trôi lên.',
+        'summary_en': 'Zone 2 runs from about 60% to just under 70% of your heart rate reserve. This article helps you work out your Zone 2 range, understand why different sources label this zone differently, and keep it steady when your heart rate keeps drifting up.',
+        'takeaway_vi': 'Giữ Zone 2 thường nghĩa là chạy chậm hơn bạn muốn; hãy để nhịp tim và hơi thở dẫn đường thay vì tốc độ quen thuộc.',
+        'takeaway_en': "Staying in Zone 2 usually means going slower than you'd like; let your heart rate and breathing lead the way instead of your usual pace.",
+        'read_time': '4–5 phút',
+        'read_time_en': '4–5 min',
+        'sources': ['S06', 'S07', 'S58', 'S59', 'S63', 'S81'],
         'hero_ref': ('LM_AC_01', 'inline'),
-        'hero_caption_vi': 'Hai người chạy bộ đều trên đường mòn ngoài trời; duy trì nhịp độ ổn định có thể trò chuyện là cách thực hành phổ biến của Zone 2.',
-        'hero_caption_en': 'Runners on an outdoor trail; maintaining a steady conversational pace is a common way to stay in Zone 2.',
-        'body': '''Trong các kế hoạch tập sức bền, Zone 2 thường chiếm phần lớn thời lượng tập mỗi tuần. Dù cảm giác không quá kiệt sức như chạy nước rút, đây lại là vùng giúp rèn luyện tim, phổi và hệ chuyển hóa hiếu khí một cách bền bỉ mà cơ thể vẫn hồi phục kịp cho ngày hôm sau.
+        'hero_caption_vi': 'Đạp xe đều nhịp trên đường quê; buổi tập ổn định, duy trì được lâu là kiểu buổi thường gắn với Zone 2.',
+        'hero_caption_en': 'Steady cycling on a country road; long, even sessions are the typical Zone 2 workout.',
+        'body': '''Bạn quyết định thử chạy Zone 2 vì nghe nói đó là cách xây sức bền. Năm phút đầu ổn, nhưng nhịp tim nhảy lên Zone 3 rất nhanh, và để giữ được Zone 2, bạn phải chạy chậm đến mức thấy ngại.
 
-Trên <Tên App/>, theo dõi thời gian ở Zone 2 giúp bạn kiểm tra xem các buổi “chạy nhẹ” có thực sự nhẹ đúng mục tiêu hay đang vô tình bị đẩy lên quá nhanh.
+Nếu bạn từng gặp cảnh này, bạn không đơn độc. Bài viết giúp bạn hiểu Zone 2 của mình và vì sao giữ đúng vùng lại khó đến vậy.
 
-## Ngưỡng nhịp tim của Zone 2
+## Zone 2 của bạn là bao nhiêu?
 
-Theo cấu hình phân vùng theo HRR tham khảo, **Zone 2 nằm trong khoảng 60% đến dưới 70% HRR**. [S06] [S07]
+Trên <Tên App/>, Zone 2 là từ 60% đến dưới 70% nhịp tim dự trữ (HRR). [S06] [S07]
 
-Với ví dụ **RHR = 60 bpm** và **HRmax = 190 bpm** (**HRR = 130 bpm**):
+Ví dụ với nhịp tim nghỉ 60 và nhịp tim tối đa 190 lần/phút (HRR = 130):
 
-- **Ngưỡng dưới (60% HRR):** 60 + 0,60 × 130 = **138 bpm**
-- **Ngưỡng trên (70% HRR):** 60 + 0,70 × 130 = **151 bpm**
+- Mốc 60%: 60 + 0,60 × 130 = **138 lần/phút**
+- Mốc 70%: 60 + 0,70 × 130 = **151 lần/phút**
 
-Do công thức dùng nhịp tim dự trữ (HRR), khoảng 138–150 bpm này thường cao hơn so với mốc 60–70% HRmax đơn thuần (114–133 bpm). Khi đối chiếu tài liệu bên ngoài, cần kiểm tra xem họ đang nói 60–70% của HRR hay HRmax. [S07]
+Zone 2 của người này là **138 đến dưới 151 lần/phút**.
 
-## Nhận biết Zone 2 bằng cảm giác hơi thở
+## Zone 2 có phải "cường độ vừa" theo khuyến nghị?
 
-Hướng dẫn của CDC mô tả cường độ vận động vừa là mức bạn thở sâu và nhanh hơn lúc nghỉ, bắt đầu ra mồ hôi nhẹ, **vẫn nói chuyện được thành câu nhưng không thể hát thoải mái**. [S58] Nếu bạn phải thở dốc từng từ ngắn, nhiều khả năng tốc độ hiện tại đã vượt qua Zone 2.
+Không hẳn, và đây là chỗ dễ nhầm. Mỗi hệ thống phân loại cường độ theo một cách khác nhau.
 
-## Vai trò của Zone 2 trong khuyến nghị sức khỏe
+AHA mô tả mức vừa vào khoảng 50–70% nhịp tim tối đa, mức mạnh khoảng 70–85%. [S59] Trong ví dụ trên, 138 ÷ 190 ≈ 73% và 151 ÷ 190 ≈ 79%. Như vậy, cùng một khoảng nhịp tim được gọi là Zone 2 theo %HRR nhưng lại rơi vào mức "mạnh" nếu tính theo bảng %HRmax của AHA.
 
-CDC và WHO khuyến nghị người lớn duy trì tối thiểu **150 phút vận động hiếu khí cường độ vừa mỗi tuần** (có thể chia thành 5 buổi × 30 phút). [S63] Zone 2 phù hợp với khung cường độ này vì:
+CDC thì dùng cảm nhận: mức vừa là khi bạn nói chuyện được nhưng không hát được, tương đương 5–6 trên thang 0–10. [S58] CDC cũng lưu ý cường độ là tương đối với từng người.
 
-1. Dễ duy trì liên tục từ 30–60 phút ở người đã quen vận động.
-2. Ít gây suy giảm sâu khả năng phục hồi ngày hôm sau so với các buổi Zone 4–5.
-3. Tạo nền tảng giúp tim bơm máu hiệu quả hơn trước khi tập các bài cường độ cao.
+Bài học: đừng mặc định "Zone 2 = mức vừa". Khi đọc tài liệu bên ngoài, kiểm tra họ dùng %HRR, %HRmax hay cảm nhận. [S07]
 
-## Bẫy thường gặp: chạy “nhẹ” nhưng nhịp tim lên Zone 3–4
+## Vì sao nhịp tim cứ trôi lên dù bạn chạy đều?
 
-Ở người mới tập hoặc trong ngày nắng nóng, độ ẩm cao, nhịp tim thường trôi dần lên cao (cardiac drift) dù tốc độ không đổi. Đừng cố chạy nhanh theo tốc độ quen; hãy giảm tốc hoặc xen kẽ đi bộ nhanh vài phút để đưa nhịp tim về lại Zone 2. Nếu có đau tức ngực hoặc chóng mặt, dừng tập ngay và đi kiểm tra y tế.''',
+Bạn có thể thấy trên biểu đồ: tốc độ không đổi, nhưng nửa sau buổi chạy nhịp tim cao dần. Trời nóng, mệt mỏi hoặc thuốc đều có thể ảnh hưởng đến nhịp tim. [S59] Ở người mới tập, tốc độ chạy "nhẹ" quen thuộc cũng có thể đã quá sức để giữ Zone 2.
+
+Cách xử lý đơn giản: giảm tốc, đi bộ nhanh xen kẽ vài phút, hoặc chọn cung đường bằng phẳng hơn.
+
+## Ví dụ một buổi Zone 2
+
+Ví dụ minh họa cho buổi 40 phút:
+
+- 10 phút đi bộ nhanh rồi chạy rất chậm để khởi động.
+- 25 phút chạy chậm, xen kẽ 1 phút đi bộ mỗi khi nhịp tim chạm khoảng 150.
+- 5 phút đi bộ thả lỏng.
+
+Sau buổi tập, xem biểu đồ phân bố vùng trên <Tên App/>. Nếu phần lớn 25 phút giữa nằm ở Zone 2, bạn đã làm đúng, dù tốc độ chậm hơn mong muốn.
+
+## Zone 2 đóng góp gì cho mục tiêu sức khỏe?
+
+CDC khuyến nghị người trưởng thành có ít nhất 150 phút vận động mức vừa hoặc 75 phút mức mạnh mỗi tuần, có thể chia nhỏ, ví dụ 30 phút trong 5 ngày. [S63] Các buổi Zone 2 đều đặn là một cách dễ duy trì để tích lũy số phút này. Hãy tự xếp loại theo cảm nhận của CDC thay vì chỉ dựa vào tên vùng.
+
+## Làm gì tiếp?
+
+- **Tính mốc Zone 2** từ RHR và HRmax trên <Tên App/>.
+- **Chạy theo nhịp tim, không theo tốc độ** trong 2–3 tuần đầu.
+- **Chấp nhận đi bộ xen kẽ;** đó không phải thất bại.
+- **Kiểm tra cảm giác:** nói được thành câu nhưng không hát được.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Nếu bạn có bệnh tim hoặc dùng thuốc ảnh hưởng nhịp tim, hãy hỏi nhân viên y tế về khoảng nhịp tim nên tập. [S59]
+
+Dừng ngay nếu bạn đau tức ngực, chóng mặt hoặc khó thở bất thường. Đau ngực dữ dội cần được xử trí cấp cứu. [S81]''',
+        'body_en': '''You decide to try Zone 2 running because you've heard it builds endurance. The first five minutes go fine, but your heart rate jumps into Zone 3 very quickly, and to stay in Zone 2 you have to run so slowly it feels a little embarrassing.
+
+If this sounds familiar, you're not alone. This article helps you understand your own Zone 2 and why staying in it is so hard.
+
+## What is your Zone 2?
+
+On <Tên App/>, Zone 2 is 60% to just under 70% of heart rate reserve (HRR). [S06] [S07]
+
+For example, with a resting heart rate of 60 and a maximum heart rate of 190 bpm (HRR = 130):
+
+- 60% threshold: 60 + 0.60 × 130 = **138 bpm**
+- 70% threshold: 60 + 0.70 × 130 = **151 bpm**
+
+This person's Zone 2 is **138 to just under 151 bpm**.
+
+## Is Zone 2 the "moderate intensity" in the guidelines?
+
+Not exactly, and this is where it's easy to get confused. Each system classifies intensity differently.
+
+The AHA describes moderate intensity as roughly 50–70% of maximum heart rate and vigorous as about 70–85%. [S59] In the example above, 138 ÷ 190 ≈ 73% and 151 ÷ 190 ≈ 79%. So the same heart rate range that counts as Zone 2 by %HRR falls into the "vigorous" band on the AHA's %HRmax chart.
+
+The CDC uses how the effort feels: moderate is when you can talk but not sing, equivalent to 5–6 on a 0–10 scale. [S58] The CDC also notes that intensity is relative to each person.
+
+The lesson: don't assume "Zone 2 = moderate". When you read outside material, check whether it uses %HRR, %HRmax or perceived effort. [S07]
+
+## Why does your heart rate keep drifting up when you're running steadily?
+
+You may see it on your chart: your pace stays the same, but in the second half of the run your heart rate creeps higher. Heat, fatigue or medication can all affect heart rate. [S59] For beginners, the "easy" pace you're used to may already be too hard to stay in Zone 2.
+
+A simple fix: slow down, mix in a few minutes of brisk walking, or pick a flatter route.
+
+## Example of a Zone 2 session
+
+An illustrative example for a 40-minute session:
+
+- 10 minutes of brisk walking, then very slow running to warm up.
+- 25 minutes of slow running, with a 1-minute walk whenever your heart rate reaches about 150.
+- 5 minutes of relaxed walking.
+
+After the session, check the zone breakdown chart on <Tên App/>. If most of the middle 25 minutes is in Zone 2, you did it right, even if your pace was slower than you hoped.
+
+## How does Zone 2 help your health goals?
+
+The CDC recommends that adults get at least 150 minutes of moderate activity or 75 minutes of vigorous activity a week, which can be split up, for example 30 minutes on 5 days. [S63] Regular Zone 2 sessions are an easy-to-sustain way to build up those minutes. Classify your sessions using the CDC's effort-based approach rather than relying on the zone name alone.
+
+## What to do next
+
+- **Work out your Zone 2 range** from the RHR and HRmax on <Tên App/>.
+- **Run by heart rate, not by pace** for the first 2–3 weeks.
+- **Accept walk breaks;** they're not a failure.
+- **Check how it feels:** you can speak in sentences but can't sing.
+
+## When should you stop training or see a doctor?
+
+If you have a heart condition or take medication that affects your heart rate, ask a health professional what heart rate range you should train in. [S59]
+
+Stop immediately if you have chest pain or tightness, dizziness or unusual shortness of breath. Severe chest pain needs emergency care. [S81]''',
     },
     {
         'n': 35,
@@ -340,43 +695,126 @@ CDC và WHO khuyến nghị người lớn duy trì tối thiểu **150 phút v�
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Vùng nhịp tim 3',
-        'title_vi': 'Vùng nhịp tim 3 (Zone 3): nhịp độ tempo, lợi ích và cách tránh mệt tích tụ',
-        'title_en': 'Heart Rate Zone 3: moderate-to-vigorous tempo effort and pacing',
-        'summary_vi': 'Giải thích khoảng 70–80% HRR của Zone 3, khác biệt với Zone 2 và cách phân bổ thời lượng hợp lý để không bị quá tải âm thầm.',
-        'takeaway_vi': 'Zone 3 giúp tăng sức bền tốc độ vừa phải, nhưng tập quá thường xuyên dễ gây mệt tích tụ mà không đạt hiệu quả tối đa của bài nặng.',
-        'read_time': '5 phút',
-        'sources': ['S06', 'S07', 'S58', 'S63'],
+        'title_vi': 'Zone 3 là gì? Khi "vừa đủ mệt" mỗi buổi lại khiến bạn chững lại',
+        'title_en': 'Heart Rate Zone 3: purposeful tempo work without the grey-zone trap',
+        'summary_vi': 'Zone 3 là khoảng 70% đến dưới 80% nhịp tim dự trữ. Bài viết giúp bạn tính mốc Zone 3, nhận ra thói quen tập mọi buổi ở mức lưng chừng và cách dùng Zone 3 có chủ đích trong tuần.',
+        'summary_en': 'Zone 3 runs from about 70% to just under 80% of your heart rate reserve. This article helps you work out your Zone 3 range, recognise the habit of doing every session at a middling effort, and use Zone 3 on purpose within your week.',
+        'takeaway_vi': 'Zone 3 hữu ích khi được dùng có chủ đích; nếu buổi nào cũng rơi vào đây, bạn mất cả ngày thật nhẹ để hồi phục lẫn buổi thật nặng có mục tiêu.',
+        'takeaway_en': 'Zone 3 is useful when you use it on purpose; if every session ends up here, you lose both the truly easy days you need to recover and the truly hard sessions with a clear goal.',
+        'read_time': '4–5 phút',
+        'read_time_en': '4–5 min',
+        'sources': ['S06', 'S07', 'S58', 'S59', 'S61', 'S63', 'S81'],
         'hero_ref': ('MW_SXH_06', 'hero'),
-        'hero_caption_vi': 'Người chạy bộ trên đường công viên; duy trì nhịp chạy đều đặn hơi nhanh hơn mức trò chuyện thoải mái thường đưa nhịp tim vào Zone 3.',
-        'hero_caption_en': 'A runner on a park path; holding a steady pace slightly faster than conversational jogging often reaches Zone 3.',
-        'body': '''Rất nhiều người tập phong trào có thói quen chạy hoặc đạp xe ở một tốc độ “vừa đủ thấy mệt” gần như mọi buổi trong tuần. Trên biểu đồ của <Tên App/>, phần lớn thời gian đó thường rơi vào Zone 3. Hiểu rõ Zone 3 giúp bạn tận dụng mặt tích cực của nó mà không rơi vào tình trạng ngày nào cũng mệt nhưng ít bứt phá.
+        'hero_caption_vi': 'Nhóm chạy đường dài lúc sáng sớm; nhịp chạy tempo đều và hơi nhanh thường đưa nhịp tim vào Zone 3.',
+        'hero_caption_en': 'Distance runners at dawn; a steady, slightly fast tempo pace often places heart rate in Zone 3.',
+        'body': '''Bạn chạy bốn buổi một tuần, buổi nào cũng ở tốc độ "vừa đủ thấy mệt". Không quá sức, cũng không nhẹ nhàng. Vài tháng trôi qua, bạn vẫn thấy mệt đều đều nhưng tốc độ không khá hơn.
 
-## Khoảng nhịp tim và cảm giác ở Zone 3
+Mở biểu đồ trên <Tên App/>, phần lớn thời gian thường nằm ở Zone 3. Đây không phải vùng xấu, nhưng nó cần được dùng có chủ đích.
 
-Theo thang HRR tham khảo, **Zone 3 nằm từ 70% đến dưới 80% HRR**. [S06] [S07]
+## Zone 3 của bạn là bao nhiêu?
 
-Tiếp tục ví dụ **RHR = 60 bpm, HRmax = 190 bpm** (**HRR = 130 bpm**):
+Zone 3 là từ 70% đến dưới 80% nhịp tim dự trữ (HRR). [S06] [S07]
 
-- **Ngưỡng dưới (70% HRR):** 60 + 0,70 × 130 = **151 bpm**
-- **Ngưỡng trên (80% HRR):** 60 + 0,80 × 130 = **164 bpm**
+Với ví dụ nhịp tim nghỉ 60, nhịp tim tối đa 190 lần/phút (HRR = 130):
 
-Ở vùng này, hơi thở trở nên gấp và sâu hơn rõ rệt. Theo thước đo talk test, bạn vẫn có thể nói cụm từ ngắn từ 3–5 chữ nhưng sẽ thấy khó khi muốn nói cả đoạn dài liên tục. [S58]
+- Mốc 70%: 60 + 0,70 × 130 = **151 lần/phút**
+- Mốc 80%: 60 + 0,80 × 130 = **164 lần/phút**
 
-## Lợi ích và giới hạn của Zone 3
+Zone 3 của người này là **151 đến dưới 164 lần/phút**.
 
-| Yếu tố | Điểm tích cực | Điểm cần cân nhắc |
+## Zone 3 cảm thấy thế nào?
+
+Hơi thở rõ ràng nặng hơn, nói chuyện được nhưng hay phải ngắt câu. Theo thang tự chấm 0–10 của CDC, mức mạnh bắt đầu từ khoảng 7–8. [S58] Nhiều người thấy Zone 3 nằm quanh ranh giới giữa vừa và mạnh, nhưng không có quy đổi chính xác giữa vùng nhịp tim và thang cảm nhận.
+
+## Vì sao tập mọi buổi ở Zone 3 dễ làm bạn chững lại?
+
+Tuyên bố đồng thuận về phục hồi trong thể thao nhấn mạnh tiến bộ đến từ sự cân bằng giữa tải tập và hồi phục. [S61] Khi buổi nào cũng ở mức lưng chừng, bạn hiếm có ngày đủ nhẹ để cơ thể hồi phục, cũng hiếm có buổi nặng được lên kế hoạch rõ ràng.
+
+Kết quả thường gặp là cảm giác mệt kéo dài mà không biết vì sao. Phản ứng này khác nhau ở mỗi người, nên hãy quan sát chính mình. [S61]
+
+## Ví dụ một tuần có Zone 3 đúng chỗ
+
+Ví dụ minh họa cho người tập 4 buổi/tuần:
+
+| Ngày | Buổi tập | Vùng chủ yếu |
 |---|---|---|
-| Tim mạch & sức bền | Rèn luyện khả năng duy trì nhịp độ trung bình-cao (tempo) [S63] | Tiêu hao glycogen và tạo mệt mỏi cao hơn Zone 2 |
-| Hồi phục | Phù hợp 1–2 buổi/tuần khi nền thể lực ổn | Nếu tập mọi buổi ở Zone 3 dễ gây mỏi kéo dài |
-| Độ chính xác | Ít sai lệch hơn các đoạn bứt tốc vài giây | Có thể trôi sang Zone 4 vào cuối buổi khi mất nước |
+| Thứ Hai | Chạy nhẹ 40 phút | Zone 1–2 |
+| Thứ Tư | Khởi động 10 phút, chạy đều 20 phút, thả lỏng 10 phút | Zone 3 ở đoạn giữa |
+| Thứ Sáu | Tập tạ toàn thân | Tùy bài |
+| Chủ Nhật | Chạy dài chậm 60 phút | Zone 2 |
 
-## Cách đưa Zone 3 vào lịch tập thông minh
+Trong ví dụ này, Zone 3 chỉ xuất hiện ở một đoạn 20 phút có mục tiêu rõ ràng, thay vì kéo dài cả tuần.
 
-1. **Dùng cho buổi tập nhịp độ (tempo) có chủ đích:** Ví dụ 20–30 phút chạy hoặc đạp xe giữ nhịp ổn định ở Zone 3 sau khi khởi động kỹ ở Zone 1–2.
-2. **Phân cực lịch tuần:** Nếu bạn tập 4–5 buổi/tuần, hãy giữ đa số thời lượng ở Zone 1–2 cho nền tảng hiếu khí, dành 1–2 buổi cho Zone 3 hoặc bài biến tốc Zone 4–5, thay vì buổi nào cũng chạy lưng chừng ở Zone 3.
-3. **Quan sát nhịp hồi phục sáng hôm sau:** Nếu sau các buổi Zone 3 liên tiếp bạn thấy nhịp tim nghỉ tăng nhẹ kéo dài và chân nặng nề, hãy hạ buổi kế tiếp về Zone 1–2 hoặc nghỉ ngơi. [S63]
+## Tính phút theo khuyến nghị thế nào?
 
-Nếu có triệu chứng đau ngực, choáng váng hoặc khó thở bất thường khi tăng nhịp độ, hãy dừng buổi tập và trao đổi với bác sĩ.''',
+CDC khuyến nghị ít nhất 150 phút mức vừa hoặc 75 phút mức mạnh mỗi tuần, hoặc kết hợp tương đương. [S63] Một phút mức mạnh tính tương đương hai phút mức vừa. Nếu một buổi Zone 3 khiến bạn thấy rất nặng theo cảm nhận, có thể tính phần đó là mức mạnh.
+
+## Làm gì tiếp?
+
+- **Đếm số buổi "lưng chừng"** trong 2 tuần gần nhất trên <Tên App/>.
+- **Chọn 1 buổi** làm buổi Zone 3 có chủ đích, có khởi động và thả lỏng.
+- **Hạ các buổi còn lại** xuống Zone 1–2 hoặc thay bằng tập sức mạnh.
+- **Ghi lại cảm giác** sau 3–4 tuần để so sánh.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Nếu bạn có bệnh tim, tăng huyết áp hoặc dùng thuốc ảnh hưởng nhịp tim, hãy hỏi nhân viên y tế trước khi tăng cường độ. [S59]
+
+Dừng ngay nếu đau ngực, choáng váng hoặc khó thở bất thường khi tăng tốc. Đau ngực dữ dội cần gọi cấp cứu. [S81]''',
+        'body_en': '''You run four times a week, every run at a pace that's "just tiring enough". Not too hard, not easy either. A few months go by, and you still feel steadily tired, yet you're no faster.
+
+Open the chart on <Tên App/> and most of your time is usually in Zone 3. It isn't a bad zone, but it needs to be used on purpose.
+
+## What is your Zone 3?
+
+Zone 3 is 70% to just under 80% of heart rate reserve (HRR). [S06] [S07]
+
+Using the example of a resting heart rate of 60 and a maximum heart rate of 190 bpm (HRR = 130):
+
+- 70% threshold: 60 + 0.70 × 130 = **151 bpm**
+- 80% threshold: 60 + 0.80 × 130 = **164 bpm**
+
+This person's Zone 3 is **151 to just under 164 bpm**.
+
+## What does Zone 3 feel like?
+
+Your breathing is noticeably heavier; you can talk but often have to break up your sentences. On the CDC's 0–10 self-rating scale, vigorous starts at around 7–8. [S58] Many people find Zone 3 sits around the boundary between moderate and vigorous, but there's no exact conversion between heart rate zones and the effort scale.
+
+## Why can doing every session in Zone 3 leave you stuck?
+
+A consensus statement on recovery in sport stresses that progress comes from balancing training load with recovery. [S61] When every session is at a middling effort, you rarely get a day easy enough for your body to recover, and rarely a clearly planned hard session either.
+
+A common result is lingering tiredness without knowing why. This response varies from person to person, so pay attention to your own. [S61]
+
+## Example of a week with Zone 3 in the right place
+
+An illustrative example for someone training 4 times a week:
+
+| Day | Session | Main zone |
+|---|---|---|
+| Monday | Easy 40-minute run | Zone 1–2 |
+| Wednesday | 10-minute warm-up, 20 minutes of steady running, 10-minute cool-down | Zone 3 in the middle section |
+| Friday | Full-body strength training | Depends on the exercise |
+| Sunday | Slow 60-minute long run | Zone 2 |
+
+In this example, Zone 3 appears only in one 20-minute block with a clear goal, instead of stretching across the whole week.
+
+## How do you count minutes toward the guidelines?
+
+The CDC recommends at least 150 minutes of moderate activity or 75 minutes of vigorous activity a week, or an equivalent combination. [S63] One minute of vigorous activity counts as two minutes of moderate activity. If a Zone 3 session feels very hard to you, you can count that part as vigorous.
+
+## What to do next
+
+- **Count your "middling" sessions** over the last 2 weeks on <Tên App/>.
+- **Pick 1 session** to be your purposeful Zone 3 session, with a warm-up and cool-down.
+- **Bring the remaining sessions down** to Zone 1–2, or swap them for strength training.
+- **Note how you feel** after 3–4 weeks so you can compare.
+
+## When should you stop training or see a doctor?
+
+If you have a heart condition or high blood pressure, or take medication that affects your heart rate, ask a health professional before increasing your intensity. [S59]
+
+Stop immediately if you have chest pain, light-headedness or unusual shortness of breath when you speed up. Severe chest pain calls for emergency help. [S81]''',
     },
     {
         'n': 36,
@@ -384,43 +822,122 @@ Nếu có triệu chứng đau ngực, choáng váng hoặc khó thở bất th�
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Vùng nhịp tim 4',
-        'title_vi': 'Vùng nhịp tim 4 (Zone 4): ngưỡng cường độ mạnh và bài tập ngắt quãng',
-        'title_en': 'Heart Rate Zone 4: vigorous threshold intervals and recovery demands',
-        'summary_vi': 'Hiểu ngưỡng 80–90% HRR của Zone 4, cách dùng trong tập ngắt quãng cường độ mạnh và yêu cầu phục hồi đi kèm.',
-        'takeaway_vi': 'Zone 4 là vùng tập cường độ mạnh giúp cải thiện tốc độ và công suất, đòi hỏi khởi động kỹ và thời gian phục hồi đủ giữa các buổi.',
-        'read_time': '5 phút',
-        'sources': ['S06', 'S07', 'S58', 'S59', 'S63'],
+        'title_vi': 'Zone 4 là gì? Tập ngắt quãng cường độ cao và đọc biểu đồ cho đúng',
+        'title_en': 'Heart Rate Zone 4: hard intervals and the recovery they demand',
+        'summary_vi': 'Zone 4 là khoảng 80% đến dưới 90% nhịp tim dự trữ. Bài viết giúp bạn tính mốc Zone 4, hiểu vì sao biểu đồ thường ghi ít phút Zone 4 hơn số phút bạn chạy nhanh, và cách xếp buổi nặng trong tuần.',
+        'summary_en': 'Zone 4 runs from about 80% to just under 90% of your heart rate reserve. This article helps you work out your Zone 4 range, understand why your chart often logs fewer Zone 4 minutes than the minutes you spent running fast, and how to schedule hard sessions in your week.',
+        'takeaway_vi': 'Zone 4 là vùng nặng có chủ đích: khởi động kỹ, chia thành hiệp ngắn và để đủ thời gian hồi phục giữa các buổi.',
+        'takeaway_en': 'Zone 4 is a purposefully hard zone: warm up thoroughly, break it into short intervals and allow enough recovery time between sessions.',
+        'read_time': '4–5 phút',
+        'read_time_en': '4–5 min',
+        'sources': ['S06', 'S07', 'S48', 'S58', 'S59', 'S61', 'S63', 'S81'],
         'hero_ref': ('MW_NUT_08', 'hero'),
-        'hero_caption_vi': 'Người chạy bộ bổ sung nước khi vận động cường độ cao; các bài tập ở vùng nhịp tim mạnh đòi hỏi bù nước và hồi phục hợp lý.',
-        'hero_caption_en': 'A runner hydrating during exercise; vigorous sessions require adequate hydration and recovery.',
-        'body': '''Khi bạn tăng tốc đến mức hơi thở dồn dập, câu nói bị ngắt quãng chỉ còn vài từ ngắn và đôi chân bắt đầu cảm thấy tích tụ mỏi nhanh hơn, nhịp tim thường đang tiến vào Zone 4. Đây là vùng cường độ mạnh mang lại nhiều kích thích cải thiện thể lực tim mạch nhưng cũng đặt yêu cầu hồi phục cao.
+        'hero_caption_vi': 'Tập máy chèo thuyền: các đoạn ngắt quãng nặng thường đẩy nhịp tim lên Zone 4 và cần thời gian phục hồi tương xứng.',
+        'hero_caption_en': 'Rowing-machine intervals: hard repeats often push heart rate into Zone 4 and need matching recovery.',
+        'body': '''Bạn vừa chạy 4 hiệp nhanh, mỗi hiệp 3 phút, thở dốc đến mức chỉ nói được vài từ. Về nhà mở <Tên App/>, biểu đồ lại ghi số phút Zone 4 ít hơn 12 phút bạn đã chạy nhanh. Thiết bị sai, hay bạn chưa đủ cố gắng?
 
-Trên <Tên App/>, biểu đồ thời gian ở Zone 4 giúp bạn kiểm soát tổng thời lượng tập nặng mỗi tuần thay vì tập quá dồn dập.
+Thường thì không phải cả hai. Bài viết giúp bạn đọc Zone 4 đúng cách và tập ở vùng này an toàn.
 
-## Ngưỡng Zone 4 và dấu hiệu nhận biết
+## Zone 4 của bạn là bao nhiêu?
 
-Trong hệ thống phân vùng theo HRR tham khảo, **Zone 4 tương ứng 80% đến dưới 90% HRR**. [S06] [S07]
+Zone 4 là từ 80% đến dưới 90% nhịp tim dự trữ (HRR). [S06] [S07]
 
-Với ví dụ **RHR = 60 bpm, HRmax = 190 bpm** (**HRR = 130 bpm**):
+Với ví dụ nhịp tim nghỉ 60, nhịp tim tối đa 190 lần/phút (HRR = 130):
 
-- **Ngưỡng dưới (80% HRR):** 60 + 0,80 × 130 = **164 bpm**
-- **Ngưỡng trên (90% HRR):** 60 + 0,90 × 130 = **177 bpm**
+- Mốc 80%: 60 + 0,80 × 130 = **164 lần/phút**
+- Mốc 90%: 60 + 0,90 × 130 = **177 lần/phút**
 
-Theo phân loại cường độ của CDC, đây là mức **vận động mạnh (vigorous intensity)**: bạn thở sâu và nhanh, chỉ nói được vài từ trước khi phải lấy hơi lại. [S58] [S63]
+Zone 4 của người này là **164 đến dưới 177 lần/phút**.
 
-## Vì sao nhịp tim thường “trễ” trong các bài ngắt quãng?
+Cảm giác thường gặp ở vùng này khớp với cách CDC mô tả mức mạnh: bạn không nói được quá vài từ mà không phải dừng lấy hơi. [S58] Đây là mô tả để tham khảo, không phải phép quy đổi chính xác.
 
-Khi bạn chạy biến tốc (interval) ngắn 30–60 giây, nhịp tim không tăng tức thì lên ngưỡng tối đa ở giây đầu tiên mà cần vài chục giây để bắt kịp nhu cầu oxy, đồng thời có độ trễ nhất định khi giảm tốc. Ngoài ra, cảm biến quang học ở cổ tay có thể cập nhật chậm hơn dây đeo ngực khi nhịp tim thay đổi đột ngột. Vì thế, hãy đọc Zone 4 kết hợp với cảm nhận gắng sức của buổi tập.
+## Vì sao biểu đồ ghi ít phút Zone 4 hơn bạn nghĩ?
 
-## Nguyên tắc tập an toàn ở Zone 4
+Nhìn đường nhịp tim của một bài ngắt quãng, bạn thường thấy nó tăng dần trong mỗi hiệp chứ không bật thẳng lên. Nửa đầu hiệp có thể vẫn nằm ở Zone 3, chỉ phần sau mới vào Zone 4. Khi bạn chuyển sang nghỉ, nhịp tim cũng hạ xuống từ từ.
 
-1. **Luôn khởi động 10–15 phút:** Đi từ Zone 1 lên Zone 2 trước khi bước vào các tổ chạy hoặc đạp xe ở Zone 4.
-2. **Dùng cấu trúc ngắt quãng:** Ví dụ 4–6 hiệp kéo dài 2–4 phút ở Zone 4, xen kẽ 2–3 phút đi bộ hoặc chạy rất chậm để nhịp tim hạ xuống.
-3. **Không xếp nhiều buổi Zone 4 liên tiếp:** Hướng dẫn người lớn của CDC nêu 75 phút vận động mạnh mỗi tuần đã đạt mức khuyến nghị cơ bản về cường độ mạnh; hãy xen kẽ ngày nhẹ hoặc nghỉ giữa các buổi nặng. [S63]
+Ngoài ra, dây đeo lỏng, vị trí đeo và chuyển động mạnh có thể gây nhiễu tín hiệu. [S48] Vì vậy, hãy đọc Zone 4 cùng cảm nhận gắng sức của bạn, đừng chỉ dựa vào con số.
 
-## Thận trọng y khoa
+## Ví dụ một buổi ngắt quãng
 
-Nếu bạn mới bắt đầu tập luyện, có tiền sử bệnh tim mạch, tăng huyết áp hoặc đang dùng thuốc làm thay đổi nhịp tim (như thuốc chẹn beta), hãy hỏi ý kiến bác sĩ trước khi tập ở vùng nhịp tim cao vì ngưỡng nhịp tim mục tiêu thông thường có thể không áp dụng. [S59] Dừng tập ngay nếu có đau thắt ngực, hoa mắt hoặc khó thở cấp.''',
+Ví dụ minh họa, không phải giáo án cho mọi người:
+
+- 10–15 phút khởi động, đi từ Zone 1 lên Zone 2.
+- 4 hiệp chạy nhanh, mỗi hiệp 3 phút.
+- Giữa các hiệp nghỉ 3 phút bằng đi bộ hoặc chạy rất chậm (3 quãng nghỉ).
+- 10 phút thả lỏng.
+
+Phần chính kéo dài 4 × 3 + 3 × 3 = 21 phút; cả buổi khoảng 41–46 phút. Trong 12 phút chạy nhanh, số phút được ghi ở Zone 4 có thể ít hơn vì nhịp tim cần thời gian để lên.
+
+## Bao nhiêu Zone 4 mỗi tuần là đủ?
+
+CDC cho biết 75 phút vận động mạnh mỗi tuần (hoặc kết hợp tương đương với mức vừa) đã đạt khuyến nghị cho người trưởng thành; nhiều hơn có thể mang thêm lợi ích. [S63] Bạn không cần dồn toàn bộ vào Zone 4.
+
+Điều quan trọng hơn là xen kẽ ngày nhẹ hoặc nghỉ sau buổi nặng. Tiến bộ đến từ sự cân bằng giữa tải và hồi phục, và mức chịu đựng khác nhau ở mỗi người. [S61]
+
+## Làm gì tiếp?
+
+- **Tính mốc Zone 4** từ RHR và HRmax trên <Tên App/>.
+- **Luôn khởi động trước** khi vào hiệp nhanh đầu tiên.
+- **Không xếp hai buổi Zone 4 vào hai ngày liền nhau** khi mới bắt đầu.
+- **Ghi cảm nhận 0–10** sau mỗi hiệp để đối chiếu với biểu đồ.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Nếu bạn mới bắt đầu tập, có bệnh tim, tăng huyết áp hoặc dùng thuốc ảnh hưởng nhịp tim, hãy hỏi nhân viên y tế trước khi tập ở vùng cao. Một số thuốc có thể làm nhịp tim tối đa và vùng mục tiêu thấp hơn. [S59]
+
+Dừng ngay nếu đau thắt ngực, hoa mắt hoặc khó thở cấp. Đau ngực dữ dội cần gọi cấp cứu. [S81]''',
+        'body_en': '''You've just run 4 fast intervals of 3 minutes each, breathing so hard you could only get out a few words. At home you open <Tên App/>, and the chart shows fewer Zone 4 minutes than the 12 minutes you spent running fast. Is the device wrong, or did you not push hard enough?
+
+Usually, neither. This article helps you read Zone 4 correctly and train in this zone safely.
+
+## What is your Zone 4?
+
+Zone 4 is 80% to just under 90% of heart rate reserve (HRR). [S06] [S07]
+
+Using the example of a resting heart rate of 60 and a maximum heart rate of 190 bpm (HRR = 130):
+
+- 80% threshold: 60 + 0.80 × 130 = **164 bpm**
+- 90% threshold: 60 + 0.90 × 130 = **177 bpm**
+
+This person's Zone 4 is **164 to just under 177 bpm**.
+
+The way this zone usually feels matches the CDC's description of vigorous activity: you can't say more than a few words without pausing for breath. [S58] This is a description for reference, not an exact conversion.
+
+## Why does the chart log fewer Zone 4 minutes than you expect?
+
+Look at the heart rate line for an interval session and you'll usually see it climb gradually during each interval rather than jumping straight up. The first half of an interval may still be in Zone 3, with only the later part reaching Zone 4. When you switch to recovery, your heart rate also comes down gradually.
+
+On top of that, a loose strap, wearing position and vigorous movement can disrupt the signal. [S48] So read Zone 4 together with how hard the effort feels, rather than relying on the number alone.
+
+## Example of an interval session
+
+An illustrative example, not a training plan for everyone:
+
+- 10–15 minutes of warm-up, moving from Zone 1 up to Zone 2.
+- 4 fast intervals of 3 minutes each.
+- 3 minutes of recovery between intervals, walking or jogging very slowly (3 recovery periods).
+- 10 minutes of cool-down.
+
+The main set lasts 4 × 3 + 3 × 3 = 21 minutes; the whole session takes about 41–46 minutes. Of the 12 minutes of fast running, fewer minutes may be logged in Zone 4 because your heart rate needs time to climb.
+
+## How much Zone 4 a week is enough?
+
+The CDC says 75 minutes of vigorous activity a week (or an equivalent combination with moderate activity) meets the guidelines for adults; more may bring additional benefits. [S63] You don't need to put all of it into Zone 4.
+
+What matters more is following hard sessions with easy days or rest. Progress comes from balancing load with recovery, and how much people can handle varies from person to person. [S61]
+
+## What to do next
+
+- **Work out your Zone 4 range** from the RHR and HRmax on <Tên App/>.
+- **Always warm up** before your first fast interval.
+- **Don't schedule Zone 4 sessions on two days in a row** when you're just starting out.
+- **Rate your effort 0–10** after each interval to compare with your chart.
+
+## When should you stop training or see a doctor?
+
+If you're new to exercise, have a heart condition or high blood pressure, or take medication that affects your heart rate, ask a health professional before training in the higher zones. Some medications can lower your maximum heart rate and target zones. [S59]
+
+Stop immediately if you have crushing chest pain, blurred vision or sudden shortness of breath. Severe chest pain calls for emergency help. [S81]''',
     },
     {
         'n': 37,
@@ -428,48 +945,122 @@ Nếu bạn mới bắt đầu tập luyện, có tiền sử bệnh tim mạch,
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Vùng nhịp tim 5',
-        'title_vi': 'Vùng nhịp tim 5 (Zone 5): nỗ lực tối đa, giới hạn thời gian và an toàn',
-        'title_en': 'Heart Rate Zone 5: near-maximal effort, short durations and safety limits',
-        'summary_vi': 'Giải thích khoảng 90–100% HRR của Zone 5, lý do vùng này chỉ duy trì được rất ngắn và cách kiểm tra lại HRmax nếu Zone 5 xuất hiện quá dễ.',
-        'takeaway_vi': 'Zone 5 phản ánh nỗ lực rất gần tối đa; chỉ nên xuất hiện ngắn trong các đoạn bứt tốc có kiểm soát và cần rà soát HRmax nếu thấy bất thường.',
-        'read_time': '5 phút',
-        'sources': ['S06', 'S07', 'S58', 'S59'],
+        'title_vi': 'Zone 5 là gì? Khi biểu đồ báo quá nhiều phút gắng sức tối đa',
+        'title_en': 'Heart Rate Zone 5: near-maximal effort and checking your max heart rate',
+        'summary_vi': 'Zone 5 là khoảng 90% đến 100% nhịp tim dự trữ, mức gắng sức gần tối đa và thường chỉ giữ được ngắn. Bài viết giải thích cách tính, vì sao Zone 5 đôi khi xuất hiện quá dễ và cách kiểm tra lại nhịp tim tối đa.',
+        'summary_en': 'Zone 5 runs from about 90% to 100% of your heart rate reserve, a near-maximal effort you can usually hold only briefly. This article explains how to calculate it, why Zone 5 sometimes shows up too easily, and how to double-check your maximum heart rate.',
+        'takeaway_vi': 'Nếu Zone 5 xuất hiện nhiều trong buổi tập bạn thấy chỉ hơi mệt, hãy kiểm tra nhịp tim tối đa và cách đeo trước khi kết luận về tim mình.',
+        'takeaway_en': "If Zone 5 shows up a lot in a workout that felt only a little tiring, check your maximum heart rate setting and how you're wearing the device before drawing conclusions about your heart.",
+        'read_time': '4–5 phút',
+        'read_time_en': '4–5 min',
+        'sources': ['S06', 'S07', 'S48', 'S58', 'S59', 'S81', 'S83'],
         'hero_ref': ('LM_AC_02', 'hero'),
-        'hero_caption_vi': 'Vận động viên chạy tốc độ trên đường chạy; vùng nhịp tim 5 tương ứng với những đoạn nỗ lực gần tối đa trong thời gian ngắn.',
-        'hero_caption_en': 'A track runner during high-intensity effort; Heart Rate Zone 5 corresponds to brief near-maximal exertion.',
-        'body': '''Zone 5 là đỉnh của thang phân vùng nhịp tim, đại diện cho những khoảnh khắc cơ thể hoạt động sát ngưỡng công suất tim mạch tối đa. Đây không phải vùng dành cho mọi buổi tập và càng không phải mục tiêu cần kéo dài càng lâu càng tốt.
+        'hero_caption_vi': 'Các vận động viên bật xuất phát chạy nước rút; Zone 5 là mức gắng sức gần tối đa, chỉ giữ được trong thời gian ngắn.',
+        'hero_caption_en': 'Sprinters driving out of the blocks; Zone 5 is near-maximal effort that can only be held briefly.',
+        'body': '''Bạn chạy một buổi bình thường, thấy hơi mệt nhưng vẫn kiểm soát được. Mở <Tên App/>, biểu đồ báo 20 phút ở Zone 5, vùng gắng sức gần tối đa. Bạn bắt đầu lo: tim mình có vấn đề gì không?
 
-Trên <Tên App/>, theo dõi Zone 5 giúp bạn nhận diện các đoạn bứt tốc cường độ rất cao — hoặc phát hiện sớm nếu ngưỡng nhịp tim tối đa (HRmax) trong hồ sơ đang đặt quá thấp.
+Trước khi lo lắng, hãy kiểm tra hai thứ đơn giản: nhịp tim tối đa đang được đặt là bao nhiêu, và dây có được đeo đúng không.
 
-## Ngưỡng Zone 5 là bao nhiêu?
+## Zone 5 của bạn là bao nhiêu?
 
-Theo mô hình HRR tham khảo, **Zone 5 nằm trong khoảng 90% đến 100% HRR**. [S06] [S07]
+Zone 5 là từ 90% đến 100% nhịp tim dự trữ (HRR). [S06] [S07]
 
-Với ví dụ **RHR = 60 bpm, HRmax = 190 bpm** (**HRR = 130 bpm**):
+Với ví dụ nhịp tim nghỉ 60, nhịp tim tối đa 190 lần/phút (HRR = 130):
 
-- **Ngưỡng dưới (90% HRR):** 60 + 0,90 × 130 = **177 bpm**
-- **Ngưỡng trên (100% HRR):** **190 bpm**
+- Mốc 90%: 60 + 0,90 × 130 = **177 lần/phút**
+- Mốc 100%: **190 lần/phút**
 
-Ở trạng thái thực tế của Zone 5, bạn gần như không thể nói chuyện, hơi thở cực kỳ gấp và thông thường chỉ duy trì được vài chục giây đến vài phút ngắn trong một lượt bứt tốc. [S58]
+Zone 5 của người này là **177 đến 190 lần/phút**.
 
-## Khi nào biểu đồ hiện nhiều Zone 5 bất thường?
+Ở vùng này, bạn gần như không nói được, chỉ vài từ là phải lấy hơi. [S58] Zone 5 thường chỉ duy trì được ngắn, trong các đoạn bứt tốc, không phải mục tiêu cho cả buổi.
 
-Nếu bạn đang chạy ở mức chỉ thấy hơi mệt nhưng biểu đồ lại báo tới 20–30 phút ở Zone 5, hãy kiểm tra hai khả năng trước khi kết luận tim mình đập quá nhanh:
+## Vì sao Zone 5 có thể xuất hiện quá dễ?
 
-| Nguyên nhân kỹ thuật | Cách kiểm tra |
-|---|---|
-| **HRmax ước tính bị thấp hơn thực tế** | Ví dụ bạn 40 tuổi, công thức thô lấy 180 bpm nhưng thực tế HRmax của bạn là 194 bpm → toàn bộ Zone 4 bị đẩy nhầm lên nhãn Zone 5. [S07] |
-| **Nhiễu tín hiệu quang học (cadence lock)** | Dây đeo lỏng khiến cảm biến bắt nhầm nhịp bước chân (~170–185 bước/phút) thành nhịp tim. |
+**Lý do 1: nhịp tim tối đa đặt thấp hơn thực tế.** Công thức theo tuổi chỉ là ước tính trung bình. AHA dùng 220 trừ tuổi [S59]; một nghiên cứu khác đề xuất 208 − 0,7 × tuổi, và ghi nhận độ chênh giữa từng người là đáng kể. [S83]
 
-## Nguyên tắc an toàn khi tập ở vùng gần tối đa
+Ví dụ minh họa: bạn 40 tuổi, nhịp tim nghỉ 60. Cả hai công thức đều cho khoảng 180 (220 − 40 = 180; 208 − 0,7 × 40 = 180). Giả sử nhịp tim tối đa thật của bạn là 194.
 
-1. **Thời lượng ngắn và có quãng nghỉ dài:** Thường chỉ dùng ở phần cuối các bài chạy biến tốc ngắn hoặc nước rút khi nền thể lực đã vững.
-2. **Hạ nhiệt đầy đủ sau đoạn bứt tốc:** Giảm dần tốc độ đi bộ chậm ở Zone 1 thay vì đứng khựng lại đột ngột.
-3. **Không cố “chạm trần” khi mệt hoặc thiếu ngủ:** Nếu cơ thể chưa phục hồi tốt, nỗ lực ở Zone 5 dễ làm giảm kỹ thuật vận động và tăng rủi ro chấn thương.
+| | HRmax đặt 180 | HRmax thật 194 |
+|---|---|---|
+| HRR | 120 | 134 |
+| Zone 4 | 156 đến dưới 168 | 167 đến dưới 181 |
+| Zone 5 | Từ 168 | Từ 181 |
 
-## Cảnh báo y khoa
+Khi chạy ở 170–180 lần/phút, thiết bị sẽ ghi Zone 5, dù thực ra bạn đang ở Zone 4. Không phải toàn bộ Zone 4 bị gán nhầm, nhưng phần trên của nó thì có, và đủ để biểu đồ trông đáng sợ hơn thực tế.
 
-American Heart Association (AHA) lưu ý các bảng nhịp tim mục tiêu chỉ là hướng dẫn trung bình cho người khỏe mạnh; người có bệnh tim mạch hoặc dùng thuốc kiểm soát nhịp tim cần hỏi bác sĩ về giới hạn nhịp tim an toàn. [S59] Ngừng tập ngay lập tức và tìm hỗ trợ y tế nếu thấy đau ngực, choáng ngất, đánh trống ngực bất thường hoặc khó thở dữ dội.''',
+Thiết bị có thể ước tính và cập nhật nhịp tim tối đa từ dữ liệu của bạn, và cho phép tùy chỉnh. [S07] Nếu bạn từng ghi được nhịp tim cao hơn mức đang đặt trong một buổi gắng sức thật sự, hãy cân nhắc kiểm tra lại cài đặt.
+
+**Lý do 2: tín hiệu bị nhiễu.** Dây đeo lỏng, vị trí đeo không phù hợp hoặc chuyển động mạnh có thể khiến cảm biến đọc sai, đôi khi bắt nhầm nhịp bước chân thành nhịp tim. [S48] Dấu hiệu dễ nhận: nhịp tim nhảy vọt lên đột ngột rồi giữ phẳng ở mức gần với tần số bước chạy.
+
+## Dùng Zone 5 an toàn thế nào?
+
+- Chỉ dùng trong đoạn bứt tốc ngắn khi nền thể lực đã vững.
+- Luôn khởi động trước và thả lỏng sau bằng đi bộ chậm, không dừng khựng lại.
+- Không cố "chạm trần" khi mệt hoặc thiếu ngủ; đó là lúc kỹ thuật dễ xuống và chấn thương dễ xảy ra.
+
+## Làm gì tiếp?
+
+- **Xem HRmax đang đặt** trên <Tên App/> và so với các buổi gắng sức gần đây.
+- **Siết lại dây và đổi vị trí đeo** nếu đường nhịp tim có những đoạn nhảy vọt bất thường.
+- **So sánh với cảm nhận:** nếu chỉ thấy 5–6/10 mà biểu đồ báo Zone 5, nhiều khả năng là vấn đề cài đặt hoặc tín hiệu.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+AHA lưu ý bảng nhịp tim mục tiêu chỉ là hướng dẫn trung bình; người có bệnh tim hoặc dùng thuốc nên hỏi nhân viên y tế về mức nhịp tim phù hợp. [S59] Nếu nhịp tim cao bất thường kèm cảm giác tim đập loạn, kể cả khi nghỉ, hãy đi khám.
+
+Dừng tập ngay và tìm hỗ trợ y tế nếu đau ngực, ngất hoặc gần ngất, hay khó thở dữ dội. Đau ngực dữ dội cần gọi cấp cứu. [S81]''',
+        'body_en': '''You go for an ordinary run and feel a bit tired but still in control. You open <Tên App/> and the chart shows 20 minutes in Zone 5, the near-maximal effort zone. You start to worry: is something wrong with my heart?
+
+Before you worry, check two simple things: what your maximum heart rate is set to, and whether you're wearing the strap correctly.
+
+## What is your Zone 5?
+
+Zone 5 is 90% to 100% of heart rate reserve (HRR). [S06] [S07]
+
+Using the example of a resting heart rate of 60 and a maximum heart rate of 190 bpm (HRR = 130):
+
+- 90% threshold: 60 + 0.90 × 130 = **177 bpm**
+- 100% threshold: **190 bpm**
+
+This person's Zone 5 is **177 to 190 bpm**.
+
+In this zone you can barely talk; a few words and you have to catch your breath. [S58] Zone 5 can usually be sustained only briefly, in short bursts of speed, and isn't a target for a whole session.
+
+## Why can Zone 5 show up too easily?
+
+**Reason 1: your maximum heart rate is set lower than it really is.** Age-based formulas are only average estimates. The AHA uses 220 minus your age [S59]; another study proposes 208 − 0.7 × age and notes that the variation between individuals is considerable. [S83]
+
+An illustrative example: you're 40 with a resting heart rate of 60. Both formulas give about 180 (220 − 40 = 180; 208 − 0.7 × 40 = 180). Suppose your true maximum heart rate is 194.
+
+| | HRmax set at 180 | True HRmax 194 |
+|---|---|---|
+| HRR | 120 | 134 |
+| Zone 4 | 156 to just under 168 | 167 to just under 181 |
+| Zone 5 | From 168 | From 181 |
+
+When you run at 170–180 bpm, the device will log Zone 5 even though you're actually in Zone 4. Not all of Zone 4 gets mislabelled, but the upper part does, and that's enough to make the chart look scarier than reality.
+
+The device can estimate and update your maximum heart rate from your data, and lets you customise it. [S07] If you've ever recorded a heart rate higher than your current setting during a genuinely all-out session, consider checking the setting again.
+
+**Reason 2: signal interference.** A loose strap, an unsuitable wearing position or vigorous movement can make the sensor misread, sometimes picking up your running cadence as your heart rate. [S48] An easy giveaway: heart rate suddenly leaps up and then stays flat at a level close to your step rate.
+
+## How do you use Zone 5 safely?
+
+- Use it only for short bursts of speed once you have a solid fitness base.
+- Always warm up first and cool down afterwards with a slow walk, rather than stopping dead.
+- Don't try to "hit the ceiling" when you're tired or short on sleep; that's when technique slips and injuries happen more easily.
+
+## What to do next
+
+- **Check the HRmax that's set** on <Tên App/> and compare it with your recent all-out sessions.
+- **Tighten the strap and change your wearing position** if your heart rate line has unusual sudden spikes.
+- **Compare with how it feels:** if it only feels like 5–6/10 but the chart says Zone 5, it's most likely a settings or signal problem.
+
+## When should you stop training or see a doctor?
+
+The AHA notes that target heart rate charts are only average guidelines; people with heart conditions or who take medication should ask a health professional what heart rate level is right for them. [S59] If you have an unusually high heart rate along with a feeling that your heart is racing irregularly, even at rest, see a doctor.
+
+Stop exercising immediately and seek medical help if you have chest pain, faint or nearly faint, or have severe shortness of breath. Severe chest pain calls for emergency help. [S81]''',
     },
     {
         'n': 38,
@@ -477,43 +1068,132 @@ American Heart Association (AHA) lưu ý các bảng nhịp tim mục tiêu ch�
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Khái niệm nhịp tim tối đa',
-        'title_vi': 'Nhịp tim tối đa (HRmax) là gì? Vì sao công thức theo tuổi chỉ là ước tính',
-        'title_en': 'What maximum heart rate means and why age formulas are only estimates',
-        'summary_vi': 'Phân biệt HRmax với nhịp tim nghỉ, xem hạn chế của công thức 220 − tuổi hay Tanaka và lý do HRmax thay đổi theo từng người.',
-        'takeaway_vi': 'HRmax là nhịp cao nhất tim có thể đạt khi gắng sức tối đa; công thức theo tuổi có sai số cá nhân lớn nên chỉ là điểm khởi đầu.',
-        'read_time': '5 phút',
-        'sources': ['S07', 'S59', 'S48', 'S83'],
+        'title_vi': 'Nhịp tim tối đa (HRmax) là gì? Vì sao công thức theo tuổi chỉ là điểm xuất phát',
+        'title_en': 'What is maximum heart rate, and why age formulas are only a starting point',
+        'summary_vi': 'HRmax là mốc trên để chia vùng nhịp tim, không phải thước đo thể lực. Bài so sánh công thức 220 − tuổi và 208 − 0,7 × tuổi, kèm ví dụ cho thấy lệch vài nhịp làm vùng tập dịch chuyển ra sao.',
+        'summary_en': "Max heart rate is the upper anchor for your heart rate zones, not a measure of fitness. This article compares the 220 − age and 208 − 0.7 × age formulas, with an example showing how a few beats' difference shifts your training zones.",
+        'takeaway_vi': 'HRmax chủ yếu đi theo tuổi và khác nhau giữa từng người; công thức chỉ cho con số trung bình, hãy dùng làm điểm khởi đầu và cập nhật khi có kết quả kiểm tra đáng tin cậy.',
+        'takeaway_en': 'Max heart rate mostly tracks age and varies from person to person; formulas only give an average, so use one as a starting point and update it when you have a reliable test result.',
+        'read_time': '4 phút',
+        'read_time_en': '4 min',
+        'sources': ['S06', 'S07', 'S48', 'S59', 'S81', 'S83'],
         'hero_ref': ('LM_RC_02', 'hero'),
-        'hero_caption_vi': 'Thiết bị theo dõi nhịp tim hiển thị chỉ số theo phút (bpm); nhịp tim tối đa dùng để neo các vùng tập chứ không phải mục tiêu phải đạt hằng ngày.',
-        'hero_caption_en': 'A heart rate monitor displaying beats per minute; maximum heart rate anchors training zones rather than serving as a daily goal.',
-        'body': '''Khi thiết lập hồ sơ trên <Tên App/>, nhịp tim tối đa (**HRmax — Maximum Heart Rate**) là một trong những con số quan trọng nhất vì mọi vùng nhịp tim từ Zone 1 đến Zone 5 đều được neo vào nó. Tuy nhiên, hiểu nhầm HRmax là “mức tim càng cao càng khỏe” hoặc tin tuyệt đối vào công thức trừ tuổi là hai sai sót rất hay gặp.
+        'hero_caption_vi': 'Người chạy xem đồng hồ sau buổi tập; nhịp tim tối đa của từng người có thể lệch khá xa con số tính theo tuổi.',
+        'hero_caption_en': 'A runner checks her watch after training; individual maximum heart rate can differ widely from age formulas.',
+        'body': '''Bạn vừa cài <Tên App/>, nhập tuổi 35 và thấy nhịp tim tối đa được ước tính khoảng 185 nhịp/phút. Anh bạn cùng tuổi lại khoe đồng hồ ghi được 196 nhịp/phút trong một buổi chạy dốc. Vậy ai đúng?
 
-## HRmax là gì và khác gì nhịp tim nghỉ?
+Có thể cả hai. Con số tính theo tuổi chỉ là điểm xuất phát.
 
-**HRmax** là số lần tim co bóp tối đa mỗi phút mà cơ thể đạt được khi gắng sức tối đa có thể. Khác với nhịp tim nghỉ (RHR) thường giảm xuống khi thể lực tim mạch cải thiện, **HRmax chủ yếu phụ thuộc yếu tố di truyền và giảm dần theo tuổi tác**, hầu như không tăng lên nhờ tập luyện. [S07] [S83]
+## HRmax là gì, và có phải càng cao càng khỏe?
 
-Vì vậy, một người có HRmax 195 bpm không tự nhiên “khỏe hơn” người có HRmax 178 bpm ở cùng độ tuổi. Ý nghĩa của HRmax là giúp chuẩn hóa vùng tập cho riêng từng người.
+HRmax (Maximum Heart Rate) là nhịp tim cao nhất cơ thể đạt được khi gắng sức đến mức tối đa. App dùng giá trị này làm mốc trên, cùng với nhịp tim nghỉ, để chia các vùng nhịp tim cho riêng bạn. [S07]
 
-## Vì sao công thức theo tuổi có sai số lớn?
+Khác với nhịp tim nghỉ, HRmax không phải thước đo thể lực. Một phân tích tổng hợp lớn cho thấy HRmax chủ yếu đi theo tuổi, giảm dần khi ta lớn tuổi, và hầu như không khác nhau giữa nam với nữ hay giữa người vận động nhiều với người ít vận động. [S83]
 
-Hai công thức phổ biến trong tài liệu y học và thể thao là:
+Vì vậy, HRmax 195 không có nghĩa là "khỏe hơn" người cùng tuổi có HRmax 178.
 
-| Công thức | Ví dụ ở tuổi 35 | Ghi nhận từ bằng chứng |
+## Hai công thức phổ biến cho ra con số nào?
+
+Công thức quen thuộc nhất là **220 − tuổi**. Hiệp hội Tim mạch Hoa Kỳ (AHA) coi các con số này là mức trung bình, chỉ nên dùng làm hướng dẫn chung. [S59]
+
+Năm 2001, nhóm nghiên cứu của Tanaka gộp dữ liệu từ 351 nghiên cứu với hơn 18.000 người, rồi kiểm tra lại trong phòng thí nghiệm, và đề xuất công thức **208 − 0,7 × tuổi**. Nhóm này cũng nhận xét công thức 220 − tuổi cho số thấp hơn thực tế ở người lớn tuổi. [S83]
+
+| Tuổi | 220 − tuổi | 208 − 0,7 × tuổi |
 |---|---|---|
-| **220 − tuổi** (ước tính phổ thông) [S59] | 185 bpm | Bảng tham khảo trung bình đơn giản, dễ lệch nhiều ở người lớn tuổi hoặc vận động viên |
-| **208 − 0,7 × tuổi** (Tanaka, 2001) [S83] | 183–184 bpm | Phân tích trên nhóm mẫu rộng cho thấy độ lệch chuẩn cá nhân vẫn quanh ±10 bpm [S83] |
+| 25 | 195 | 190,5 |
+| 40 | 180 | 180 |
+| 65 | 155 | 162,5 |
 
-Với độ lệch chuẩn khoảng 10 nhịp/phút, hai người cùng 35 tuổi hoàn toàn có thể có HRmax thực tế cách nhau 15–20 bpm (ví dụ một người 173 bpm, người kia 193 bpm). [S83] Nếu giữ nguyên số ước tính theo tuổi khi thực tế của bạn lệch xa, toàn bộ các vùng Zone 1–5 trên <Tên App/> sẽ bị dịch chuyển theo. [S07]
+Ở tuổi 40, hai công thức cho cùng kết quả. Dưới 40 tuổi, chúng chênh nhau vài nhịp; trên 40 tuổi, khoảng cách tăng dần, đến 65 tuổi đã lệch khoảng 7–8 nhịp.
 
-## Những yếu tố làm đỉnh nhịp tim đọc được bị sai lệch
+## Vì sao HRmax thật của bạn có thể lệch xa công thức?
 
-1. **Nhiễu cảm biến khi vận động tay mạnh:** Dây đeo cổ tay bị lỏng có thể ghi nhận gai nhịp giả cao hơn HRmax thật. [S48]
-2. **Môn thể thao khác nhau:** Đạp xe hoặc bơi lội thường cho đỉnh nhịp tim thấp hơn vài nhịp so với chạy bộ hết sức vì số lượng nhóm cơ tham gia và tư thế cơ thể khác nhau.
-3. **Thuốc và tình trạng sức khỏe:** Thuốc chẹn beta hoặc một số thuốc tim mạch làm giảm rõ rệt nhịp tim tối đa đạt được. [S59]
+Cả hai công thức đều là đường trung bình vẽ qua dữ liệu của rất nhiều người. Từng cá nhân vẫn phân tán quanh đường đó, nên hai người cùng tuổi có thể có HRmax thật khác nhau đáng kể. [S83] Ví dụ minh họa: hai người 35 tuổi, một người đo được 175, người kia 195, đều không có gì bất thường.
 
-## Khi nào nên kiểm tra hoặc cập nhật?
+Một số loại thuốc cũng làm nhịp tim tối đa và vùng nhịp mục tiêu thấp hơn. [S59]
 
-Không nên tự ý chạy thử nghiệm gắng sức tối đa một mình nếu bạn trên 40 tuổi ít vận động hoặc có yếu tố nguy cơ tim mạch. Hãy tham vấn nhân viên y tế nếu muốn thực hiện bài kiểm tra gắng sức chuẩn, và luôn dừng tập ngay nếu xuất hiện đau ngực, chóng mặt hay hụt hơi bất thường. [S59]''',
+Ngoài ra, đỉnh mà đồng hồ ghi được chưa chắc là HRmax. Dây đeo lỏng hay cổ tay vung mạnh có thể tạo gai nhịp giả. [S48] Ngược lại, nếu bạn chưa từng tập thật nặng thì đỉnh đã ghi chỉ là đỉnh của những buổi đó, chưa phải trần của cơ thể.
+
+## HRmax lệch vài nhịp thì vùng tập thay đổi bao nhiêu?
+
+App tính vùng theo nhịp tim dự trữ (HRR): **mốc vùng = nhịp nghỉ + tỷ lệ % × (HRmax − nhịp nghỉ)**. Zone 2 bắt đầu từ 60% HRR, Zone 4 từ 80% HRR. [S06] [S07]
+
+Ví dụ minh họa: một người 65 tuổi, nhịp nghỉ 60.
+
+- Dùng 220 − tuổi (HRmax 155): HRR = 95. Zone 2 bắt đầu từ 60 + 0,6 × 95 = **117**; Zone 4 từ 60 + 0,8 × 95 = **136**.
+- Dùng Tanaka (HRmax làm tròn 162): HRR = 102. Zone 2 bắt đầu từ khoảng **121**; Zone 4 từ khoảng **142**.
+
+Chênh 7 nhịp ở HRmax kéo các mốc vùng dịch lên 4–6 nhịp. Một buổi đạp xe ở 138 nhịp/phút sẽ được tính là Zone 4 theo cách thứ nhất, nhưng chỉ là Zone 3 theo cách thứ hai.
+
+## Làm gì tiếp?
+
+- Cứ tập với giá trị ước tính ban đầu; không cần tự làm bài kiểm tra tối đa chỉ để "hoàn thiện hồ sơ".
+- Nếu đã có kết quả từ một bài kiểm tra gắng sức có người giám sát, hãy nhập giá trị đó vào <Tên App/>. [S07]
+- Thấy một đỉnh cao bất thường? Mở biểu đồ xem đó là một gai nhọn đơn lẻ hay một đoạn tăng dần khi bạn thật sự tăng tốc.
+- Nếu đang dùng thuốc tim mạch hoặc thuốc ảnh hưởng nhịp tim, hỏi bác sĩ nên tập ở mức nhịp nào. [S59]
+
+## Khi nào cần đi khám?
+
+Nếu bạn có bệnh tim hoặc đang dùng thuốc, hãy hỏi nhân viên y tế về mức nhịp tim phù hợp trước khi tăng cường độ. [S59] Đừng tự thử gắng sức tối đa một mình nếu đã lâu không vận động.
+
+Dừng tập ngay và gọi cấp cứu nếu xuất hiện đau hoặc tức ngực, khó thở bất thường, choáng váng hay ngất. Đây có thể là dấu hiệu của cơn đau tim. [S81]''',
+        'body_en': '''You've just installed <Tên App/>, entered your age as 35, and see your max heart rate estimated at about 185 bpm. Then a friend the same age boasts that his watch logged 196 bpm on a hill run. So who's right?
+
+Possibly both. The age-based number is only a starting point.
+
+## What is max heart rate, and is higher better?
+
+Max heart rate (HRmax) is the highest heart rate your body reaches at all-out effort. The app uses it as the upper anchor, together with your resting heart rate, to set heart rate zones that are personal to you. [S07]
+
+Unlike resting heart rate, HRmax is not a measure of fitness. A large meta-analysis found that HRmax mostly tracks age, falling gradually as we get older, and barely differs between men and women or between active and sedentary people. [S83]
+
+So an HRmax of 195 doesn't make you "fitter" than someone your age whose HRmax is 178.
+
+## What numbers do the two common formulas give?
+
+The best-known formula is **220 − age**. The American Heart Association (AHA) treats these figures as averages, to be used only as a general guide. [S59]
+
+In 2001, Tanaka's research group pooled data from 351 studies covering more than 18,000 people, checked it again in the lab, and proposed the formula **208 − 0.7 × age**. The group also noted that 220 − age underestimates HRmax in older adults. [S83]
+
+| Age | 220 − age | 208 − 0.7 × age |
+|---|---|---|
+| 25 | 195 | 190.5 |
+| 40 | 180 | 180 |
+| 65 | 155 | 162.5 |
+
+At 40, the two formulas agree. Below 40 they differ by a few beats; above 40 the gap widens, reaching about 7–8 beats by age 65.
+
+## Why might your real HRmax be far from the formula?
+
+Both formulas are average lines drawn through data from a great many people. Individuals still scatter around that line, so two people of the same age can have quite different true HRmax values. [S83] To illustrate: two 35-year-olds, one measured at 175 and the other at 195, and neither is anything unusual.
+
+Some medications also lower your maximum heart rate and target zones. [S59]
+
+On top of that, the peak your watch records isn't necessarily your HRmax. A loose strap or a hard-swinging wrist can create false spikes. [S48] On the other hand, if you've never trained really hard, your recorded peak is just the peak of those sessions, not your body's ceiling.
+
+## How much do your zones change if HRmax is off by a few beats?
+
+The app sets zones using heart rate reserve (HRR): **zone threshold = resting HR + % × (HRmax − resting HR)**. Zone 2 starts at 60% HRR and Zone 4 at 80% HRR. [S06] [S07]
+
+An illustrative example: a 65-year-old with a resting heart rate of 60.
+
+- Using 220 − age (HRmax 155): HRR = 95. Zone 2 starts at 60 + 0.6 × 95 = **117**; Zone 4 at 60 + 0.8 × 95 = **136**.
+- Using Tanaka (HRmax rounded to 162): HRR = 102. Zone 2 starts at about **121**; Zone 4 at about **142**.
+
+A 7-beat difference in HRmax pushes the zone thresholds up by 4–6 beats. A bike ride at 138 bpm counts as Zone 4 under the first method, but only Zone 3 under the second.
+
+## What to do next
+
+- Just train with the initial estimate; there's no need to do a max test yourself only to "complete your profile".
+- If you already have a result from a supervised exercise stress test, enter that value in <Tên App/>. [S07]
+- Spotted an unusually high peak? Open the chart and check whether it's a single sharp spike or a gradual climb from when you genuinely picked up the pace.
+- If you take heart medication or medicines that affect heart rate, ask your doctor what heart rate range to train in. [S59]
+
+## When should you see a doctor?
+
+If you have heart disease or take medication, ask a health professional about a suitable heart rate range before stepping up the intensity. [S59] Don't try an all-out effort on your own if you haven't been active for a long time.
+
+Stop exercising immediately and call emergency services if you get chest pain or tightness, unusual shortness of breath, dizziness or fainting. These can be signs of a heart attack. [S81]''',
     },
     {
         'n': 39,
@@ -521,49 +1201,112 @@ Không nên tự ý chạy thử nghiệm gắng sức tối đa một mình n�
         'category': 'Activity',
         'sub_topic': 'Vận động',
         'metric': 'Nhịp tim trung bình',
-        'title_vi': 'Nhịp tim trung bình (Avg HR): vì sao hai buổi cùng 135 bpm vẫn khác hẳn nhau',
-        'title_en': 'Understanding average heart rate and why session distribution matters',
-        'summary_vi': 'Giải thích cách đọc nhịp tim trung bình trong buổi tập và cả ngày, kèm ví dụ so sánh chạy đều và tập ngắt quãng cùng Avg HR.',
-        'takeaway_vi': 'Nhịp tim trung bình tóm tắt cả khoảng thời gian nên dễ che khuất các đỉnh gắng sức cao; luôn đọc cùng phân bố vùng nhịp tim.',
-        'read_time': '4–5 phút',
-        'sources': ['S59', 'S58', 'S06', 'S48'],
+        'title_vi': 'Nhịp tim trung bình: vì sao hai buổi cùng 135 nhịp/phút lại mệt khác hẳn nhau',
+        'title_en': 'Average heart rate: why two sessions at 135 bpm can feel completely different',
+        'summary_vi': 'Nhịp tim trung bình gộp cả khởi động, nghỉ và hạ nhiệt vào một con số. Ví dụ hai buổi 40 phút có cùng trung bình 135 cho thấy vì sao cần đọc kèm thời gian theo vùng và cảm nhận gắng sức.',
+        'summary_en': 'Average heart rate folds your warm-up, rest breaks and cool-down into a single number. An example of two 40-minute sessions with the same 135 bpm average shows why you should read it alongside time in zones and how hard the session felt.',
+        'takeaway_vi': 'Nhịp tim trung bình hữu ích để so các buổi cùng kiểu bài, nhưng che mất các đỉnh gắng sức; hãy đọc cùng thời gian theo vùng, nhịp cao nhất và cảm nhận của bạn.',
+        'takeaway_en': 'Average heart rate is useful for comparing sessions of the same type, but it hides your hardest efforts; read it alongside time in zones, your peak heart rate and how you felt.',
+        'read_time': '4 phút',
+        'read_time_en': '4 min',
+        'sources': ['S06', 'S48', 'S58', 'S59', 'S60', 'S80'],
         'hero_ref': ('LM_RC_01', 'inline'),
-        'hero_caption_vi': 'Minh họa khoảng nhịp tim liên tiếp trên điện tâm đồ; trung bình số nhịp mỗi phút chỉ cho thấy mức chung mà bỏ qua độ dao động trong buổi.',
-        'hero_caption_en': 'Illustration of sequential heartbeat intervals on an ECG; an average rate summarizes the period while masking fluctuations.',
-        'body': '''Sau khi kết thúc một buổi tập, con số đầu tiên nhiều người nhìn vào là **Average Heart Rate (nhịp tim trung bình)**. Thấy Avg HR hôm nay là 135 bpm và tuần trước cũng là 135 bpm, bạn dễ nghĩ hai buổi có độ nặng tương đương. Nhưng trung bình cộng luôn có điểm mù khi che giấu biên độ dao động bên trong.
+        'hero_caption_vi': 'Nhóm đạp xe trên đường; hai buổi có cùng nhịp tim trung bình vẫn có thể khác nhau nhiều về cách phân bố gắng sức.',
+        'hero_caption_en': 'Cyclists on the road; two rides with the same average heart rate can distribute effort very differently.',
+        'body': '''Hai buổi tối liền, bạn tập 40 phút và <Tên App/> đều báo nhịp tim trung bình 135 nhịp/phút. Buổi đầu bạn chạy đều, vừa chạy vừa nói chuyện được. Buổi sau chạy biến tốc, về nhà mệt rã rời.
 
-Trên <Tên App/>, đặt Avg HR cạnh biểu đồ thời gian theo từng vùng nhịp tim giúp bạn hiểu đúng bản chất buổi tập đã qua.
+Cùng một con số mà cảm giác khác hẳn. Lý do nằm ở chính cách tính trung bình.
 
-## Nhịp tim trung bình đo điều gì?
+## Nhịp tim trung bình thực ra cho bạn biết gì?
 
-**Average Heart Rate** là giá trị trung bình của toàn bộ các nhịp tim ghi được trong một khoảng thời gian — có thể là suốt một buổi tập 45 phút, suốt đêm ngủ hoặc cả 24 giờ. Với buổi tập có khởi động chậm 10 phút, tập chính 25 phút và hạ nhiệt 10 phút, khoảng khởi động và hạ nhiệt kéo Avg HR xuống thấp hơn đáng kể so với phần tập chính.
+Nhịp tim trung bình (Average Heart Rate, Avg HR) là mức chung của mọi nhịp tim ghi được trong một khoảng thời gian: một buổi tập, một đêm ngủ hay cả ngày. Nó gộp tất cả vào một con số, kể cả lúc khởi động, lúc nghỉ giữa hiệp và lúc hạ nhiệt.
 
-## Ví dụ: Hai buổi tập 40 phút cùng Avg HR = 135 bpm
+Con số này hữu ích để so những buổi cùng kiểu bài. Nhưng nó không cho biết nhịp tim đã dao động lên xuống thế nào, và cũng không cho biết bạn đã ở vùng cao bao lâu.
 
-Giả sử một người có Zone 2 ở 138–150 bpm và Zone 4 ở 164–177 bpm [S06] thực hiện hai buổi tập khác nhau:
+## Ví dụ: hai buổi 40 phút, cùng 135 nhịp/phút
 
-| Đặc điểm | Buổi A: Chạy bộ đều | Buổi B: Tập sức mạnh + nước rút ngắt quãng |
+Giả sử một người có nhịp nghỉ 60 và HRmax 190. Theo cách chia vùng bằng nhịp tim dự trữ, Zone 2 của họ là khoảng 138–151 và Zone 4 khoảng 164–177 nhịp/phút. [S06] Các số dưới đây là ví dụ minh họa.
+
+| | Buổi A: chạy đều | Buổi B: chạy biến tốc |
 |---|---|---|
-| Cấu trúc 40 phút | 5 phút khởi động + 30 phút chạy đều + 5 phút đi bộ | 8 hiệp chạy dốc/nâng tạ nặng 45 giây, nghỉ 3 phút giữa hiệp |
-| Dao động nhịp tim | Ổn định quanh 132–142 bpm | Lên 172 bpm lúc tập, tụt xuống 105 bpm lúc nghỉ |
-| **Average Heart Rate** | **135 bpm** | **135 bpm** |
-| Tác động lên cơ thể | Chủ yếu kích thích hiếu khí nhẹ (Zone 1–2) | Kích thích mạnh tim mạch đỉnh (Zone 4) và mỏi cơ cao |
+| Cấu trúc | 5 phút khởi động (~115) + 30 phút chạy đều (~141) + 5 phút đi bộ (~120) | 10 phút khởi động (~115) + 8 lần × [1 phút chạy nhanh (~170) + 2 phút chạy chậm (~140)] + 6 phút hạ nhiệt (~110) |
+| Vùng của phần chính | Zone 2 | 8 phút ở Zone 4 |
+| Avg HR | (5×115 + 30×141 + 5×120) ÷ 40 ≈ **135** | (10×115 + 8×170 + 16×140 + 6×110) ÷ 40 ≈ **135** |
 
-Nhìn vào bảng trên, dù Avg HR giống hệt nhau, nhu cầu hồi phục và tải lên cơ bắp của Buổi B cao hơn nhiều so với Buổi A, và cảm nhận hơi thở theo bài kiểm tra trò chuyện của hai buổi cũng khác hẳn. [S58]
+Cùng trung bình 135, nhưng buổi B có 8 phút ở Zone 4, trong khi buổi A không có phút nào. Trong các đoạn chạy nhanh, bạn khó nói được hết một câu. Ở buổi A, bạn vẫn trò chuyện thoải mái. Bài kiểm tra "nói chuyện" này là cách đơn giản để cảm nhận cường độ. [S58]
 
-## Vì sao Avg HR cả ngày (24h) biến động?
+## Vì sao cảm giác mệt lại khác nhau đến vậy?
 
-Ngoài buổi tập, nhiều yếu tố đời thường làm nhịp tim trung bình trong ngày tăng nhẹ dù bạn không tập nặng hơn: [S59]
+Cơ thể phản ứng với những đoạn gắng sức cao, chứ không chỉ với mức trung bình. Các đỉnh ngắn ở buổi B bị các đoạn khởi động và hồi phục "pha loãng" khi tính trung bình.
 
-- **Nhiệt độ và độ ẩm cao:** Cơ thể bơm máu ra da nhiều hơn để tản nhiệt.
-- **Thiếu nước, caffeine hoặc căng thẳng tâm lý:** Kích hoạt nhẹ hệ giao cảm làm nhịp nền cao hơn.
-- **Đứng hoặc đi lại nhiều:** Thời gian đứng làm việc làm nhịp tim cao hơn so với ngồi yên.
+Vì thế, hãy ghi thêm mức gắng sức bạn cảm nhận sau mỗi buổi, ví dụ trên thang 0–10. Cách ghi cảm nhận gắng sức theo buổi tập đã được dùng trong nghiên cứu để theo dõi tải tập ở nhiều hình thức khác nhau. [S60]
 
-## Cách đọc Avg HR hiệu quả trên <Tên App/>
+## Nhịp tim trung bình cả ngày nói gì?
 
-1. **Luôn xem kèm nhịp tim tối đa (Max HR của buổi) và thời gian theo từng Zone:** Nhờ đó biết buổi tập là đều hay ngắt quãng. [S06]
-2. **Đừng quên khoảng nghỉ nếu muốn đo đúng buổi tập:** Quên bấm kết thúc bài tập rồi ngồi nghỉ 15 phút sẽ kéo Avg HR toàn phiên xuống thấp giả tạo.
-3. **Kiểm tra độ vừa dây đeo:** Cảm biến lỏng dễ tạo các khoảng đứt dữ liệu làm trung bình lệch nhẹ. [S48] Nếu nhịp tim lúc nghỉ tăng cao bất thường kèm hồi hộp, chóng mặt hoặc mệt lả, hãy đi khám chuyên khoa thay vì chỉ theo dõi trên đồng hồ. [S59]''',
+Với người lớn, nhịp tim nghỉ từ 60 đến 100 nhịp/phút được coi là bình thường; người tập luyện nhiều có thể thấp tới khoảng 40. [S59] Nhịp tim trong ngày còn thay đổi theo stress, lo âu, nội tiết, thuốc và mức vận động. [S59]
+
+Vì vậy, một ngày đi lại nhiều hay một ngày căng thẳng có thể làm Avg HR cả ngày cao hơn dù bạn không tập nặng hơn. Hãy so con số này với những ngày tương tự của chính bạn, đừng so với người khác.
+
+## Làm gì tiếp?
+
+- Đọc Avg HR cùng nhịp cao nhất của buổi và thời gian ở từng vùng trên <Tên App/>. [S06]
+- Chỉ so Avg HR giữa các buổi cùng kiểu bài, cùng quãng đường hoặc thời lượng.
+- Kết thúc ghi buổi tập đúng lúc. Ngồi nghỉ thêm 15 phút mới bấm dừng sẽ kéo trung bình xuống.
+- Ghi một điểm cảm nhận gắng sức sau mỗi buổi. [S60]
+- Đeo dây vừa khít, đúng vị trí để hạn chế đoạn dữ liệu nhiễu hoặc bị mất. [S48]
+
+## Khi nào cần đi khám?
+
+Nếu nhịp tim lúc nghỉ thường xuyên trên 100, hoặc thấp bất thường kèm mệt lả, choáng váng, hãy đi khám. Người có bệnh tim hoặc đang dùng thuốc nên hỏi bác sĩ về mức nhịp tim phù hợp khi tập. [S59]
+
+Cảm giác tim đập không đều, hồi hộp, khó thở hoặc chóng mặt cũng cần được bác sĩ đánh giá, vì đó có thể là dấu hiệu rối loạn nhịp như rung nhĩ. [S80]''',
+        'body_en': '''Two evenings in a row, you train for 40 minutes and <Tên App/> reports an average heart rate of 135 bpm both times. The first session was a steady run where you could chat along the way. The second was an interval run, and you got home completely wiped out.
+
+Same number, very different feeling. The reason lies in how an average is calculated.
+
+## What does average heart rate actually tell you?
+
+Average heart rate (Avg HR) is the overall level of every heartbeat recorded over a period of time: a workout, a night's sleep or a whole day. It rolls everything into one number, including your warm-up, the rests between sets and your cool-down.
+
+That number is useful for comparing sessions of the same type. But it doesn't show how your heart rate rose and fell, or how long you spent in the higher zones.
+
+## Example: two 40-minute sessions, both at 135 bpm
+
+Say someone has a resting heart rate of 60 and an HRmax of 190. Using heart rate reserve to set zones, their Zone 2 is about 138–151 and Zone 4 about 164–177 bpm. [S06] The figures below are illustrative.
+
+| | Session A: steady run | Session B: interval run |
+|---|---|---|
+| Structure | 5 min warm-up (~115) + 30 min steady running (~141) + 5 min walking (~120) | 10 min warm-up (~115) + 8 × [1 min fast (~170) + 2 min easy (~140)] + 6 min cool-down (~110) |
+| Zone of the main set | Zone 2 | 8 min in Zone 4 |
+| Avg HR | (5×115 + 30×141 + 5×120) ÷ 40 ≈ **135** | (10×115 + 8×170 + 16×140 + 6×110) ÷ 40 ≈ **135** |
+
+Both average 135, but session B includes 8 minutes in Zone 4, while session A has none. During the fast reps, you'd struggle to finish a sentence. In session A, you could chat comfortably. This "talk test" is a simple way to sense intensity. [S58]
+
+## Why does the fatigue feel so different?
+
+Your body responds to the hard stretches, not just to the average. The short peaks in session B get "diluted" by the warm-up and recovery segments when everything is averaged.
+
+So after each session, also note how hard it felt, for example on a 0–10 scale. Rating perceived effort per session has been used in research to track training load across many types of exercise. [S60]
+
+## What does your all-day average heart rate say?
+
+For adults, a resting heart rate of 60 to 100 bpm is considered normal; people who train a lot may be as low as about 40. [S59] Heart rate during the day also shifts with stress, anxiety, hormones, medication and how active you are. [S59]
+
+So a day with lots of walking around, or a stressful day, can push your all-day Avg HR higher even if you didn't train harder. Compare this number with similar days of your own, not with other people.
+
+## What to do next
+
+- Read Avg HR together with the session's peak heart rate and time in each zone on <Tên App/>. [S06]
+- Only compare Avg HR between sessions of the same type, distance or duration.
+- Stop recording the workout at the right moment. Sitting around for another 15 minutes before hitting stop will drag the average down.
+- Log a perceived-effort score after each session. [S60]
+- Wear the strap snugly and in the right position to limit noisy or missing data. [S48]
+
+## When should you see a doctor?
+
+If your resting heart rate is regularly above 100, or unusually low along with exhaustion or dizziness, see a doctor. People with heart disease or who take medication should ask their doctor what heart rate is appropriate during exercise. [S59]
+
+A feeling of an irregular heartbeat, palpitations, shortness of breath or dizziness should also be checked by a doctor, as these may be signs of an arrhythmia such as atrial fibrillation. [S80]''',
     },
     {
         'n': 40,
@@ -571,43 +1314,132 @@ Ngoài buổi tập, nhiều yếu tố đời thường làm nhịp tim trung b
         'category': 'Recovery',
         'sub_topic': 'Phục hồi và stress',
         'metric': 'Phục hồi và lối sống',
-        'title_vi': 'Phục hồi nhìn từ lối sống và nhịp sinh học: cơ thể sẵn sàng khi nào?',
-        'title_en': 'Understanding recovery through lifestyle habits and circadian alignment',
-        'summary_vi': 'Mở rộng góc nhìn về phục hồi từ giấc ngủ, nhịp sinh học và gánh nặng tâm lý đến khả năng thích ứng của hệ thần kinh tự chủ.',
-        'takeaway_vi': 'Phục hồi không chỉ là nằm nghỉ sau tập mà là tổng hòa của ngủ đủ, nhịp sinh học ổn định và kiểm soát căng thẳng trong 24 giờ.',
-        'read_time': '5–6 phút',
-        'sources': ['S61', 'S67', 'S12', 'S73'],
+        'title_vi': 'Phục hồi không chỉ ở phòng tập: giấc ngủ, ánh sáng và stress trong 24 giờ',
+        'title_en': 'Recovery beyond the gym: sleep, light and stress across your 24 hours',
+        'summary_vi': 'Vì sao không tập nặng mà điểm phục hồi vẫn thấp? Bài giải thích cách giờ ngủ, ánh sáng, caffeine, rượu bia và stress cùng tác động lên phục hồi, kèm bản đồ thói quen theo thời điểm trong ngày.',
+        'summary_en': "Why is your recovery score low even though you haven't trained hard? This article explains how sleep timing, light, caffeine, alcohol and stress combine to affect recovery, with a map of habits by time of day.",
+        'takeaway_vi': 'Phục hồi phụ thuộc vào tổng áp lực trong cả ngày, không riêng buổi tập; ngủ đều giờ, hạn chế rượu bia và caffeine muộn, giảm stress buổi tối là những điểm bắt đầu dễ làm.',
+        'takeaway_en': 'Recovery depends on your total load across the whole day, not just your workouts; regular sleep times, cutting back on alcohol and late caffeine, and easing evening stress are easy places to start.',
+        'read_time': '5 phút',
+        'read_time_en': '5 min',
+        'sources': ['S12', 'S34', 'S47', 'S61', 'S67', 'S72', 'S73', 'S74', 'S85'],
         'hero_ref': ('WH_26', 'hero'),
-        'hero_caption_vi': 'Thảm tập cuộn gọn và chai nước dưới ánh nắng nhẹ; phục hồi là sự kết hợp giữa vận động hợp lý, bù nước và nhịp sinh hoạt điều độ.',
-        'hero_caption_en': 'A rolled exercise mat and water bottle in sunlight; recovery combines balanced training, hydration and daily rhythm.',
-        'body': '''Nhiều người coi phục hồi đơn giản là khoảng thời gian ngồi nghỉ sau buổi tập để hết đau cơ. Nhưng dưới góc độ sinh lý học hành vi, phục hồi là quá trình toàn diện trong suốt những giờ bạn không tập luyện — nơi giấc ngủ, ánh sáng, dinh dưỡng và áp lực tâm lý quyết định khả năng thích ứng của cơ thể.
+        'hero_caption_vi': 'Vươn vai trong phòng ngủ ngập nắng sớm; giấc ngủ, ánh sáng ban ngày và nhịp sinh hoạt đều góp phần vào phục hồi.',
+        'hero_caption_en': 'A morning stretch in a sunlit bedroom; sleep, daylight and daily rhythm all shape recovery.',
+        'body': '''Tuần này bạn không tập nặng hơn tuần trước, vậy mà điểm phục hồi trên <Tên App/> cứ thấp ba sáng liền. Nhìn lại mới thấy: hai đêm thức đến 1 giờ vì hạn nộp báo cáo, một bữa tiệc sinh nhật có bia, sáng nào cũng dậy vội.
 
-Trên <Tên App/>, nhìn điểm phục hồi cùng thói quen sinh hoạt hằng ngày giúp bạn tìm ra gốc rễ khiến cơ thể xuống sức, thay vì chỉ đoán mò.
+Phục hồi không chỉ diễn ra trong phòng tập. Nó được quyết định bởi cả 24 giờ của bạn.
 
-## Hệ thần kinh tự chủ phản ánh tổng gánh nặng
+## Vì sao không tập nặng mà vẫn hồi phục kém?
 
-Hệ thần kinh tự chủ gồm hai nhánh phối hợp liên tục: **giao cảm** (giúp huy động năng lượng, ứng phó gắng sức và stress) và **phó giao cảm** (ưu tiên tiêu hóa, tái tạo và thư giãn). Các tài liệu đồng thuận trong thể thao nhấn mạnh rằng gánh nặng tâm lý từ công việc, thiếu ngủ hay di chuyển lệch múi giờ đều tác động lên cùng một hệ thống điều hòa với tải tập luyện thể chất. [S61]
+Các chuyên gia thể thao trong một tuyên bố đồng thuận nhấn mạnh rằng để giữ phong độ, cần cân bằng giữa hồi phục và tổng áp lực, bao gồm cả tải tập lẫn các yêu cầu khác của cuộc sống. [S61] Công việc dồn dập, ngủ muộn hay đi lại nhiều đều cùng rút từ một "ngân sách" hồi phục.
 
-Khi đồng hồ sinh học (nhịp sinh học) bị xáo trộn — ví dụ thức khuya thất thường hoặc tiếp xúc ánh sáng mạnh sát giờ ngủ — tín hiệu phục hồi qua đêm như nhịp tim nghỉ và HRV thường phản ánh trạng thái kém ổn định hơn vào sáng hôm sau. [S67] [S73]
+Phản ứng với cùng một mức áp lực cũng khác nhau giữa người này với người kia, và khác cả ở chính bạn qua từng giai đoạn. [S61] Vì thế, so sánh với tuần trước của chính mình có ý nghĩa hơn so với lịch tập của người khác.
 
-## Bốn trụ cột hành vi hỗ trợ phục hồi
+## Giấc ngủ giúp phục hồi theo cách nào?
 
-| Trụ cột | Cơ chế hỗ trợ | Thói quen thực tế |
-|---|---|---|
-| **Giấc ngủ & giờ ổn định** | Hỗ trợ tái tạo mô, điều hòa miễn dịch và nhịp tim đêm [S67] [S73] | Giữ giờ thức dậy tương đối ổn định giữa các ngày |
-| **Quản lý tải tập** | Cân bằng kích thích và tái cân bằng [S61] | Xen kẽ ngày tập nặng với ngày nhẹ hoặc nghỉ |
-| **Dinh dưỡng & bù nước** | Cung cấp năng lượng và điện giải sau vận động | Ăn đủ bữa, hạn chế rượu bia sát giờ ngủ |
-| **Giảm nhiễu stress buổi tối** | Giúp hệ thần kinh chuyển sang trạng thái nghỉ | Dành 20–30 phút thư giãn tách khỏi việc gấp |
+Khi bạn chìm vào giấc ngủ không REM, huyết áp và nhịp tim giảm xuống. Giấc ngủ cũng tham gia vào hoạt động của hệ miễn dịch; người ngủ quá ít dễ bị cảm lạnh và nhiễm trùng hơn. [S67]
 
-## Đọc tín hiệu trên <Tên App/> theo hướng xây dựng
+Người lớn thường cần khoảng 7–9 giờ ngủ mỗi đêm. [S72] Nhưng đủ giờ thôi chưa đủ: đồng hồ sinh học vận hành theo ánh sáng và lịch sinh hoạt, nên giờ ngủ và giờ thức ổn định giúp cơ thể dễ vào giấc hơn. [S73] [S74]
 
-Trong các hệ thống tham khảo, điểm phục hồi buổi sáng thường kết hợp dữ liệu giấc ngủ, nhịp tim khi nghỉ, biến thiên nhịp tim (HRV) và nhịp thở so với mức nền cá nhân của những tuần trước đó. [S12]
+## Ánh sáng, caffeine và rượu bia ảnh hưởng thế nào?
 
-Nếu thấy chỉ số phục hồi giảm vài ngày liền trong khi lịch tập không đổi, hãy rà lại ba câu hỏi: (1) Giờ ngủ có bị đẩy muộn hơn bình thường không? (2) Công việc hoặc tâm lý tuần này có căng thẳng hơn không? (3) Có dấu hiệu ốm nhẹ như rát họng hay mệt mỏi toàn thân không?
+**Ánh sáng** là tín hiệu chính chỉnh đồng hồ sinh học. Ánh sáng ban ngày giúp bạn tỉnh táo; ánh sáng mạnh buổi tối có thể đẩy giờ buồn ngủ muộn hơn. [S73]
 
-## Giới hạn cần nhớ
+**Caffeine** ngăn tác dụng của adenosine, chất tích tụ dần trong ngày và tạo cảm giác buồn ngủ. Một ly cà phê buổi chiều có thể làm bạn khó ngủ đúng giờ. [S73]
 
-Điểm phục hồi trên ứng dụng là công cụ tham khảo xu hướng cá nhân, không phải kết luận y khoa. Nếu tình trạng kiệt sức, mất ngủ hoặc nhịp tim nhanh kéo dài nhiều tuần dù đã nghỉ ngơi, cần đi khám bác sĩ để tìm nguyên nhân thực thể.''',
+**Rượu bia**: một nghiên cứu trên hơn 4.000 người đi làm ở Phần Lan ghi nhận rượu bia làm giảm khả năng thư giãn của hệ tim mạch trong ba giờ ngủ đầu, theo mức tăng dần với lượng uống, kể cả khi chỉ uống ít. [S85]
+
+## Stress tâm lý có làm giảm phục hồi không?
+
+Có. Stress là một phần của tổng áp lực mà cơ thể phải xử lý. [S61] Những cách giảm stress được khuyến nghị khá giản dị: vận động đều, ngủ đủ, dành thời gian thư giãn, sắp xếp việc ưu tiên và giữ kết nối với người thân. [S34]
+
+| Thời điểm | Việc nhỏ hỗ trợ phục hồi |
+|---|---|
+| Sáng | Dậy vào giờ tương đối cố định, ra ngoài đón ánh sáng tự nhiên [S73] [S74] |
+| Chiều | Tránh caffeine quá muộn trong ngày [S73] |
+| Tối | Hạn chế rượu bia, dành một khoảng thư giãn tách khỏi công việc [S85] [S34] |
+| Đêm | Tạo cơ hội ngủ đủ khoảng 7–9 giờ [S72] |
+
+## Đọc điểm phục hồi trên app thế nào cho hữu ích?
+
+Theo tài liệu của nhà sản xuất thiết bị, điểm phục hồi buổi sáng được tóm tắt từ dữ liệu qua đêm như HRV, nhịp tim nghỉ và giấc ngủ, rồi so với mức nền gần đây của chính bạn. [S12] Đây là cách mô tả của hãng, không phải công cụ chẩn đoán.
+
+Khi điểm giảm vài ngày liền mà lịch tập không đổi, hãy tự hỏi ba câu:
+
+1. Giờ ngủ của mình có bị đẩy muộn hoặc thất thường không?
+2. Tuần này có căng thẳng hơn, có uống rượu bia nhiều hơn không?
+3. Mình có dấu hiệu sắp ốm như đau họng, mệt toàn thân không?
+
+## Làm gì tiếp?
+
+- Giữ giờ thức dậy ổn định trong 2 tuần, kể cả cuối tuần.
+- Chọn một "điểm dừng" buổi tối: tắt việc, giảm ánh sáng mạnh.
+- Ghi lại những tối có rượu bia, ngủ muộn hoặc căng thẳng để đối chiếu với điểm phục hồi trên <Tên App/>.
+- Vào tuần nhiều áp lực công việc, cân nhắc giảm bớt một buổi tập nặng.
+
+## Khi nào cần đi khám?
+
+Nếu mất ngủ kéo dài, khó vào giấc hoặc hay thức giấc nhiều tuần liền, hãy gặp bác sĩ. Liệu pháp nhận thức hành vi cho mất ngủ (CBT-I) thường là lựa chọn đầu tiên. [S47]
+
+Nếu stress khiến bạn không thể sinh hoạt bình thường, hoặc có ý nghĩ tự làm hại bản thân, hãy tìm hỗ trợ chuyên môn ngay. [S34] Mệt kiệt sức kéo dài dù đã nghỉ ngơi cũng là lý do cần đi khám.''',
+        'body_en': '''You haven't trained any harder than last week, yet your recovery score on <Tên App/> has been low three mornings running. Looking back, it adds up: two nights up until 1 a.m. for a report deadline, a birthday party with beer, and a rushed start every morning.
+
+Recovery doesn't just happen in the gym. It's shaped by all 24 hours of your day.
+
+## Why is recovery poor when you haven't trained hard?
+
+In a consensus statement, sports experts stress that sustaining performance means balancing recovery against your total load, which includes both training and the other demands of life. [S61] A crushing workload, late nights and lots of travel all draw on the same recovery "budget".
+
+People also respond differently to the same amount of stress, and so do you at different stages of life. [S61] That's why comparing yourself with your own previous week means more than comparing with someone else's training plan.
+
+## How does sleep help you recover?
+
+As you drift into non-REM sleep, your blood pressure and heart rate drop. Sleep also plays a part in how your immune system works; people who sleep too little catch colds and infections more easily. [S67]
+
+Adults generally need about 7–9 hours of sleep a night. [S72] But enough hours isn't the whole story: your body clock runs on light and daily routine, so steady bedtimes and wake times make it easier to fall asleep. [S73] [S74]
+
+## How do light, caffeine and alcohol play in?
+
+**Light** is the main signal that sets your body clock. Daylight helps you stay alert; bright light in the evening can push back the time you feel sleepy. [S73]
+
+**Caffeine** blocks the effect of adenosine, a substance that builds up through the day and makes you feel sleepy. An afternoon coffee can make it hard to fall asleep on time. [S73]
+
+**Alcohol**: a study of more than 4,000 working adults in Finland found that alcohol reduced the cardiovascular system's ability to relax during the first three hours of sleep, in step with how much was drunk, even at low amounts. [S85]
+
+## Does psychological stress reduce recovery?
+
+Yes. Stress is part of the total load your body has to handle. [S61] The recommended ways to ease stress are fairly simple: stay regularly active, get enough sleep, make time to relax, prioritise your tasks and stay connected with the people close to you. [S34]
+
+| Time of day | Small habits that support recovery |
+|---|---|
+| Morning | Get up at a fairly consistent time and step outside into natural light [S73] [S74] |
+| Afternoon | Avoid caffeine too late in the day [S73] |
+| Evening | Cut back on alcohol and set aside some time to unwind away from work [S85] [S34] |
+| Night | Give yourself the chance to sleep about 7–9 hours [S72] |
+
+## How can you read the app's recovery score usefully?
+
+According to the device maker's documentation, the morning recovery score is summarised from overnight data such as HRV, resting heart rate and sleep, then compared with your own recent baseline. [S12] That's the company's description, not a diagnostic tool.
+
+When your score drops for several days while your training hasn't changed, ask yourself three questions:
+
+1. Has my bedtime been pushed later or become irregular?
+2. Has this week been more stressful, or have I been drinking more?
+3. Do I have signs of getting sick, like a sore throat or feeling run-down all over?
+
+## What to do next
+
+- Keep a steady wake-up time for 2 weeks, weekends included.
+- Pick an evening "cut-off point": stop working and dim bright lights.
+- Note the evenings with alcohol, late nights or stress so you can compare them with your recovery score on <Tên App/>.
+- In weeks with heavy work pressure, consider dropping one hard workout.
+
+## When should you see a doctor?
+
+If insomnia drags on, or you struggle to fall asleep or wake up often for weeks on end, see a doctor. Cognitive behavioural therapy for insomnia (CBT-I) is usually the first option. [S47]
+
+If stress keeps you from functioning normally, or you have thoughts of harming yourself, seek professional help right away. [S34] Exhaustion that persists despite rest is also a reason to see a doctor.''',
     },
     {
         'n': 41,
@@ -615,43 +1447,124 @@ Nếu thấy chỉ số phục hồi giảm vài ngày liền trong khi lịch t
         'category': 'Recovery',
         'sub_topic': 'Phục hồi và stress',
         'metric': 'Nhật ký thói quen hằng ngày',
-        'title_vi': 'Nhật ký thói quen hằng ngày: kết nối hành vi đời thường với dữ liệu phục hồi',
-        'title_en': 'Using a daily behavior journal to understand what shapes your recovery',
-        'summary_vi': 'Giải thích cách dùng nhật ký hành vi (Journal) để theo dõi tác động của caffeine, bữa tối, giờ ngủ hay stress lên phục hồi mà không ngộ nhận nhân quả.',
-        'takeaway_vi': 'Ghi nhật ký một nhóm nhỏ thói quen đều đặn giúp bạn nhận ra mô hình lặp lại của riêng mình thay vì đoán mò sau một đêm dữ liệu thấp.',
+        'title_vi': 'Nhật ký thói quen: cách tìm ra điều gì thật sự ảnh hưởng đến phục hồi của bạn',
+        'title_en': 'Habit journal: finding out what really affects your recovery',
+        'summary_vi': 'Nhật ký thói quen giúp đối chiếu caffeine, rượu bia, stress hay giờ ăn tối với giấc ngủ và điểm phục hồi. Bài hướng dẫn chọn thói quen để ghi, đọc kết quả mà không nhầm tương quan với nhân quả, và tự làm thử nghiệm nhỏ.',
+        'summary_en': 'A habit journal lets you compare caffeine, alcohol, stress or dinner timing against your sleep and recovery score. This article shows how to choose which habits to log, how to read the results without confusing correlation with causation, and how to run a small experiment of your own.',
+        'takeaway_vi': 'Ghi đều vài thói quen trong vài tuần giúp bạn thấy mô hình của riêng mình; kết quả cho thấy mối liên quan, nên hãy kiểm chứng bằng cách thay đổi từng điều một.',
+        'takeaway_en': 'Logging a few habits consistently for a few weeks helps you see your own patterns; the results show associations, so test them by changing one thing at a time.',
         'read_time': '5 phút',
-        'sources': ['S89', 'S12', 'S27', 'S61'],
+        'read_time_en': '5 min',
+        'sources': ['S12', 'S27', 'S34', 'S47', 'S73', 'S85', 'S89'],
         'hero_ref': ('WH_10', 'hero'),
-        'hero_caption_vi': 'Quyển sổ mở và bút đặt trên bàn; ghi chép ngắn gọn những thói quen hằng ngày giúp lý giải bối cảnh phía sau các chỉ số phục hồi.',
-        'hero_caption_en': 'An open notebook and pen on a table; logging daily habits provides essential context behind recovery metrics.',
-        'body': '''Một con số phục hồi buổi sáng sẽ trở nên khó hành động nếu bạn không biết điều gì ngày hôm qua đã kéo nó lên hoặc làm nó giảm xuống. Đó là lý do các nền tảng theo dõi sức khỏe hiện đại xem **nhật ký thói quen hằng ngày (Journal)** là mảnh ghép cốt lõi giúp biến dữ liệu cảm biến thành hiểu biết cá nhân.
+        'hero_caption_vi': 'Ghi nhật ký cạnh tách cà phê buổi sáng; ghi đều vài thói quen mỗi ngày giúp bạn thấy điều gì đi cùng những ngày phục hồi tốt.',
+        'hero_caption_en': 'Journalling beside a morning coffee; logging a few habits daily shows what accompanies better recovery days.',
+        'body': '''Sáng nay điểm phục hồi thấp, và bạn nghĩ ngay: "Chắc tại ly cà phê lúc 4 giờ chiều." Nhưng hôm qua bạn còn họp căng thẳng và đi ngủ lúc gần 1 giờ sáng. Rốt cuộc là do đâu?
 
-Trên <Tên App/>, ghi chép ngắn gọn bối cảnh sống mỗi ngày giúp bạn tách bạch ảnh hưởng của buổi tập, bữa tối muộn, caffeine hay áp lực công việc.
+Nhật ký thói quen hằng ngày ra đời để bạn bớt phải đoán. Ghi đều vài thói quen trong vài tuần, bạn sẽ thấy những mô hình lặp lại của riêng mình.
 
-## Nhật ký hành vi hoạt động ra sao?
+## Nhật ký thói quen hoạt động thế nào?
 
-Trong tài liệu hướng dẫn tính năng Journal của hệ thống tham khảo, người dùng chọn một số hành vi muốn theo dõi (như uống caffeine sau 14h, ăn tối muộn, uống rượu bia, thiền, dùng magie hay mức độ căng thẳng), rồi đánh dấu nhanh vào sáng hôm sau cho ngày sinh hoạt trước đó. [S89]
+Theo tài liệu hướng dẫn của nhà sản xuất, bạn chọn một số hành vi muốn theo dõi, như uống caffeine, uống rượu bia hay mức căng thẳng. Mỗi sáng, bạn trả lời nhanh "có" hoặc "không" cho ngày hôm trước. Khi đã có đủ câu trả lời ở cả hai phía, hệ thống so sánh xem những ngày "có" thường đi kèm giấc ngủ và điểm phục hồi cao hơn hay thấp hơn. [S89]
 
-Khi tích lũy đủ số lần ghi nhận “có” và “không” trong một khoảng thời gian, hệ thống đối chiếu xem những ngày có hành vi đó thường đi kèm mức phục hồi (vốn tổng hợp từ HRV, nhịp tim nghỉ và dữ liệu ngủ qua đêm) hay giấc ngủ cao hơn hay thấp hơn so với nền chung. [S12] [S89]
+Điểm phục hồi được tóm tắt từ dữ liệu qua đêm như HRV, nhịp tim nghỉ và giấc ngủ. [S12] Nhật ký bổ sung phần cảm biến không biết: hôm qua bạn đã sống thế nào.
 
-## Cách chọn thói quen để ghi mà không bị ngợp
+## Nên ghi những thói quen nào?
 
-| Sai lầm hay gặp | Cách thực hành hiệu quả (theo NIDDK & hướng dẫn nhật ký) [S27] [S89] |
+Thay đổi hành vi bền vững thường bắt đầu từ mục tiêu nhỏ, cụ thể và việc tự theo dõi đều đặn. [S27] Áp dụng vào nhật ký: thay vì bật hàng chục mục rồi bỏ dở sau vài ngày, hãy bắt đầu với vài thói quen bạn thật sự nghi ngờ hoặc muốn thay đổi (gợi ý: 3–5 mục).
+
+| Thói quen nên cân nhắc | Vì sao đáng theo dõi |
 |---|---|
-| Chọn bật 30–40 mục cùng lúc rồi bỏ dở sau 3 ngày | Chỉ chọn **3–6 hành vi** thực sự nghi ngờ có ảnh hưởng hoặc muốn thay đổi |
-| Thay đổi 5 thói quen cùng một tuần | Thử ổn định các yếu tố khác và chỉ thay đổi **1 thói quen** trong 2–3 tuần |
-| Tin ngay kết quả chỉ sau 2 ngày ghi nhận | Quan sát xu hướng đủ dài và giữ cách ghi nhất quán |
+| Caffeine vào buổi chiều | Caffeine ngăn tác dụng của adenosine, chất tạo cảm giác buồn ngủ [S73] |
+| Rượu bia buổi tối | Liên quan đến giảm thư giãn tim mạch trong những giờ ngủ đầu [S85] |
+| Ngày căng thẳng | Stress ảnh hưởng giấc ngủ và sức khỏe nói chung [S34] |
 
-## Tương quan thống kê không đồng nghĩa nhân quả
+## Ví dụ: đọc kết quả nhật ký thế nào cho đúng?
 
-Đây là điểm cực kỳ quan trọng khi đọc báo cáo nhật ký:
+Ví dụ minh họa: sau 6 tuần, bạn có 10 ngày ghi "có uống rượu bia" và 32 ngày "không". Nhật ký cho thấy sáng sau những ngày có rượu bia, điểm phục hồi thường thấp hơn.
 
-- **Yếu tố gây nhiễu (confounding):** Giả sử những ngày bạn uống cà phê lúc 17h thường trùng với những ngày phải tăng ca căng thẳng và đi ngủ lúc 1h sáng. Dữ liệu có thể cho thấy “cà phê muộn đi kèm phục hồi giảm”, nhưng nguyên nhân trực tiếp có thể bao gồm cả thiếu ngủ và stress tăng ca.
-- **Hiện tượng tự chọn ngược:** Người đang mệt hoặc sắp ốm có xu hướng uống thêm thuốc bổ hoặc nghỉ ngơi nhiều hơn hôm đó; đừng hiểu nhầm hành vi hỗ trợ là nguyên nhân làm giảm điểm hôm sau. [S61]
+Kết quả này khớp với nghiên cứu trên hơn 4.000 người : những ngày có uống rượu bia, HRV trong các giờ ngủ đầu thấp hơn, và uống càng nhiều thì mức giảm càng rõ. [S85] Đây là tín hiệu đáng để bạn thử thay đổi.
 
-## Biến nhật ký thành thử nghiệm nhỏ vừa sức
+Còn với cà phê lúc 4 giờ chiều, hãy cẩn thận. Nếu những ngày đó cũng là ngày tăng ca và ngủ muộn, nhật ký không tách được đâu là nguyên nhân chính.
 
-Thay vì ghi nhận thụ động cho đủ thủ tục, hãy chọn một câu hỏi thực tế trong 2 tuần tới — ví dụ: *“Nếu ăn tối xong trước 20h thay vì 22h, giấc ngủ và cảm giác sáng hôm sau của mình có dễ chịu hơn không?”*. Ghi nhận đều đặn trên <Tên App/> và đánh giá cả bằng con số lẫn cảm nhận thực tế, chứ không tự chẩn đoán hay tự ý ngưng thuốc từ bảng thống kê thói quen. [S27] [S89]''',
+## Vì sao "đi cùng nhau" chưa chắc là "gây ra"?
+
+Nhật ký cho thấy mối liên quan thống kê, không chứng minh nguyên nhân. [S89] Có hai cái bẫy thường gặp:
+
+- **Yếu tố gây nhiễu:** hai việc cùng xảy ra vì một nguyên nhân thứ ba. Cà phê muộn và điểm thấp có thể đều do ngày làm việc kéo dài.
+- **Nhân quả ngược:** bạn uống thêm viên vitamin vì thấy sắp ốm. Điểm thấp hôm sau là do sắp ốm, không phải do vitamin.
+
+## Biến nhật ký thành một thử nghiệm nhỏ
+
+Chọn một câu hỏi cụ thể cho 2 tuần tới. Ví dụ: "Nếu ăn tối xong trước 20 giờ thay vì 22 giờ, mình có ngủ ngon hơn không?" Giữ các thói quen khác ổn định nhất có thể, chỉ thay đổi một điều.
+
+Cuối 2 tuần, xem cả dữ liệu trên <Tên App/> lẫn cảm nhận của bạn: dễ vào giấc hơn không, sáng dậy có tỉnh hơn không. Nếu không thấy khác biệt, đó cũng là thông tin có ích.
+
+## Làm gì tiếp?
+
+- Chọn 3–5 thói quen bạn quan tâm nhất và bật trong nhật ký.
+- Trả lời mỗi sáng, cùng một thời điểm, để không quên.
+- Ghi trung thực cả ngày "không", vì app cần cả hai phía để so sánh.
+- Sau vài tuần, chọn một thói quen có tín hiệu rõ nhất để thử thay đổi.
+
+## Khi nào cần đi khám?
+
+Nhật ký là công cụ tự quan sát, không phải công cụ chẩn đoán. Đừng tự ngưng hay đổi thuốc dựa trên kết quả nhật ký.
+
+Nếu mất ngủ kéo dài nhiều tuần, hãy gặp bác sĩ; liệu pháp nhận thức hành vi cho mất ngủ (CBT-I) thường được dùng đầu tiên. [S47] Nếu stress làm bạn không thể sinh hoạt bình thường, hãy tìm hỗ trợ chuyên môn. [S34]''',
+        'body_en': '''Your recovery score is low this morning, and your first thought is: "It must be that 4 p.m. coffee." But yesterday you also had a stressful meeting and went to bed close to 1 a.m. So what was it, really?
+
+A daily habit journal exists so you have to guess less. Log a few habits consistently for a few weeks and you'll start to see patterns that repeat for you.
+
+## How does the habit journal work?
+
+According to the maker's guide, you choose a few behaviours you want to track, such as caffeine, alcohol or stress level. Each morning you give a quick "yes" or "no" for the previous day. Once there are enough answers on both sides, the system compares whether the "yes" days tend to come with better or worse sleep and recovery scores. [S89]
+
+The recovery score is summarised from overnight data such as HRV, resting heart rate and sleep. [S12] The journal fills in what the sensors can't know: how you actually lived yesterday.
+
+## Which habits should you log?
+
+Lasting behaviour change usually starts with small, specific goals and regular self-monitoring. [S27] Applied to the journal: instead of switching on dozens of items and giving up after a few days, start with a few habits you genuinely suspect or want to change (suggestion: 3–5 items).
+
+| Habits worth considering | Why they're worth tracking |
+|---|---|
+| Afternoon caffeine | Caffeine blocks the effect of adenosine, the substance that makes you feel sleepy [S73] |
+| Evening alcohol | Linked to less cardiovascular relaxation in the first hours of sleep [S85] |
+| Stressful days | Stress affects sleep and overall health [S34] |
+
+## Example: how to read your journal results correctly
+
+An illustrative example: after 6 weeks, you have 10 days logged as "had alcohol" and 32 days as "no". The journal shows that on mornings after drinking days, your recovery score tends to be lower.
+
+This matches a study of more than 4,000 people: on days when they drank, HRV in the first hours of sleep was lower, and the more they drank, the bigger the drop. [S85] That's a signal worth acting on.
+
+As for the 4 p.m. coffee, be careful. If those were also the days you worked late and went to bed late, the journal can't separate out which one was the main cause.
+
+## Why "goes together" doesn't necessarily mean "causes"
+
+The journal shows statistical associations; it doesn't prove cause. [S89] There are two common traps:
+
+- **Confounding factors:** two things happen together because of a third cause. Late coffee and a low score could both stem from a long workday.
+- **Reverse causation:** you take an extra vitamin because you feel something coming on. The low score the next day is because you're getting sick, not because of the vitamin.
+
+## Turn your journal into a small experiment
+
+Pick one specific question for the next 2 weeks. For example: "If I finish dinner before 20:00 instead of 22:00, do I sleep better?" Keep your other habits as steady as you can and change just one thing.
+
+At the end of the 2 weeks, look at both your data on <Tên App/> and how you feel: is it easier to fall asleep, do you wake up more alert? If you see no difference, that's useful information too.
+
+## What to do next
+
+- Pick the 3–5 habits you care about most and switch them on in the journal.
+- Answer every morning at the same time so you don't forget.
+- Log the "no" days honestly too, because the app needs both sides to compare.
+- After a few weeks, choose the habit with the clearest signal and try changing it.
+
+## When should you see a doctor?
+
+The journal is a self-observation tool, not a diagnostic tool. Don't stop or change any medication based on your journal results.
+
+If insomnia goes on for weeks, see a doctor; cognitive behavioural therapy for insomnia (CBT-I) is usually the first approach. [S47] If stress keeps you from functioning normally, seek professional help. [S34]''',
     },
     {
         'n': 42,
@@ -659,45 +1572,118 @@ Thay vì ghi nhận thụ động cho đủ thủ tục, hãy chọn một câu 
         'category': 'Recovery',
         'sub_topic': 'Phục hồi và stress',
         'metric': 'Khái niệm phục hồi',
-        'title_vi': 'Phục hồi (Recovery) là gì? Những tín hiệu sinh lý nào tạo nên sự hồi phục',
-        'title_en': 'What physiological recovery means and which signals reflect it',
-        'summary_vi': 'Giải thích khái niệm phục hồi sinh lý sau gắng sức, phân biệt phục hồi thụ động với chủ động và vai trò của giấc ngủ, RHR, HRV.',
-        'takeaway_vi': 'Phục hồi là quá trình cơ thể tái lập cân bằng sau vận động và stress; tín hiệu qua đêm phản ánh mức sẵn sàng tương đối chứ không thay cảm nhận.',
-        'read_time': '5 phút',
-        'sources': ['S61', 'S12', 'S67', 'S59'],
+        'title_vi': 'Phục hồi là gì? Vì sao cơ thể mạnh lên trong lúc bạn nghỉ',
+        'title_en': 'What is recovery, and why your body gets stronger while you rest',
+        'summary_vi': 'Buổi tập tạo kích thích, còn cơ thể thích nghi trong giai đoạn phục hồi. Bài giải thích phục hồi gồm những gì, khi nào nên nghỉ hẳn hay vận động nhẹ, và app nhìn phục hồi qua tín hiệu gián tiếp nào.',
+        'summary_en': 'A workout provides the stimulus; your body adapts during recovery. This article explains what recovery involves, when to rest completely or keep moving lightly, and which indirect signals the app uses to gauge recovery.',
+        'takeaway_vi': 'Phục hồi là sự cân bằng giữa áp lực và nghỉ ngơi; ngày nghỉ, giấc ngủ và bữa ăn sau tập là một phần của kế hoạch, còn điểm phục hồi chỉ là gợi ý về xu hướng.',
+        'takeaway_en': 'Recovery is a balance between stress and rest; rest days, sleep and post-workout meals are part of the plan, and your recovery score is only a hint about the trend.',
+        'read_time': '4–5 phút',
+        'read_time_en': '4–5 min',
+        'sources': ['S06', 'S12', 'S30', 'S59', 'S61', 'S67', 'S71', 'S72', 'S81'],
         'hero_ref': ('DM_RC_02', 'inline'),
-        'hero_caption_vi': 'Đạp xe nhẹ nhàng ngoài trời; vận động cường độ thấp có thể hỗ trợ lưu thông máu trong những ngày phục hồi chủ động.',
-        'hero_caption_en': 'Gentle urban cycling; low-intensity movement can support circulation on active recovery days.',
-        'body': '''Tập luyện không làm cơ thể mạnh lên ngay trong lúc bạn đang nâng tạ hay chạy bộ; chính xác hơn, buổi tập tạo ra kích thích, còn **sự thích nghi và mạnh lên diễn ra trong giai đoạn phục hồi sau đó**. Hiểu đúng khái niệm phục hồi giúp bạn xem ngày nghỉ và giấc ngủ là một phần bắt buộc của tiến bộ, không phải sự trì hoãn.
+        'hero_caption_vi': 'Ngồi nghỉ và uống nước sau buổi tập; cơ thể thích nghi và mạnh lên trong khoảng nghỉ giữa các buổi.',
+        'hero_caption_en': 'Resting and drinking water after a workout; the body adapts during the rest between sessions.',
+        'body': '''Sáng thứ Hai bạn tập squat nặng, đến thứ Tư chân vẫn còn ê ẩm, leo cầu thang cũng ngại. Bạn tự hỏi: mình đang yếu đi hay đang mạnh lên?
 
-Trên <Tên App/>, các chỉ số sáng hôm sau cung cấp bức tranh gợi ý về cách cơ thể đã phản ứng qua đêm.
+Câu trả lời nằm ở giai đoạn phục hồi. Buổi tập tạo ra kích thích; cơ thể thích nghi và khỏe lên khi được nghỉ đủ sau đó.
 
-## Phục hồi sinh lý bao gồm những gì?
+## Phục hồi là gì?
 
-Theo đồng thuận chuyên môn về phục hồi trong thể thao, phục hồi là quá trình đa chiều nhằm khôi phục trạng thái sinh lý và tâm lý về mức cân bằng sau tải tập và các áp lực khác, bao gồm: [S61]
+Phục hồi là quá trình cơ thể và tinh thần lấy lại trạng thái cân bằng sau tập luyện và các áp lực khác trong cuộc sống. Tuyên bố đồng thuận của các chuyên gia thể thao coi sự cân bằng giữa áp lực và phục hồi là điều kiện cốt lõi để duy trì phong độ. [S61]
 
-1. **Tái cân bằng hệ thần kinh tự chủ:** Giảm kích hoạt stress giao cảm kéo dài, tăng lại ưu thế phó giao cảm khi nghỉ.
-2. **Bù đắp năng lượng và nước – điện giải:** Tái tổng hợp glycogen dự trữ ở cơ và gan sau vận động.
-3. **Sửa chữa mô và điều hòa miễn dịch:** Diễn ra mạnh mẽ trong thời gian ngủ đủ và sâu. [S67]
+Khi phục hồi không theo kịp áp lực, nguy cơ là hồi phục không đủ, quá tải kéo dài, hội chứng tập quá sức, chấn thương hoặc ốm. Theo dõi phục hồi có hệ thống chính là để phòng những điều đó. [S61]
 
-## Thiết bị đeo quan sát phục hồi bằng tín hiệu nào?
+Nói đơn giản: ngày nghỉ và giấc ngủ là một phần của kế hoạch tập, không phải sự lười biếng.
 
-Vì đồng hồ hay vòng đeo tay không thể xét nghiệm máu hay đo trực tiếp độ rách vi thể sợi cơ, các hệ thống tham khảo theo dõi những tín hiệu gián tiếp ổn định qua đêm khi bạn ngủ: [S12]
+## Trong lúc bạn nghỉ, cơ thể làm những gì?
 
-- **Nhịp tim khi nghỉ (RHR):** Khi cơ thể mệt mỏi, mất nước hoặc đang chống chọi nhiễm trùng, RHR đêm có thể cao hơn mức nền quen thuộc. [S59]
-- **Biến thiên nhịp tim (HRV):** Xu hướng ổn định hoặc tăng so với nền cá nhân thường đi cùng trạng thái thư giãn tự chủ thuận lợi hơn.
-- **Thời lượng và chất lượng giấc ngủ, nhịp thở:** Phản ánh điều kiện nền để cơ thể tái tạo trong đêm. [S12] [S67]
+**Nạp lại năng lượng.** Carbohydrate giúp bù lượng glycogen đã dùng trong buổi tập, còn protein hỗ trợ cơ thích nghi sau vận động. [S30]
 
-## Phục hồi thụ động và phục hồi chủ động
+**Cho tim mạch dịu xuống.** Khi bạn vào giấc ngủ không REM, nhịp tim và huyết áp giảm xuống. [S67]
 
-| Hình thức | Phù hợp khi nào | Ví dụ thực tế |
+**Hỗ trợ miễn dịch.** Giấc ngủ tham gia điều hòa hệ miễn dịch; người ngủ quá ít dễ bị cảm lạnh và nhiễm trùng hơn. [S67]
+
+**Hồi phục tinh thần.** Phục hồi gồm cả mặt tâm lý, không chỉ thể chất. Một tuần căng thẳng có thể làm bạn chưa sẵn sàng dù cơ bắp đã hết mỏi. [S61]
+
+## Phục hồi thụ động hay chủ động: chọn thế nào?
+
+| Hình thức | Phù hợp khi | Ví dụ |
 |---|---|---|
-| **Phục hồi thụ động** | Sau ngày gắng sức cực đại, thiếu ngủ nặng hoặc có dấu hiệu đau/ốm | Ngủ đủ giấc, nghỉ ngơi hoàn toàn khỏi bài tập |
-| **Phục hồi chủ động** | Cơ hơi mỏi nhẹ sau buổi tập vừa, tinh thần tỉnh táo | Đi bộ 20–30 phút, đạp xe rất nhẹ ở Zone 1, giãn cơ nhẹ |
+| Thụ động | Sau buổi rất nặng, thiếu ngủ nhiều, đang đau hoặc có dấu hiệu ốm | Nghỉ tập, ưu tiên ngủ và ăn đủ |
+| Chủ động | Cơ hơi mỏi sau buổi vừa, tinh thần vẫn tỉnh táo | Đi bộ nhẹ, đạp xe rất nhẹ ở Zone 1 (40–60% nhịp tim dự trữ) [S06] |
 
-## Lưu ý thực tế
+Ví dụ minh họa: với nhịp nghỉ 60 và HRmax 190, Zone 1 nằm khoảng 112–138 nhịp/phút (60 + 0,4 × 130 = 112; 60 + 0,6 × 130 = 138). [S06] Bạn có thể dùng vùng này để giữ buổi phục hồi chủ động thật sự nhẹ.
 
-Không nên xem một điểm phục hồi thấp là “án phạt” hay điểm cao là giấy phép tập quá giới hạn an toàn. Nếu xuất hiện đau khớp khu trú, sốt, khó thở hoặc hồi hộp kéo dài, ưu tiên đánh giá y tế thay vì cố chờ chỉ số phục hồi tăng trở lại. [S61]''',
+## App nhìn phục hồi qua những tín hiệu nào?
+
+Thiết bị đeo không thể xét nghiệm máu hay nhìn thấy sợi cơ. Theo tài liệu của nhà sản xuất, điểm phục hồi được tóm tắt từ các tín hiệu gián tiếp qua đêm như HRV, nhịp tim nghỉ và giấc ngủ, so với mức nền của chính bạn. [S12]
+
+Mỗi tín hiệu đều chịu nhiều tác động. Ví dụ, nhịp tim có thể thay đổi theo stress, lo âu, nội tiết và thuốc. [S59] Vì vậy, điểm phục hồi là gợi ý về xu hướng, cần đọc cùng cảm nhận của bạn.
+
+## Làm gì tiếp?
+
+- Xếp lịch có ngày nặng, ngày nhẹ và ngày nghỉ xen kẽ, thay vì dồn các buổi nặng liên tiếp. [S61]
+- Tạo cơ hội ngủ khoảng 7–9 giờ mỗi đêm. [S72]
+- Ăn bữa có carbohydrate và protein sau buổi tập dài hoặc nặng. [S30]
+- Mỗi sáng, ghi thêm một dòng cảm nhận (mỏi chân, buồn ngủ, hào hứng) cạnh điểm phục hồi trên <Tên App/>.
+- Không coi điểm cao là "giấy phép" tập quá sức, cũng không coi điểm thấp là "án phạt".
+
+## Khi nào cần đi khám?
+
+Đau khu trú ở khớp hay cơ kèm sưng, hoặc đau không giảm sau vài ngày nghỉ, cần được kiểm tra thay vì chờ điểm phục hồi tăng. Mệt kéo dài nhiều tuần dù đã nghỉ cũng nên đi khám.
+
+Khó thở nặng hoặc xuất hiện đột ngột cần chăm sóc y tế khẩn cấp. [S71] Đau hoặc tức ngực, nhất là khi lan ra tay, hàm hoặc kèm vã mồ hôi, cần gọi cấp cứu ngay. [S81]''',
+        'body_en': '''You did heavy squats on Monday morning, and by Wednesday your legs are still sore enough that even the stairs feel like a chore. You wonder: am I getting weaker or stronger?
+
+The answer lies in recovery. Training provides the stimulus; your body adapts and gets stronger when it gets enough rest afterwards.
+
+## What is recovery?
+
+Recovery is the process by which your body and mind regain their balance after training and the other stresses of life. A consensus statement from sports experts treats the balance between stress and recovery as a core condition for sustaining performance. [S61]
+
+When recovery can't keep up with stress, the risks are under-recovery, prolonged overreaching, overtraining syndrome, injury or illness. Tracking recovery systematically is meant to prevent exactly that. [S61]
+
+Put simply: rest days and sleep are part of your training plan, not laziness.
+
+## What does your body do while you rest?
+
+**Refuels.** Carbohydrate helps replace the glycogen used during your workout, while protein supports your muscles in adapting to exercise. [S30]
+
+**Lets your heart and circulation settle.** As you enter non-REM sleep, your heart rate and blood pressure drop. [S67]
+
+**Supports immunity.** Sleep helps regulate the immune system; people who sleep too little catch colds and infections more easily. [S67]
+
+**Restores the mind.** Recovery has a psychological side, not just a physical one. A stressful week can leave you not ready to go even when your muscles are no longer sore. [S61]
+
+## Passive or active recovery: how to choose?
+
+| Type | Suits you when | Examples |
+|---|---|---|
+| Passive | After a very hard session, after a lot of lost sleep, when you're in pain or showing signs of illness | Skip training, prioritise sleep and eating enough |
+| Active | Muscles slightly tired after a moderate session, mind still alert | Easy walking, very light cycling in Zone 1 (40–60% of heart rate reserve) [S06] |
+
+An illustrative example: with a resting heart rate of 60 and an HRmax of 190, Zone 1 is about 112–138 bpm (60 + 0.4 × 130 = 112; 60 + 0.6 × 130 = 138). [S06] You can use this zone to keep an active recovery session genuinely easy.
+
+## Which signals does the app use to gauge recovery?
+
+A wearable can't run a blood test or see your muscle fibres. According to the maker's documentation, the recovery score is summarised from indirect overnight signals such as HRV, resting heart rate and sleep, compared with your own baseline. [S12]
+
+Each signal is affected by many things. For example, heart rate can shift with stress, anxiety, hormones and medication. [S59] So the recovery score is a hint about the trend, to be read alongside how you feel.
+
+## What to do next
+
+- Plan a mix of hard days, easy days and rest days, rather than stacking hard sessions back to back. [S61]
+- Give yourself the chance to sleep about 7–9 hours a night. [S72]
+- Have a meal with carbohydrate and protein after long or hard sessions. [S30]
+- Each morning, jot down a line about how you feel (heavy legs, sleepy, raring to go) next to your recovery score on <Tên App/>.
+- Don't treat a high score as a "licence" to overdo it, or a low score as a "punishment".
+
+## When should you see a doctor?
+
+Localised pain in a joint or muscle with swelling, or pain that doesn't ease after a few days of rest, should be checked rather than waiting for your recovery score to climb. Fatigue that lasts for weeks despite rest is also worth seeing a doctor about.
+
+Severe or sudden shortness of breath needs urgent medical care. [S71] Chest pain or tightness, especially if it spreads to your arm or jaw or comes with sweating, means you should call emergency services right away. [S81]''',
     },
     {
         'n': 43,
@@ -705,43 +1691,124 @@ Không nên xem một điểm phục hồi thấp là “án phạt” hay đi�
         'category': 'Recovery',
         'sub_topic': 'Phục hồi và stress',
         'metric': 'Khái niệm HRV',
-        'title_vi': 'HRV (biến thiên nhịp tim) hoạt động ra sao? Giải thích dễ hiểu từ từng nhịp đập',
-        'title_en': 'How heart rate variability works from beat to beat',
-        'summary_vi': 'Giải thích trực quan khái niệm khoảng R–R, vai trò của dây thần kinh phế vị và lý do trái tim khỏe không đập đều tăm tắp như máy đếm nhịp.',
-        'takeaway_vi': 'HRV đo độ thay đổi tự nhiên tính bằng mili giây giữa các nhịp tim liên tiếp, phản ánh khả năng điều tiết linh hoạt của hệ thần kinh tự chủ.',
+        'title_vi': 'HRV là gì? Vì sao trái tim khỏe không đập đều như máy đếm nhịp',
+        'title_en': "What is HRV, and why a healthy heart doesn't beat like a metronome",
+        'summary_vi': 'Giải thích HRV từ khoảng cách giữa các nhịp tim, vai trò của dây thần kinh phế vị và hơi thở, những yếu tố làm HRV thay đổi theo ngày, và vì sao nên so với chính mình thay vì người khác.',
+        'summary_en': 'An explanation of HRV based on the gaps between heartbeats, the role of the vagus nerve and your breathing, the factors that make HRV change from day to day, and why you should compare it with yourself rather than with others.',
+        'takeaway_vi': 'HRV phản ánh khả năng điều chỉnh linh hoạt của nhịp tim; nó thay đổi theo hơi thở, giấc ngủ, rượu bia và tải tập, nên chỉ có ý nghĩa khi so xu hướng của chính bạn trong cùng điều kiện đo.',
+        'takeaway_en': "HRV reflects how flexibly your heart rate adjusts; it changes with breathing, sleep, alcohol and training load, so it's only meaningful when you compare your own trend under the same measuring conditions.",
         'read_time': '5 phút',
-        'sources': ['S14', 'S68', 'S13', 'S69'],
+        'read_time_en': '5 min',
+        'sources': ['S12', 'S14', 'S48', 'S61', 'S68', 'S69', 'S80', 'S81', 'S85'],
         'hero_ref': ('LM_HW_01', 'inline'),
-        'hero_caption_vi': 'Sơ đồ khoảng thời gian giữa hai đỉnh sóng R trên điện tâm đồ; HRV đo sự chênh lệch nhỏ tính bằng mili giây giữa những khoảng này.',
-        'hero_caption_en': 'Diagram of R–R intervals on an ECG; HRV quantifies the millisecond-level variation between consecutive heartbeats.',
-        'body': '''Nếu tim bạn đập với tần số 60 lần một phút, thoạt nghe bạn sẽ nghĩ mỗi nhịp cách nhau đúng 1,000 giây đều đặn như kim đồng hồ. Thực tế, ở một trái tim khỏe mạnh, khoảng cách giữa các nhịp luôn dao động nhẹ — có nhịp cách 0,94 giây, nhịp kế tiếp cách 1,07 giây. Độ biến thiên nhỏ bé đó chính là **HRV (Heart Rate Variability)**.
+        'hero_caption_vi': 'Sơ đồ khoảng R–R giữa hai nhịp tim trên điện tâm đồ; HRV đo mức chênh lệch nhỏ, tính bằng mili giây, giữa các khoảng này.',
+        'hero_caption_en': 'Diagram of the R–R interval on an ECG; HRV quantifies millisecond-level variation between consecutive beats.',
+        'body': '''Bạn đặt hai ngón tay lên cổ tay, đếm được 60 nhịp trong một phút và nghĩ tim đập đều như máy đếm nhịp, cứ đúng một giây một nhịp. Thật ra không phải vậy.
 
-Trên <Tên App/>, hiểu cơ chế sinh lý phía sau HRV giúp bạn đọc chỉ số này bình tĩnh hơn và tránh lo lắng khi thấy con số dao động tự nhiên giữa các ngày.
+Nếu đo thật kỹ, khoảng cách giữa các nhịp luôn xê dịch: nhịp này cách nhịp trước 0,95 giây, nhịp sau lại cách 1,05 giây. Sự "lệch nhịp" nhỏ và bình thường đó chính là HRV.
 
-## Từ khoảng R–R đến mili giây (ms)
+## HRV đo cái gì?
 
-Trên điện tâm đồ, khoảng thời gian giữa hai lần tim co bóp liên tiếp (hai đỉnh R) được tính bằng **mili giây (ms)**. [S14] Các thuật toán HRV phổ biến như **RMSSD** hay **SDNN** đều tính toán từ chuỗi khoảng thời gian giữa các nhịp bình thường này. [S14] [S68] [S69]
+HRV (Heart Rate Variability, biến thiên nhịp tim) mô tả mức thay đổi của khoảng thời gian giữa các nhịp tim liên tiếp. Trên điện tim, khoảng này được đo giữa hai đỉnh R liên tiếp và tính bằng mili giây (ms). [S14]
 
-| Chỉ số | Đo lường điều gì? | Lưu ý khi đọc |
-|---|---|---|
-| **Nhịp tim trung bình (HR)** | Tổng số nhịp trong 1 phút (bpm) | Không thể hiện nhịp đập có biến thiên linh hoạt hay không |
-| **HRV (ms)** | Mức độ thay đổi khoảng cách giữa các nhịp liên tiếp [S14] | Phụ thuộc tuổi, di truyền, tư thế, hô hấp và phương pháp tính [S68] |
+Nhịp tim trung bình chỉ cho biết tim đập bao nhiêu lần mỗi phút. HRV cho biết các nhịp ấy có được điều chỉnh linh hoạt hay không. Có nhiều cách tính HRV, như SDNN hay RMSSD, và con số từ các cách tính khác nhau không so trực tiếp được với nhau. [S68] [S69]
 
-## Hai nhánh thần kinh điều khiển sự biến thiên này
+## Vì sao trái tim khỏe lại không đập đều tăm tắp?
 
-Nhịp tim chịu sự phối hợp liên tục giữa **hệ giao cảm** (giúp tăng nhịp tim khi vận động, căng thẳng, cấp bách) và **hệ phó giao cảm** thông qua dây thần kinh phế vị (giúp hạ nhịp tim khi nghỉ ngơi, tiêu hóa, ngủ). [S68]
+Nhịp tim được điều chỉnh liên tục bởi hai nhánh của hệ thần kinh tự chủ. Nhánh giao cảm làm tim đập nhanh hơn khi bạn vận động hay căng thẳng. Nhánh phó giao cảm, chủ yếu qua dây thần kinh phế vị, làm tim chậm lại khi bạn nghỉ ngơi. [S68]
 
-Trong mỗi chu kỳ hít vào – thở ra, nhịp tim cũng tăng nhẹ lúc hít vào và chậm lại nhẹ lúc thở ra (loạn nhịp xoang hô hấp). Khi hệ phó giao cảm hoạt động thuận lợi lúc nghỉ, các khoảng nhịp tim điều chỉnh linh hoạt hơn và HRV thường ở mức cao hơn so với trạng thái căng thẳng kéo dài. [S68]
+Tác động của dây phế vị diễn ra rất nhanh, có thể thay đổi từ nhịp này sang nhịp kế tiếp. Vì vậy, khi cơ thể thư thái và nhánh phó giao cảm hoạt động tốt, các khoảng giữa nhịp thường dao động nhiều hơn. [S68]
 
-## Vì sao không nên so HRV của mình với người khác?
+Một trái tim đập đều tăm tắp lúc nghỉ không phải dấu hiệu "khỏe hơn". Sự linh hoạt mới là điều đáng chú ý.
 
-HRV có biên độ dao động rất lớn giữa người này với người khác do tuổi tác (thường giảm dần theo tuổi), cấu trúc gen và thậm chí loại cảm biến hay cửa sổ thời gian đo (đo ban đêm lúc ngủ so với đo 5 phút buổi sáng, hay chỉ số SDNN so với RMSSD). [S13] [S14] [S69]
+## Hơi thở "nắn" nhịp tim như thế nào?
 
-Vì vậy, con số 45 ms ở một người 45 tuổi không hề “kém” hơn con số 85 ms ở một sinh viên 22 tuổi. Giá trị của HRV nằm ở việc **so sánh xu hướng của chính bạn với mức nền cá nhân trong cùng một điều kiện đo**. [S13]
+Khi bạn hít vào, nhịp tim tăng nhẹ; khi thở ra, nhịp tim chậm lại. Hiện tượng này gọi là loạn nhịp xoang hô hấp, một phần bình thường của HRV. [S68]
 
-## Giới hạn cần lưu ý
+Bạn có thể tự cảm nhận: ngồi yên, đặt tay lên mạch cổ tay, hít vào chậm khoảng 4 giây rồi thở ra chậm khoảng 6 giây. Nhiều người thấy mạch nhanh lên một chút khi hít vào và chậm lại khi thở ra. Đây chỉ là cách trải nghiệm khái niệm, không phải phép đo hay kiểm tra sức khỏe.
 
-Cảm biến quang học trên vòng đeo có thể bị sai lệch nếu cử động nhiều hoặc xuất hiện ngoại tâm thu chưa được lọc nhiễu. [S14] Không dùng một con số HRV đơn lẻ để tự kết luận bệnh tim; nếu cảm thấy hồi hộp, đánh trống ngực hoặc choáng ngất, hãy đi khám chuyên khoa tim mạch.''',
+Cũng vì hơi thở ảnh hưởng mạnh đến HRV, một phép đo ngay sau khi tập thở có thể khác hẳn phép đo lúc ngủ. [S68]
+
+## Vì sao HRV hôm nay khác hôm qua?
+
+HRV thay đổi theo tư thế, nhịp thở, độ dài phép đo, tuổi và nhiều yếu tố sức khỏe. [S14] [S68] Trong đời sống, một số yếu tố đã được ghi nhận:
+
+- **Rượu bia:** những ngày có uống, HRV trong các giờ ngủ đầu thấp hơn, uống càng nhiều càng rõ. [S85]
+- **Tải tập và áp lực cuộc sống:** cùng tác động lên trạng thái hồi phục; phản ứng khác nhau giữa từng người. [S61]
+
+Để giảm bớt các yếu tố gây nhiễu này, app tính HRV từ dữ liệu trong lúc ngủ, khi tư thế và mức hoạt động tương đối ổn định. Theo tài liệu của nhà sản xuất, giá trị này là trung bình có trọng số qua đêm. [S12]
+
+## HRV cao hay thấp mới tốt?
+
+Không có một con số chuẩn dùng chung cho mọi người. HRV khác nhau nhiều giữa từng người do tuổi, thể trạng và cách đo. [S68] So HRV của bạn với bạn bè gần như không cho biết điều gì.
+
+Điều có ý nghĩa là xu hướng của chính bạn qua nhiều ngày, trong điều kiện đo giống nhau. Một đêm thấp đơn lẻ chưa nói lên nhiều; nhiều đêm liền thấp hơn mức quen thuộc, kèm ngủ kém hay mệt, mới đáng để ý.
+
+## Làm gì tiếp?
+
+- Xem HRV trên <Tên App/> theo đường xu hướng 1–2 tuần thay vì từng ngày.
+- Đeo thiết bị đều đặn khi ngủ, đeo vừa khít để hạn chế nhiễu. [S48]
+- Khi đổi thiết bị hoặc nguồn dữ liệu, kiểm tra nguồn mới dùng cách tính nào; ví dụ dữ liệu HRV của Apple Sức khỏe dùng SDNN. [S69] Chờ mức nền mới ổn định rồi mới so sánh.
+- Đọc HRV cùng nhịp tim nghỉ, giấc ngủ và cảm nhận của bạn.
+
+## Khi nào cần đi khám?
+
+Dữ liệu HRV có thể bị ảnh hưởng bởi nhịp ngoại tâm thu hoặc nhịp bị nhận diện sai, nên con số bất thường cần được nhìn cùng chất lượng tín hiệu. [S14] Đừng dùng HRV để tự chẩn đoán bệnh tim.
+
+Nếu bạn thấy tim đập không đều, hồi hộp, hụt hơi hoặc chóng mặt, hãy đi khám; đó có thể là dấu hiệu rối loạn nhịp như rung nhĩ. [S80] Đau tức ngực hoặc ngất cần gọi cấp cứu ngay. [S81]''',
+        'body_en': '''You put two fingers on your wrist, count 60 beats in a minute, and figure your heart beats as steadily as a metronome, exactly one beat per second. In fact, it doesn't.
+
+Measure carefully and the gap between beats always shifts: one beat comes 0.95 seconds after the last, the next 1.05 seconds later. That small, normal "unevenness" is HRV.
+
+## What does HRV measure?
+
+HRV (heart rate variability) describes how much the time between consecutive heartbeats varies. On an ECG, this interval is measured between two successive R peaks, in milliseconds (ms). [S14]
+
+Average heart rate only tells you how many times your heart beats per minute. HRV tells you whether those beats are being adjusted flexibly. There are several ways to calculate HRV, such as SDNN or RMSSD, and figures from different methods can't be compared directly. [S68] [S69]
+
+## Why doesn't a healthy heart beat perfectly evenly?
+
+Your heart rate is constantly adjusted by the two branches of the autonomic nervous system. The sympathetic branch speeds your heart up when you're active or stressed. The parasympathetic branch, mainly via the vagus nerve, slows it down when you rest. [S68]
+
+The vagus nerve acts very quickly and can change things from one beat to the next. So when your body is relaxed and the parasympathetic branch is working well, the gaps between beats tend to vary more. [S68]
+
+A heart that beats perfectly evenly at rest is not a sign of being "healthier". Flexibility is what matters.
+
+## How does breathing "shape" your heart rate?
+
+When you breathe in, your heart rate rises slightly; when you breathe out, it slows. This is called respiratory sinus arrhythmia, a normal part of HRV. [S68]
+
+You can feel it for yourself: sit still, put your fingers on the pulse at your wrist, breathe in slowly for about 4 seconds, then out slowly for about 6 seconds. Many people notice their pulse speed up a little on the in-breath and slow on the out-breath. This is just a way to experience the idea, not a measurement or health check.
+
+And because breathing has such a strong effect on HRV, a reading taken right after a breathing exercise can be very different from one taken during sleep. [S68]
+
+## Why is today's HRV different from yesterday's?
+
+HRV changes with posture, breathing rate, the length of the recording, age and many health factors. [S14] [S68] In everyday life, a few factors have been documented:
+
+- **Alcohol:** on days when people drink, HRV in the first hours of sleep is lower, and the more they drink, the clearer the effect. [S85]
+- **Training load and life stress:** both affect your recovery state, and people respond differently. [S61]
+
+To reduce these confounding factors, the app calculates HRV from data during sleep, when your posture and activity level are relatively stable. According to the maker's documentation, this value is a weighted average across the night. [S12]
+
+## Is high or low HRV better?
+
+There's no single standard number that applies to everyone. HRV varies widely between people because of age, physical condition and how it's measured. [S68] Comparing your HRV with your friends' tells you almost nothing.
+
+What matters is your own trend over many days, under the same measuring conditions. A single low night doesn't say much; several nights in a row below your usual level, along with poor sleep or fatigue, are worth paying attention to.
+
+## What to do next
+
+- Look at HRV on <Tên App/> as a 1–2 week trend line rather than day by day.
+- Wear your device consistently while you sleep, and snugly, to limit noise. [S48]
+- When you switch devices or data sources, check which calculation the new source uses; for example, HRV data in Apple Health uses SDNN. [S69] Wait for the new baseline to settle before comparing.
+- Read HRV alongside your resting heart rate, sleep and how you feel.
+
+## When should you see a doctor?
+
+HRV data can be affected by ectopic beats or misdetected beats, so an unusual number should be viewed together with signal quality. [S14] Don't use HRV to diagnose heart disease yourself.
+
+If you notice an irregular heartbeat, palpitations, breathlessness or dizziness, see a doctor; these may be signs of an arrhythmia such as atrial fibrillation. [S80] Chest pain or tightness, or fainting, means calling emergency services right away. [S81]''',
     },
     {
         'n': 44,
@@ -749,44 +1816,134 @@ Cảm biến quang học trên vòng đeo có thể bị sai lệch nếu cử �
         'category': 'Recovery',
         'sub_topic': 'Phục hồi và stress',
         'metric': 'Thói quen hỗ trợ HRV',
-        'title_vi': 'Các thói quen thực tế hỗ trợ mức nền HRV: ngủ, vận động và hạn chế rượu bia',
-        'title_en': 'Evidence-based habits that support your HRV baseline over time',
-        'summary_vi': 'Tổng hợp các thói quen có bằng chứng ảnh hưởng rõ tới HRV qua đêm như ngủ đều, điều tiết tải tập, tránh rượu bia muộn và thư giãn nhịp thở.',
-        'takeaway_vi': 'Mức nền HRV ổn định là hệ quả của giấc ngủ đều, vận động vừa sức và hạn chế rượu bia buổi tối, không phải thứ có thể ép tăng trong một ngày.',
-        'read_time': '5–6 phút',
-        'sources': ['S85', 'S68', 'S74', 'S04', 'S36'],
+        'title_vi': 'Muốn cải thiện HRV? Bắt đầu từ rượu bia, giấc ngủ và lịch tập',
+        'title_en': 'Want a better HRV? Start with alcohol, sleep and your training plan',
+        'summary_vi': 'Không có mẹo kéo HRV lên trong một ngày. Bài tổng hợp các thói quen có bằng chứng: hạn chế rượu bia, ngủ đều giờ, tập luyện có ngày nghỉ, tập thở để thư giãn, kèm ví dụ thử nghiệm 4 tuần.',
+        'summary_en': "There's no trick that lifts HRV in a day. This article rounds up the habits with evidence behind them: cutting back on alcohol, regular sleep times, training with rest days and breathing exercises to relax, plus an example 4-week experiment.",
+        'takeaway_vi': 'Mức nền HRV thay đổi theo tuần chứ không theo ngày; giảm rượu bia, ngủ đều và cân bằng tải tập là những điểm bắt đầu có cơ sở nhất, còn tập thở là công cụ thư giãn chứ không phải mẹo tăng số.',
+        'takeaway_en': 'Your HRV baseline shifts over weeks, not days; cutting back on alcohol, sleeping regularly and balancing training load are the best-supported places to start, while breathing exercises are a relaxation tool, not a trick to raise the number.',
+        'read_time': '5 phút',
+        'read_time_en': '5 min',
+        'sources': ['S04', 'S36', 'S61', 'S68', 'S71', 'S72', 'S74', 'S80', 'S81', 'S85'],
         'hero_ref': ('MW_NUT_04', 'inline'),
-        'hero_caption_vi': 'Nước lọc cùng chanh tươi trên bàn; giữ đủ nước và hạn chế đồ uống có cồn buổi tối giúp tránh gây áp lực lên nhịp tim qua đêm.',
-        'hero_caption_en': 'Water with citrus on a table; staying hydrated and limiting evening alcohol helps avoid overnight autonomic strain.',
-        'body': '''Nhiều người khi thấy HRV giảm nhẹ liền tìm cách “kéo HRV lên nhanh” bằng đủ loại mẹo vặt. Thực tế, HRV không phải điểm thi để luyện tăng tức thì trong 24 giờ; nó phản ánh nền tảng thích ứng dài hạn của hệ thần kinh tự chủ và tim mạch. Điều bạn có thể làm là giảm bớt các tác nhân gây quá tải không cần thiết để cơ thể tự hồi phục về vùng ổn định.
+        'hero_caption_vi': 'Ngồi thiền trên thảm trong công viên; ngủ đủ, hạn chế rượu bia và sắp xếp lịch tập hợp lý là nền tảng cho HRV.',
+        'hero_caption_en': 'Meditating on a mat in a park; adequate sleep, less alcohol and sensible training load underpin HRV.',
+        'body': '''Sáng thứ Bảy, sau tiệc cưới tối qua, HRV trên <Tên App/> thấp hẳn so với mọi khi. Bạn lên mạng tìm "cách tăng HRV nhanh" và gặp đủ thứ: nước điện giải, tắm lạnh, viên uống bổ sung.
 
-Trên <Tên App/>, theo dõi đường trung bình nhiều tuần giúp bạn thấy rõ những thay đổi lối sống nào thực sự mang lại khác biệt.
+Tin vui là những thói quen có bằng chứng rõ ràng hơn lại khá bình thường. Và chúng phát huy tác dụng sau vài tuần, không phải trong một ngày.
 
-## 1. Hạn chế rượu bia, đặc biệt sát giờ đi ngủ
+## Vì sao không nên cố "kéo HRV lên" trong một ngày?
 
-Một nghiên cứu quan sát quy mô lớn trên dữ liệu nhịp tim R–R thực tế trong những giờ ngủ đầu cho thấy uống rượu bia liên quan theo mức liều đến việc **giảm hoạt động phó giao cảm, tăng nhịp tim khi ngủ và hạ thấp HRV** ngay trong đêm đó. [S85] Ngay cả khi bạn cảm thấy rượu giúp dễ thiếp đi ban đầu, hệ tim mạch vẫn phải làm việc nặng hơn để chuyển hóa cồn. Dừng uống sớm hơn giờ ngủ nhiều tiếng hoặc giảm tần suất sử dụng là một trong những thay đổi dễ thấy rõ trên biểu đồ qua đêm nhất.
+HRV thay đổi theo hơi thở, tư thế, cách đo và nhiều yếu tố sức khỏe khác. [S68] Một đêm thấp chưa nói lên nhiều. Điều đáng theo dõi là mức nền, tức đường trung bình của bạn qua nhiều tuần.
 
-## 2. Bảo vệ giờ ngủ và vệ sinh giấc ngủ
+Bạn không thể ép mức nền thay đổi ngay. Bạn chỉ có thể bớt những thứ kéo nó xuống và tạo điều kiện để cơ thể hồi phục.
 
-Thiếu ngủ kéo dài hoặc giờ ngủ – thức xáo trộn giữa ngày thường và cuối tuần làm hệ thần kinh khó duy trì nhịp hồi phục ổn định. Các hướng dẫn vệ sinh giấc ngủ của NHLBI khuyến khích giữ giờ ngủ thức đều đặn, phòng ngủ tối – mát và tránh caffeine muộn. [S74]
+## Rượu bia ảnh hưởng HRV nhiều đến đâu?
 
-## 3. Vận động đều đặn nhưng không quá sức
+Một nghiên cứu quan sát trên 4.098 người đi làm ở Phần Lan đã so sánh từng người giữa ngày có và không uống rượu bia. Trong ba giờ ngủ đầu, rượu bia đi kèm hoạt động phó giao cảm giảm và chỉ số hồi phục dựa trên HRV giảm, uống càng nhiều càng rõ. [S85]
 
-Tập luyện hiếu khí đều đặn phù hợp thể lực theo khuyến nghị của WHO góp phần cải thiện sức khỏe tim mạch và nhịp tim nghỉ theo thời gian. [S04] Tuy nhiên, xếp quá nhiều buổi tập nặng liên tiếp mà thiếu ngày nhẹ sẽ tạm thời kéo HRV đi xuống do cơ thể chưa kịp hồi phục. Điều chỉnh tải tập linh hoạt giúp mức nền HRV ổn định bền vững hơn.
+Chỉ số hồi phục giảm trung bình khoảng 9, 24 và 39 điểm phần trăm ở mức uống ít, vừa và nhiều. Người trẻ hay người hay vận động cũng không được "miễn trừ". [S85]
 
-## 4. Thực hành thư giãn và nhịp thở chậm
+Vì đây là nghiên cứu quan sát, nó cho thấy mối liên quan chứ chưa đo chính xác mức ảnh hưởng với riêng bạn. Nhưng đây là một trong những thay đổi bạn dễ tự kiểm chứng nhất.
 
-Thử nghiệm ngẫu nhiên có đối chứng về các bài thở có cấu trúc khoảng 5 phút mỗi ngày ghi nhận tác động tích cực lên tâm trạng và giảm kích hoạt sinh lý (như nhịp thở). [S36] Dù việc thở chậm không phải thuốc chữa bệnh và có thể làm HRV thay đổi tức thời chỉ trong lúc đang đo, một thói quen thư giãn buổi tối giúp cơ thể dễ chuyển sang trạng thái nghỉ trước khi ngủ. [S68]
+## Ngủ đều giờ giúp gì?
 
-## Tóm tắt điều chỉnh từng bước
+Người lớn thường cần khoảng 7–9 giờ ngủ mỗi đêm. [S72] Giữ giờ ngủ và giờ thức ổn định, phòng ngủ tối và mát, tránh caffeine muộn là những thói quen ngủ lành mạnh được khuyến nghị. [S74]
 
-| Thói quen | Khuyến nghị thực tế | Điều không nên làm |
-|---|---|---|
-| Rượu bia buổi tối | Tránh uống trong 3–4 giờ trước ngủ hoặc chọn đồ uống không cồn [S85] | Dùng rượu như “thuốc giúp dễ ngủ” |
-| Lịch ngủ | Ổn định giờ thức dậy và tạo vùng đệm thư giãn [S74] | Ngủ bù quá trễ cuối tuần làm lệch nhịp tuần mới |
-| Lịch tập | Đủ ngày nhẹ và ngày nghỉ xen kẽ [S04] | Ép tập nặng để “chữa” một ngày HRV thấp |
+Khi giấc ngủ đều hơn, dữ liệu qua đêm của bạn cũng ổn định hơn, nhờ đó xu hướng HRV dễ đọc hơn.
 
-Nếu HRV tụt giảm sâu kéo dài kèm mệt mỏi rõ rệt, sốt, đau ngực hoặc khó thở, cần ưu tiên nghỉ ngơi và khám y tế thay vì tự điều chỉnh bằng thực phẩm bổ sung.''',
+## Tập luyện thế nào để không kéo HRV xuống?
+
+WHO khuyến nghị người lớn vận động ít nhất 150 phút mức vừa hoặc 75 phút mức mạnh mỗi tuần, cùng ít nhất 2 ngày tập sức mạnh. [S04]
+
+Nhưng tập nhiều chưa chắc đã tốt. Các chuyên gia thể thao nhấn mạnh cần cân bằng tải tập với hồi phục; dồn nhiều buổi nặng mà thiếu nghỉ có thể dẫn đến hồi phục không đủ. [S61] Hãy xen kẽ ngày nặng, ngày nhẹ và ngày nghỉ.
+
+## Tập thở có giúp không?
+
+Một thử nghiệm ngẫu nhiên so sánh các bài thở 5 phút mỗi ngày trong một tháng với thiền chánh niệm. Kiểu thở nhấn mạnh hơi thở ra dài (cyclic sighing) cải thiện tâm trạng và giảm nhịp thở lúc nghỉ rõ hơn. [S36]
+
+Nghiên cứu này không chứng minh tập thở làm tăng HRV nền. Thở chậm có thể làm HRV thay đổi ngay trong lúc đo, nhưng đó là tác động tức thời của hơi thở. [S68] Hãy coi tập thở là cách thư giãn trước khi ngủ, không phải mẹo để "đẩy số".
+
+## Ví dụ: thử nghiệm 4 tuần của riêng bạn
+
+Ví dụ minh họa: An thường uống bia 3 tối mỗi tuần và ngủ lúc 0 giờ 30.
+
+- Tuần 1–2: giữ nguyên thói quen, chỉ ghi lại.
+- Tuần 3–4: giảm còn 1 tối có bia mỗi tuần, đi ngủ trước 23 giờ 30.
+
+Cuối tháng, An so đường trung bình HRV của tuần 1–2 với tuần 3–4 trên <Tên App/>, cùng cảm giác khi thức dậy. Kết quả của mỗi người sẽ khác nhau.
+
+## Làm gì tiếp?
+
+- Chọn một thay đổi chính (rượu bia hoặc giờ ngủ) để thử trong 2–4 tuần.
+- Giữ giờ thức dậy ổn định, kể cả cuối tuần.
+- Xen ngày tập nhẹ hoặc nghỉ sau các buổi nặng.
+- Nếu muốn, thử 5 phút thở ra dài trước khi ngủ.
+- Đọc xu hướng HRV theo tuần, không theo từng sáng.
+
+## Khi nào cần đi khám?
+
+Khi bị sốt hoặc ốm, hãy nghỉ ngơi thay vì cố tập để "kéo" HRV lên. Nếu HRV thấp kéo dài kèm mệt nhiều, đừng tự xử lý bằng thực phẩm bổ sung mà nên đi khám.
+
+Khó thở nặng hoặc đột ngột cần chăm sóc y tế khẩn cấp. [S71] Tim đập không đều, hồi hộp hay chóng mặt cần được bác sĩ đánh giá. [S80] Đau tức ngực cần gọi cấp cứu ngay. [S81]''',
+        'body_en': '''It's Saturday morning after last night's wedding party, and your HRV on <Tên App/> is way below normal. You search online for "how to raise HRV fast" and find everything from electrolyte drinks to cold showers to supplements.
+
+The good news is that the habits with the clearest evidence are pretty ordinary. And they pay off over a few weeks, not in a single day.
+
+## Why not try to "push HRV up" in a day?
+
+HRV changes with breathing, posture, how it's measured and many other health factors. [S68] A single low night doesn't say much. What's worth tracking is your baseline, meaning your average line over several weeks.
+
+You can't force your baseline to change straight away. All you can do is cut back on the things that drag it down and give your body the conditions to recover.
+
+## How much does alcohol affect HRV?
+
+An observational study of 4,098 working adults in Finland compared each person's days with and without alcohol. In the first three hours of sleep, alcohol went along with reduced parasympathetic activity and a lower HRV-based recovery index, and the more people drank, the clearer the effect. [S85]
+
+The recovery index fell by an average of about 9, 24 and 39 percentage points at low, moderate and high intake. Younger or more active people weren't "exempt" either. [S85]
+
+Because this is an observational study, it shows an association rather than measuring exactly how much it affects you personally. But it's one of the easiest changes to test for yourself.
+
+## How does a regular sleep schedule help?
+
+Adults generally need about 7–9 hours of sleep a night. [S72] Keeping steady bedtimes and wake times, a dark and cool bedroom, and avoiding late caffeine are the recommended healthy sleep habits. [S74]
+
+When your sleep is more regular, your overnight data is steadier too, which makes your HRV trend easier to read.
+
+## How should you train so you don't drag HRV down?
+
+The World Health Organization (WHO) recommends that adults get at least 150 minutes of moderate or 75 minutes of vigorous activity a week, plus at least 2 days of strength training. [S04]
+
+But more training isn't always better. Sports experts stress the need to balance training load with recovery; piling on hard sessions without enough rest can lead to under-recovery. [S61] Mix in hard days, easy days and rest days.
+
+## Do breathing exercises help?
+
+A randomised trial compared 5-minute daily breathing exercises over one month with mindfulness meditation. A breathing pattern that emphasises long exhales (cyclic sighing) improved mood and lowered resting breathing rate more clearly. [S36]
+
+This study does not prove that breathing exercises raise baseline HRV. Slow breathing can change HRV while you're being measured, but that's an immediate effect of the breathing itself. [S68] Think of breathing exercises as a way to unwind before bed, not a trick to "bump up the number".
+
+## Example: your own 4-week experiment
+
+An illustrative example: An usually drinks beer 3 evenings a week and goes to bed at 00:30.
+
+- Weeks 1–2: keep habits as they are, just log them.
+- Weeks 3–4: cut back to 1 evening of beer a week, and go to bed before 23:30.
+
+At the end of the month, An compares the average HRV line for weeks 1–2 with weeks 3–4 on <Tên App/>, along with how they feel on waking. Everyone's results will be different.
+
+## What to do next
+
+- Pick one main change (alcohol or bedtime) to try for 2–4 weeks.
+- Keep a steady wake-up time, weekends included.
+- Slot in easy or rest days after hard sessions.
+- If you like, try 5 minutes of long exhales before bed.
+- Read your HRV trend week by week, not morning by morning.
+
+## When should you see a doctor?
+
+When you have a fever or are ill, rest instead of trying to train to "pull" your HRV up. If your HRV stays low for a long time along with heavy fatigue, don't try to fix it yourself with supplements; see a doctor.
+
+Severe or sudden shortness of breath needs urgent medical care. [S71] An irregular heartbeat, palpitations or dizziness should be checked by a doctor. [S80] Chest pain or tightness means calling emergency services right away. [S81]''',
     },
     {
         'n': 45,
@@ -794,43 +1951,120 @@ Nếu HRV tụt giảm sâu kéo dài kèm mệt mỏi rõ rệt, sốt, đau ng
         'category': 'Recovery',
         'sub_topic': 'Phục hồi và stress',
         'metric': 'Nhịp thở khi nhiễm trùng',
-        'title_vi': 'Nhiễm trùng ảnh hưởng đến nhịp thở qua đêm thế nào và khi nào cần đi khám?',
-        'title_en': 'How infections affect respiratory rate and when to seek medical care',
-        'summary_vi': 'Giải thích cơ chế sinh lý khiến nhịp thở tăng khi sốt hoặc nhiễm trùng hô hấp, ý nghĩa xu hướng trên thiết bị đeo và các dấu hiệu đỏ cần khám ngay.',
-        'takeaway_vi': 'Nhịp thở qua đêm vốn khá ổn định nên một đợt tăng rõ kèm mệt, sốt là tín hiệu đáng chú ý; thiết bị không chẩn đoán bệnh và triệu chứng luôn được ưu tiên.',
+        'title_vi': 'Nhịp thở qua đêm tăng khi bị nhiễm trùng: đọc thế nào và khi nào cần đi khám?',
+        'title_en': 'Overnight respiratory rate during infection: how to read a rise and when to seek care',
+        'summary_vi': 'Vì sao nhịp thở lúc ngủ có thể tăng khi cơ thể chống nhiễm trùng, nghiên cứu nói gì, và những dấu hiệu cần đi khám ngay, không chờ dữ liệu.',
+        'summary_en': 'Why your breathing rate during sleep can climb while your body fights an infection, what the research says, and the warning signs that mean you should get medical help right away rather than wait for more data.',
+        'takeaway_vi': 'Nhịp thở lúc ngủ thường ổn định, nên một đợt tăng kéo dài kèm triệu chứng là tín hiệu đáng để ý; dù vậy, triệu chứng luôn quan trọng hơn biểu đồ.',
+        'takeaway_en': 'Your breathing rate during sleep is usually steady, so a sustained rise alongside symptoms is worth paying attention to. Even so, how you feel always matters more than the chart.',
         'read_time': '5 phút',
-        'sources': ['S15', 'S17', 'S18', 'S70', 'S71', 'S84'],
+        'read_time_en': '5 min',
+        'sources': ['S15', 'S17', 'S18', 'S48', 'S70', 'S71', 'S84'],
         'hero_ref': ('WH_04', 'inline'),
-        'hero_caption_vi': 'Buổi thăm khám y tế tại phòng khám; khi nhịp thở tăng đi kèm sốt, ho nhiều hoặc khó thở, đánh giá trực tiếp của bác sĩ luôn là ưu tiên hàng đầu.',
-        'hero_caption_en': 'A clinical consultation in an examination room; medical evaluation takes priority when elevated breathing rate accompanies fever or shortness of breath.',
-        'body': '''So với HRV hay nhịp tim có thể lên xuống mạnh chỉ sau một bữa tối muộn hoặc một buổi tập nặng, **nhịp thở khi ngủ** của một người khỏe mạnh thường khá ổn định qua từng đêm. Vì thế, khi biểu đồ nhịp thở trên <Tên App/> đột ngột tăng rõ so với nền cá nhân, nhiều người đặt câu hỏi liệu cơ thể có đang ủ bệnh hay nhiễm trùng hay không.
+        'hero_caption_vi': 'Nằm nghỉ và đo nhiệt độ khi ốm; nếu nhịp thở qua đêm tăng kèm sốt hoặc khó thở, hãy theo dõi triệu chứng và đi khám khi cần.',
+        'hero_caption_en': 'Resting and taking a temperature while unwell; a higher overnight breathing rate with fever or breathlessness warrants attention.',
+        'body': '''Sáng nay bạn mở <Tên App/> và thấy nhịp thở đêm qua cao hơn hẳn mọi khi. Họng hơi rát, người hơi uể oải, nhưng bạn vẫn định đi làm và tập như thường lệ. Con số ấy đang nói gì, và bạn nên làm gì tiếp theo?
 
-## Vì sao nhiễm trùng làm nhịp thở tăng lên?
+Câu trả lời ngắn: hãy đọc con số cùng với cảm giác của chính mình. Biểu đồ giúp bạn để ý sớm hơn, còn triệu chứng mới là thứ quyết định có cần đi khám hay không.
 
-Khi cơ thể phản ứng với tác nhân gây bệnh (như virus hoặc vi khuẩn), có hai cơ chế chính làm nhịp thở thay đổi: [S70] [S84]
+## Vì sao nhịp thở lúc ngủ đáng để ý?
 
-1. **Tăng nhu cầu chuyển hóa và sốt:** Hệ miễn dịch hoạt động mạnh hơn, thân nhiệt tăng làm cơ thể tiêu thụ nhiều oxy và tạo nhiều CO₂ hơn, kích thích trung tâm hô hấp tăng tần số thở.
-2. **Viêm đường hô hấp hoặc phổi:** Với nhiễm trùng đường hô hấp dưới, khả năng trao đổi khí tại phế nang có thể kém hiệu quả hơn, khiến cơ thể phải thở nhanh hơn để bù trừ lượng oxy cần thiết. [S18] [S70]
+Khi ngủ, nhịp thở ít bị chi phối bởi vận động hay nói chuyện như ban ngày. Ở người khỏe mạnh, chỉ số này thường khá ổn định từ đêm này sang đêm khác. [S84] Vì vậy, một thay đổi rõ so với mức nền của chính bạn dễ nhận ra hơn một con số đứng riêng.
 
-Các nghiên cứu quan sát trên dữ liệu thiết bị đeo ghi nhận rằng một số ca nhiễm trùng đường hô hấp (như COVID-19) đi kèm mức tăng nhịp thở qua đêm so với nền cá nhân trước hoặc quanh thời điểm khởi phát triệu chứng. [S15] [S84]
+Thiết bị đeo thường không đo luồng khí qua mũi. Nhịp thở được ước tính gián tiếp từ tín hiệu tim trong lúc ngủ, rồi so với nền cá nhân. [S15] Đây là thông tin tham khảo, không phải kết quả xét nghiệm.
 
-## Những nguyên nhân khác cũng có thể làm nhịp thở nhích lên
+## Nhiễm trùng làm nhịp thở thay đổi ra sao?
 
-Không phải mọi lần nhịp thở tăng đều là nhiễm trùng: [S17] [S18]
+Não liên tục điều chỉnh nhịp thở để cân bằng lượng oxy đưa vào và CO₂ thải ra. [S70] Khi cơ thể đang chống lại nhiễm trùng, nhất là nhiễm trùng ở phổi như viêm phổi, nhịp thở có thể nhanh hơn bình thường. [S18]
 
-- **Thay đổi độ cao (đi núi, đi máy bay):** Không khí loãng hơn làm nhịp thở tăng nhẹ để bù oxy.
-- **Lo âu, đau đớn hoặc phòng quá nóng:** Kích thích tăng thông khí tạm thời.
-- **Sai số ước tính từ tín hiệu tim:** Thiết bị đeo suy ra nhịp thở gián tiếp từ biến thiên nhịp tim khi ngủ; ngủ chập chờn hoặc nhiễu cảm biến có thể làm số đo dao động nhẹ. [S15]
+Một nghiên cứu trên 271 người có triệu chứng giống COVID-19 đã dùng dữ liệu vòng đeo tay để xem thay đổi nhịp thở qua đêm có báo hiệu nhiễm SARS-CoV-2 hay không. Mô hình nhận ra 20% ca dương tính trong hai ngày trước khi có triệu chứng, và 80% ca dương tính vào ngày thứ ba có triệu chứng. [S84]
 
-## Cách xử lý an toàn khi thấy nhịp thở tăng
+Kết quả này đáng chú ý nhưng cần đọc thận trọng. Đây là nghiên cứu quan sát, có tác giả làm việc cho hãng sản xuất thiết bị, và mô hình không thay được xét nghiệm hay chẩn đoán. [S84]
 
-| Tình huống | Bước nên làm |
-|---|---|
-| Chỉ tăng nhẹ 1 đêm, sáng dậy hoàn toàn khỏe khoắn | Theo dõi thêm 1–2 đêm tiếp theo, giữ ngủ đủ và uống đủ nước |
-| Tăng rõ kèm mệt rã rời, rát họng, ớn lạnh hoặc sốt | Nghỉ tập cường độ cao, theo dõi thân nhiệt và triệu chứng hô hấp |
-| **Có khó thở, thở nhanh nông, đau ngực, môi tím tái hoặc sốt cao kéo dài** | **Đi khám hoặc gọi hỗ trợ y tế khẩn cấp ngay**, không chờ xem thêm dữ liệu qua đêm [S18] [S71] |
+## Ví dụ: đọc một đợt tăng thế nào cho đúng?
 
-Hãy luôn nhớ: <Tên App/> không phải thiết bị xét nghiệm hay chẩn đoán nhiễm trùng. [S84] Dù nhịp thở trên màn hình bình thường nhưng bạn vẫn khó thở hoặc sốt cao, triệu chứng thực tế luôn là căn cứ quyết định việc đi khám. [S71]''',
+Các con số dưới đây chỉ để minh họa, không phải ngưỡng chẩn đoán. Giả sử nhiều tuần nay nhịp thở lúc ngủ của bạn dao động quanh 15–16 lần/phút.
+
+- **Tình huống A:** Đêm qua lên 17, sáng dậy bạn thấy hoàn toàn bình thường. Nhiều khả năng chỉ cần theo dõi thêm vài đêm.
+- **Tình huống B:** Ba đêm liền ở mức 18, kèm rát họng, ớn lạnh và mệt hơn hẳn. Đây là lúc nên nghỉ ngơi, đo nhiệt độ và theo dõi triệu chứng sát hơn.
+
+Điều tạo nên khác biệt không nằm ở một con số, mà ở việc thay đổi kéo dài và đi cùng triệu chứng.
+
+## Còn nguyên nhân nào khác khiến nhịp thở tăng?
+
+Không phải lần tăng nào cũng do nhiễm trùng. Nên đọc thay đổi theo xu hướng nhiều đêm thay vì từng đêm riêng lẻ. [S17]
+
+- **Lo âu, hoảng sợ** cũng có thể làm thở nhanh. [S18]
+- **Các bệnh tim phổi khác** như hen, bệnh phổi tắc nghẽn mạn tính hay suy tim cũng là nguyên nhân có thể gặp. [S18]
+- **Sai số đo:** dây đeo lỏng, đeo sai vị trí hoặc tín hiệu bị nhiễu đều có thể làm dữ liệu kém tin cậy. [S48]
+
+## Làm gì tiếp theo?
+
+- Hỏi cơ thể trước: có sốt, ho, rát họng, mệt bất thường hay khó thở không?
+- Nếu thấy ớn lạnh, đo nhiệt độ bằng nhiệt kế thay vì đoán.
+- Khi đang có triệu chứng, cân nhắc giảm cường độ tập và ưu tiên nghỉ ngơi.
+- Ghi lại triệu chứng mỗi sáng trong 2–3 ngày, đặt cạnh xu hướng nhịp thở trên <Tên App/>.
+- Nếu nghi bệnh truyền nhiễm, làm xét nghiệm theo hướng dẫn của cơ sở y tế.
+- Kiểm tra dây đeo có vừa, đúng vị trí trước khi kết luận từ dữ liệu.
+
+## Khi nào cần đi khám?
+
+**Gọi cấp cứu hoặc đến cơ sở y tế ngay** nếu thở nhanh đi kèm môi, da, móng tay tái xanh hoặc xám; đau ngực; lồng ngực rút lõm theo mỗi nhịp thở; thở rất khó nhọc; hoặc triệu chứng nặng dần. [S18] Khó thở dữ dội đến mức không nói thành câu, tức nặng ngực hay lú lẫn đột ngột cũng là dấu hiệu khẩn cấp. [S71]
+
+Hãy đi khám sớm nếu bạn khó thở hơn khi làm việc thường ngày hoặc khi nằm, hay ho kéo dài từ 3 tuần trở lên. [S71]
+
+Đừng chờ thêm một đêm dữ liệu khi triệu chứng đã rõ. Ngược lại, nhịp thở trên <Tên App/> trông bình thường cũng không loại trừ được bệnh.''',
+        'body_en': '''You open <Tên App/> this morning and see that last night's respiratory rate was noticeably higher than usual. Your throat is a bit scratchy and you feel a little run-down, but you're still planning to go to work and train as normal. What is that number telling you, and what should you do next?
+
+The short answer: read the number together with how you actually feel. The chart helps you notice things sooner, but your symptoms are what decide whether you need to see a doctor.
+
+## Why is your breathing rate during sleep worth watching?
+
+While you sleep, your breathing is far less affected by movement or talking than it is during the day. In healthy people, this measure tends to be fairly stable from one night to the next. [S84] That makes a clear change from your own baseline easier to spot than any single number on its own.
+
+Wearables usually don't measure airflow through your nose. Instead, respiratory rate is estimated indirectly from heart signals during sleep and then compared with your personal baseline. [S15] Treat it as useful background information, not a test result.
+
+## How does an infection change your breathing?
+
+Your brain constantly adjusts your breathing to balance the oxygen you take in against the CO₂ you breathe out. [S70] When your body is fighting an infection, especially one in the lungs such as pneumonia, you may breathe faster than usual. [S18]
+
+One study of 271 people with COVID-19-like symptoms used data from a wrist-worn device to see whether changes in overnight respiratory rate could signal SARS-CoV-2 infection. The model picked up 20% of positive cases in the two days before symptoms appeared, and 80% of positive cases by the third day of symptoms. [S84]
+
+These results are interesting, but they should be read with caution. It was an observational study, some of the authors worked for the device maker, and the model is no substitute for testing or a diagnosis. [S84]
+
+## Example: how to read a rise the right way
+
+The numbers below are for illustration only; they are not diagnostic thresholds. Say that for weeks your sleeping respiratory rate has hovered around 15–16 breaths per minute.
+
+- **Scenario A:** Last night it went up to 17, and you wake up feeling completely fine. Most likely you just need to keep an eye on it for a few more nights.
+- **Scenario B:** It sits at 18 for three nights in a row, along with a sore throat, chills and noticeably more fatigue. This is the time to rest, take your temperature and watch your symptoms more closely.
+
+What makes the difference isn't a single number. It's a change that lasts and comes with symptoms.
+
+## What else can make your breathing rate go up?
+
+Not every rise is caused by an infection. It's better to look at the trend over several nights than at any one night on its own. [S17]
+
+- **Anxiety and panic** can also make you breathe faster. [S18]
+- **Other heart and lung conditions**, such as asthma, chronic obstructive pulmonary disease or heart failure, are also possible causes. [S18]
+- **Measurement error:** a loose strap, wearing the device in the wrong spot or a noisy signal can all make the data less reliable. [S48]
+
+## What to do next
+
+- Check in with your body first: do you have a fever, cough, sore throat, unusual tiredness or shortness of breath?
+- If you feel chilly, take your temperature with a thermometer instead of guessing.
+- While you have symptoms, consider dialing back your training intensity and making rest the priority.
+- Jot down your symptoms each morning for 2–3 days and compare them with your respiratory rate trend in <Tên App/>.
+- If you suspect an infectious illness, get tested as your healthcare provider advises.
+- Make sure your strap fits snugly and sits in the right place before drawing conclusions from the data.
+
+## When should you see a doctor?
+
+**Call emergency services or go to a healthcare facility right away** if fast breathing comes with blue or grey lips, skin or fingernails; chest pain; the chest pulling in with each breath; breathing that is a real struggle; or symptoms that keep getting worse. [S18] Breathlessness so severe you can't finish a sentence, chest tightness or sudden confusion are also emergency signs. [S71]
+
+See a doctor soon if you get more breathless than usual during everyday activities or when lying down, or if you've had a cough for 3 weeks or more. [S71]
+
+Don't wait for another night of data when your symptoms are already clear. And by the same token, a normal-looking respiratory rate in <Tên App/> doesn't rule out illness.''',
     },
     {
         'n': 46,
@@ -838,43 +2072,114 @@ Hãy luôn nhớ: <Tên App/> không phải thiết bị xét nghiệm hay chẩ
         'category': 'Sleep',
         'sub_topic': 'Giấc ngủ',
         'metric': 'Tính nhất quán giấc ngủ',
-        'title_vi': 'Tính nhất quán giấc ngủ là gì? Tác hại của “lệch múi giờ cuối tuần”',
-        'title_en': 'What sleep consistency means and why weekend schedule shifts matter',
-        'summary_vi': 'Giải thích khái niệm tính nhất quán giấc ngủ (Sleep Consistency), hiện tượng social jetlag và cách ổn định khung giờ ngủ–thức khả thi.',
-        'takeaway_vi': 'Đi ngủ và thức dậy trong cùng một khung giờ ổn định mỗi ngày giúp đồng hồ sinh học hoạt động nhịp nhàng hơn, kể cả vào cuối tuần.',
+        'title_vi': 'Tính nhất quán giấc ngủ: vì sao ngủ đủ giờ mà sáng thứ Hai vẫn mệt?',
+        'title_en': 'Sleep consistency: why weekend schedule shifts leave you tired on Monday',
+        'summary_vi': 'Tính nhất quán giấc ngủ đo điều gì, vì sao lịch cuối tuần lệch làm khó ngủ tối Chủ Nhật, và cách tính độ lệch lịch ngủ của chính bạn.',
+        'summary_en': 'What sleep consistency measures, why a shifted weekend schedule makes it hard to fall asleep on Sunday night, and how to work out how far your own sleep schedule drifts.',
+        'takeaway_vi': 'Ngủ đủ và ngủ đều là hai chuyện khác nhau; giữ giờ thức cuối tuần lệch không quá khoảng một giờ giúp đồng hồ sinh học khỏi phải chỉnh lại mỗi tuần.',
+        'takeaway_en': 'Getting enough sleep and sleeping on a regular schedule are two different things. Keeping your weekend wake time within about an hour of your weekday one saves your body clock from having to reset every week.',
         'read_time': '5 phút',
-        'sources': ['S22', 'S73', 'S74', 'S72'],
+        'read_time_en': '5 min',
+        'sources': ['S22', 'S72', 'S73', 'S74', 'S87'],
         'hero_ref': ('DM_SL_02', 'hero'),
-        'hero_caption_vi': 'Giường ngủ gọn gàng và gối êm; duy trì giờ đi ngủ và thức dậy ổn định giữa các ngày giúp đồng hồ sinh học thích nghi tốt hơn.',
-        'hero_caption_en': 'A tidy bed with soft pillows; keeping bedtime and wake time consistent across days helps stabilize the internal clock.',
-        'body': '''Nhiều người ngủ trung bình 7,5 tiếng mỗi đêm nhưng sáng thứ Hai vẫn mệt lả như vừa bay qua nhiều múi giờ. Nguyên nhân thường không nằm ở thiếu tổng giờ ngủ, mà ở sự xáo trộn khung giờ ngủ giữa ngày làm việc và cuối tuần. Chỉ số **Sleep Consistency (tính nhất quán giấc ngủ)** được thiết kế để phản ánh chính sự ổn định này.
+        'hero_caption_vi': 'Đồng hồ báo thức đầu giường; đi ngủ và thức dậy vào giờ ổn định, kể cả cuối tuần, giúp nhịp sinh học ít bị lệch.',
+        'hero_caption_en': 'An alarm clock on the nightstand; regular bed and wake times, weekends included, keep the body clock steady.',
+        'body': '''Cả tuần bạn ngủ lúc 23:00 và dậy lúc 6:30. Thứ Bảy thức xem phim đến 1:30 rồi ngủ một mạch tới 9:30. Tối Chủ Nhật lên giường đúng 23:00 mà nằm mãi không ngủ được, và sáng thứ Hai đầu óc nặng trĩu, dù tính ra cả tuần bạn chẳng thiếu bao nhiêu giờ ngủ.
 
-Trên <Tên App/>, theo dõi tính nhất quán giúp bạn nhận ra mình có đang làm đồng hồ sinh học phải “điều chỉnh lại” liên tục mỗi tuần hay không.
+Vấn đề thường không nằm ở tổng số giờ, mà ở chỗ giờ giấc thay đổi. Đó là điều chỉ số tính nhất quán giấc ngủ giúp bạn nhìn thấy.
 
-## Sleep Consistency đo lường điều gì?
+## Tính nhất quán giấc ngủ đo điều gì?
 
-Trong tài liệu tham khảo của hệ thống theo dõi giấc ngủ, **Sleep Consistency** đánh giá mức độ giống nhau về **thời điểm bạn bắt đầu ngủ và thời điểm bạn thức dậy** trong nhiều ngày liên tiếp. [S22]
+Chỉ số này xem giờ bạn bắt đầu ngủ và giờ thức dậy có giống nhau qua nhiều ngày hay không. [S22] Nó khác với thời gian nằm trên giường: nằm lâu chưa chắc đã có lịch đều. [S22]
 
-Khác với thời lượng ngủ (ngủ mấy tiếng) hay thời gian trên giường (nằm bao lâu), tính nhất quán tập trung vào câu hỏi: *Khung giờ ngủ hôm nay có khớp với những ngày gần đây không?* [S22]
+Nó cũng khác với chuyện ngủ đủ. Người trưởng thành thường được khuyến nghị ngủ 7–9 giờ mỗi đêm. [S72] Ngủ đều đặn 5 tiếng mỗi đêm vẫn là ngủ thiếu, dù điểm nhất quán có thể rất đẹp. Hãy xem hai chỉ số này như hai câu hỏi riêng: ngủ có đủ không, và ngủ có đều không.
 
-## Hiện tượng “lệch múi giờ xã hội” (Social Jetlag)
+## Vì sao giờ giấc đều đặn lại quan trọng?
 
-Giả sử lịch ngủ của bạn trong một tuần diễn ra như sau:
+Cơ thể có hai cơ chế cùng điều khiển giấc ngủ. Một là áp lực ngủ, tăng dần khi bạn thức lâu. Hai là nhịp sinh học khoảng 24 giờ, được ánh sáng qua mắt "chỉnh giờ" mỗi ngày. [S73]
 
-| Ngày trong tuần | Giờ ngủ → Giờ thức | Thời lượng | Tác động lên nhịp sinh học |
+Ở phần lớn người, chu kỳ tự nhiên của đồng hồ sinh học dài hơn 24 giờ một chút. [S73] Vì thế, chỉ cần vài đêm thức khuya, đồng hồ dễ trôi muộn dần. Khi đồng hồ bên trong không khớp với giờ đi ngủ, việc vào giấc trở nên khó hơn, giống như lúc bị lệch múi giờ. [S73]
+
+## Ví dụ: cuối tuần, lịch ngủ của bạn dịch đi bao xa?
+
+Một cách ước lượng đơn giản là so **điểm giữa giấc ngủ**, tức thời điểm nằm chính giữa giờ ngủ và giờ thức. Các con số sau chỉ để minh họa.
+
+| | Giờ ngủ → giờ thức | Thời lượng | Điểm giữa |
 |---|---|---|---|
-| Thứ Hai – Thứ Sáu | 23:00 → 06:30 | 7,5 giờ | Đồng hồ sinh học quen mốc sáng 06:30 |
-| Thứ Bảy – Chủ Nhật | 01:30 → 09:30 | 8,0 giờ | Dịch trễ hẳn **2,5–3 giờ** dù vẫn ngủ đủ 8 tiếng |
+| Thứ Hai – Thứ Sáu | 23:00 → 6:30 | 7,5 giờ | 2:45 |
+| Cuối tuần (trước) | 1:30 → 9:30 | 8 giờ | 5:30 |
+| Cuối tuần (sau khi chỉnh) | 23:30 → 7:30 | 8 giờ | 3:30 |
 
-Khi tối Chủ Nhật bạn muốn ngủ lại lúc 23:00, cơ thể lúc đó đang tưởng mới là 20:30 tối nên rất khó vào giấc, dẫn đến thiếu ngủ và uể oải sáng thứ Hai. [S73]
+Ở lịch cũ, điểm giữa bị đẩy muộn 2 giờ 45 phút, gần giống như mỗi cuối tuần bay sang một múi giờ khác rồi bay về. Người ta hay gọi hiện tượng này là "lệch múi giờ xã hội".
 
-## Ba cách cải thiện tính nhất quán mà vẫn linh hoạt
+Ở lịch đã chỉnh, bạn vẫn ngủ đủ 8 tiếng và vẫn được dậy muộn hơn một chút, nhưng điểm giữa chỉ lệch 45 phút. NHLBI khuyên giữ chênh lệch lịch ngủ giữa ngày thường và cuối tuần không quá khoảng một giờ. [S74]
 
-1. **Neo mốc giờ thức dậy trước:** Thay vì ép mình phải ngủ đúng một phút cố định (vốn dễ gây áp lực khi chưa buồn ngủ), hãy giữ giờ thức dậy trong khoảng chênh lệch không quá 30–60 phút giữa ngày thường và cuối tuần. [S74]
-2. **Đón ánh sáng tự nhiên ngay sau khi thức:** Ánh sáng buổi sáng giúp đồng bộ lại đồng hồ sinh học để tối hôm sau cơn buồn ngủ đến đúng giờ hơn. [S73]
-3. **Không đánh đổi tổng thời lượng ngủ chỉ để giữ lịch:** Nếu hôm nay lỡ ngủ muộn và cần nghỉ bù một chút, ưu tiên ngủ đủ nhu cầu (người lớn thường cần 7–9 giờ/đêm) rồi đưa giờ thức trở lại dần vào hai ngày tiếp theo. [S72]
+## Làm sao giữ lịch đều mà không thấy gò bó?
 
-Với người làm ca đêm hoặc chăm con nhỏ, lịch ngủ đều tuyệt đối có thể không khả thi; hãy dùng dữ liệu trên <Tên App/> để tìm phương án ổn định nhất có thể trong hoàn cảnh riêng, không tự phán xét mình qua điểm phần trăm. [S73]''',
+- **Neo giờ thức dậy trước.** Giờ thức dễ kiểm soát hơn giờ chìm vào giấc. Giữ nó gần nhau giữa các ngày, kể cả cuối tuần. [S74]
+- **Để ánh sáng làm việc cho bạn.** Ánh sáng ban ngày báo cho não biết đang là ban ngày, còn ánh sáng nhân tạo mạnh lúc khuya có thể làm rối quá trình đó. [S73]
+- **Bù ngủ có chừng mực.** Sau vài đêm thiếu ngủ, ngủ thêm có thể hữu ích. [S72] Tuy vậy, đi ngủ sớm hơn một chút thường ít làm xáo trộn lịch hơn là ngủ nướng đến trưa.
+- **Làm ca thì đặt mục tiêu "ổn định nhất có thể".** Hạn chế đổi ca liên tục và giữ phòng ngủ tối, yên khi phải ngủ ban ngày. [S74]
+
+## Làm gì tiếp theo?
+
+- Mở <Tên App/>, xem giờ ngủ và giờ thức của 2 tuần gần nhất, so ngày thường với cuối tuần.
+- Tính điểm giữa giấc ngủ của hai nhóm ngày như ví dụ trên.
+- Chọn một giờ thức mục tiêu và đặt báo thức cuối tuần muộn hơn tối đa khoảng một giờ.
+- Theo dõi thêm 2 tuần, xem việc vào giấc tối Chủ Nhật có dễ hơn không.
+- Đừng chấm điểm bản thân qua từng con số; mục tiêu là xu hướng tốt dần.
+
+## Khi nào cần đi khám?
+
+Nếu bạn đã giữ lịch đều mà vẫn rất buồn ngủ ban ngày, kém tỉnh táo, hay quên hoặc khó đưa ra quyết định, hãy trao đổi với bác sĩ. Đây có thể là dấu hiệu của rối loạn nhịp sinh học, và bác sĩ có thể đề nghị làm thêm kiểm tra giấc ngủ. [S87] Người làm ca đã thử nhiều cách mà vẫn không ngủ được ban ngày cũng nên đi khám. [S74]''',
+        'body_en': '''All week you go to bed at 23:00 and get up at 6:30. On Saturday you stay up watching movies until 1:30, then sleep straight through to 9:30. On Sunday night you're in bed at 23:00 on the dot but lie awake for ages, and on Monday morning your head feels heavy, even though, added up, you barely lost any sleep over the week.
+
+The problem usually isn't your total hours. It's that your timing keeps shifting. That's exactly what the sleep consistency metric helps you see.
+
+## What does sleep consistency measure?
+
+This metric looks at whether the times you fall asleep and wake up are similar from day to day. [S22] It isn't the same as time in bed: spending a long time in bed doesn't necessarily mean you keep a regular schedule. [S22]
+
+It's also different from getting enough sleep. Adults are generally advised to sleep 7–9 hours a night. [S72] Sleeping a very regular 5 hours a night is still too little sleep, even if your consistency score looks great. Think of these as two separate questions: am I sleeping enough, and am I sleeping regularly?
+
+## Why does a regular schedule matter?
+
+Two systems work together to control your sleep. The first is sleep pressure, which builds the longer you stay awake. The second is your roughly 24-hour circadian rhythm, which light entering your eyes "resets" every day. [S73]
+
+In most people, the body clock's natural cycle runs slightly longer than 24 hours. [S73] So just a few late nights can let your clock drift later and later. When your internal clock is out of step with your bedtime, falling asleep gets harder, a bit like jet lag. [S73]
+
+## Example: how far does your schedule shift at the weekend?
+
+A simple way to estimate this is to compare your **sleep midpoint**, the time exactly halfway between falling asleep and waking up. The numbers below are for illustration only.
+
+| | Bedtime → wake time | Duration | Midpoint |
+|---|---|---|---|
+| Monday – Friday | 23:00 → 6:30 | 7.5 h | 2:45 |
+| Weekend (before) | 1:30 → 9:30 | 8 h | 5:30 |
+| Weekend (after adjusting) | 23:30 → 7:30 | 8 h | 3:30 |
+
+On the old schedule, your midpoint is pushed 2 hours 45 minutes later. It's almost like flying to another time zone every weekend and flying back again. People often call this "social jet lag".
+
+On the adjusted schedule, you still get a full 8 hours and still get a bit of a lie-in, but your midpoint moves by only 45 minutes. NHLBI recommends keeping the difference between your weekday and weekend sleep schedules to no more than about an hour. [S74]
+
+## How can you keep a regular schedule without feeling boxed in?
+
+- **Anchor your wake time first.** It's easier to control when you get up than when you drift off. Keep it close from day to day, weekends included. [S74]
+- **Let light do the work.** Daylight tells your brain it's daytime, while bright artificial light late at night can confuse that process. [S73]
+- **Catch up on sleep in moderation.** After a few short nights, extra sleep can help. [S72] Even so, going to bed a little earlier usually disrupts your schedule less than sleeping in until noon.
+- **If you work shifts, aim for "as steady as possible".** Avoid constantly switching shifts, and keep your bedroom dark and quiet when you have to sleep during the day. [S74]
+
+## What to do next
+
+- Open <Tên App/>, look at your bedtimes and wake times for the last 2 weeks, and compare weekdays with weekends.
+- Work out the sleep midpoint for each group of days, as in the example above.
+- Pick a target wake time and set your weekend alarm no more than about an hour later.
+- Track it for another 2 weeks and see whether falling asleep on Sunday night gets easier.
+- Don't grade yourself on every single number; what you're after is a trend that keeps improving.
+
+## When should you see a doctor?
+
+If you've kept a regular schedule but still feel very sleepy during the day, less alert, forgetful or find it hard to make decisions, talk to a doctor. These can be signs of a circadian rhythm disorder, and your doctor may suggest further sleep testing. [S87] Shift workers who have tried many things and still can't sleep during the day should also get checked out. [S74]''',
     },
     {
         'n': 47,
@@ -882,44 +2187,120 @@ Với người làm ca đêm hoặc chăm con nhỏ, lịch ngủ đều tuyệt
         'category': 'Sleep',
         'sub_topic': 'Giấc ngủ',
         'metric': 'Nhịp sinh học',
-        'title_vi': 'Nhịp sinh học (Circadian Rhythm) và lợi ích của đồng hồ sinh học ổn định',
-        'title_en': 'Understanding circadian rhythms and the benefits of maintaining alignment',
-        'summary_vi': 'Giải thích đồng hồ sinh học 24 giờ ở vùng hạ đồi, vai trò của ánh sáng – melatonin – cortisol và cách giữ nhịp sinh học hài hòa trong đời sống.',
-        'takeaway_vi': 'Đồng hồ sinh học 24 giờ điều phối giấc ngủ, tỉnh táo và thân nhiệt; ánh sáng sáng sớm và giờ sinh hoạt đều là công cụ đồng bộ mạnh nhất.',
+        'title_vi': 'Nhịp sinh học: đồng hồ bên trong quyết định lúc bạn buồn ngủ và tỉnh táo',
+        'title_en': 'Circadian rhythm: how your internal clock shapes sleepiness and alertness',
+        'summary_vi': 'Đồng hồ sinh học trong não vận hành ra sao, ánh sáng, melatonin và cortisol tham gia thế nào, và vì sao lệch nhịp kéo dài lại đáng bận tâm.',
+        'summary_en': 'How the body clock in your brain works, the roles light, melatonin and cortisol play, and why a rhythm that stays out of sync for a long time is worth worrying about.',
+        'takeaway_vi': 'Đồng hồ sinh học cần được ánh sáng chỉnh lại mỗi ngày; ra ngoài trời ban ngày và giảm ánh sáng mạnh buổi tối là cách đơn giản nhất để giữ nó đúng nhịp.',
+        'takeaway_en': 'Your body clock needs light to reset it every day. Getting outside during the day and cutting down on bright light in the evening is the simplest way to keep it on time.',
         'read_time': '5–6 phút',
-        'sources': ['S86', 'S87', 'S73', 'S74'],
+        'read_time_en': '5–6 min',
+        'sources': ['S47', 'S73', 'S74', 'S86', 'S87'],
         'hero_ref': ('MW_SXH_05', 'hero'),
-        'hero_caption_vi': 'Người thức dậy đón ánh sáng ban ngày trên giường; ánh sáng buổi sáng là tín hiệu chủ đạo giúp đồng bộ đồng hồ sinh học 24 giờ.',
-        'hero_caption_en': 'A person stretching awake in morning daylight; morning light is the primary cue synchronizing the 24-hour circadian clock.',
-        'body': '''Vì sao bạn thường buồn ngủ vào ban đêm và tỉnh táo hơn vào ban ngày ngay cả khi không nhìn đồng hồ? Đó là nhờ **nhịp sinh học (circadian rhythm)** — chuỗi thay đổi sinh lý, tinh thần và hành vi diễn ra theo chu kỳ xấp xỉ 24 giờ bên trong cơ thể. [S86]
+        'hero_caption_vi': 'Nắng sớm chiếu vào phòng ngủ; ánh sáng buổi sáng là tín hiệu chính giúp đồng hồ sinh học khớp với chu kỳ 24 giờ.',
+        'hero_caption_en': 'Early sunlight in a bedroom; morning light is a key cue that aligns the body clock with the 24-hour day.',
+        'body': '''Bạn từng thức trắng đêm chạy deadline và nhận ra 3 giờ sáng là lúc buồn ngủ nhất, nhưng đến 7 giờ lại thấy tỉnh hơn? Hay đi du lịch xa về, mấy ngày liền cứ giữa chiều là díp mắt dù tối hôm trước ngủ đủ?
 
-Trên <Tên App/>, hiểu cơ chế vận hành của nhịp sinh học giúp bạn thấy vì sao giờ đi ngủ, thời điểm tiếp xúc ánh sáng và thậm chí giờ ăn đều ảnh hưởng đến chất lượng giấc ngủ và phục hồi.
+Đó là đồng hồ bên trong cơ thể đang lên tiếng. Hiểu cách nó vận hành giúp bạn biết vì sao ánh sáng, giờ ăn và giờ ngủ ảnh hưởng đến cảm giác tỉnh táo mỗi ngày.
 
-## Đồng hồ trung tâm của cơ thể nằm ở đâu?
+## Nhịp sinh học là gì?
 
-Theo tài liệu của Viện Nghiên cứu Khoa học Y khoa Tổng quát Hoa Kỳ (NIGMS/NIH), cơ thể có một “đồng hồ chủ” gọi là **nhân trên chéo thị (SCN)** nằm ở vùng hạ đồi của não bộ, điều phối hàng loạt đồng hồ ngoại biên ở các cơ quan khác như tim, gan, cơ bắp. [S86]
+Nhịp sinh học là những thay đổi về thể chất, tinh thần và hành vi diễn ra theo chu kỳ khoảng 24 giờ. [S86] Hầu như mọi mô và cơ quan trong cơ thể đều có nhịp riêng.
 
-SCN tiếp nhận tín hiệu ánh sáng trực tiếp qua mắt để điều tiết hai hormone quan trọng: [S86] [S73]
+Điều phối tất cả là một "đồng hồ chủ" trong não, gọi là nhân trên giao thoa thị giác (SCN). SCN đồng bộ nhịp của các cơ quan với nhau, giống nhạc trưởng giữ nhịp cho cả dàn nhạc. [S86]
 
-- **Melatonin:** Tăng lên khi trời tối, báo hiệu cho cơ thể chuẩn bị bước vào giấc ngủ.
-- **Cortisol và thân nhiệt:** Có xu hướng tăng dần về sáng giúp thúc đẩy sự tỉnh táo khi thức dậy.
+Điểm thú vị: ở phần lớn người, chu kỳ tự nhiên của đồng hồ này dài hơn 24 giờ một chút. [S73] Nghĩa là nó cần được "chỉnh giờ" lại mỗi ngày.
 
-## Lợi ích của việc duy trì nhịp sinh học ổn định
+## Ánh sáng chỉnh đồng hồ sinh học như thế nào?
 
-Khi đồng hồ sinh học bên trong đồng bộ với lịch sinh hoạt bên ngoài, hai quá trình điều khiển giấc ngủ — áp lực thèm ngủ tích lũy trong ngày và tín hiệu nhịp sinh học — phối hợp nhịp nhàng với nhau. [S73] Điều này hỗ trợ vào giấc tự nhiên hơn, ngủ liên tục hơn và duy trì sự tập trung ban ngày ổn định hơn.
+Sáng và tối là yếu tố ảnh hưởng mạnh nhất đến nhịp sinh học. [S86] Ánh sáng đi qua mắt báo cho não biết đang là ban ngày. [S73]
 
-Ngược lại, NHLBI ghi nhận sự lệch pha kéo dài giữa đồng hồ sinh học và môi trường (như làm việc xoay ca, lệch múi giờ thường xuyên) có thể dẫn đến thiếu ngủ mạn tính, buồn ngủ ban ngày quá mức và ảnh hưởng bất lợi tới chuyển hóa, tim mạch cũng như tâm trạng. [S87]
+- **Melatonin:** SCN điều khiển việc tiết melatonin dựa trên lượng ánh sáng mắt nhận được. Buổi tối, não tạo nhiều melatonin hơn, khiến bạn buồn ngủ. [S86] Lượng melatonin trong máu tăng từ chiều tối và đạt đỉnh vào gần sáng. [S73]
+- **Cortisol:** Hormone này được tiết ra khi trời sáng dần, giúp cơ thể chuẩn bị thức dậy. [S73]
 
-## Bốn tín hiệu giúp giữ nhịp sinh học ổn định
+Ánh sáng nhân tạo mạnh vào buổi tối muộn có thể làm rối quá trình này. [S73] Với đồng hồ sinh học, màn hình sáng lúc nửa đêm giống như một "bình minh giả".
 
-| Tín hiệu môi trường | Thực hành hỗ trợ đồng bộ | Điều dễ làm lệch nhịp |
+## Ví dụ: một ngày đúng nhịp và một ngày lệch nhịp
+
+Hai ngày dưới đây chỉ để minh họa, cho thấy cùng một người có thể nhận tín hiệu rất khác nhau.
+
+| Thời điểm | Ngày đúng nhịp | Ngày lệch nhịp |
 |---|---|---|
-| **Ánh sáng** | Ra ngoài đón ánh sáng tự nhiên 15–30 phút buổi sáng [S86] | Màn hình sáng sát mặt trong phòng tối lúc khuya [S74] |
-| **Giờ thức dậy** | Giữ giờ thức ổn định giữa các ngày | Ngủ nướng lệch 3–4 giờ cuối tuần |
-| **Vận động** | Tập luyện ban ngày hoặc chiều sớm [S74] | Tập quá nặng sát giờ đi ngủ |
-| **Bữa ăn & caffeine** | Ăn tối vừa phải, tránh caffeine từ đầu giờ chiều [S74] | Ăn no hoặc uống trà/cà phê muộn tối |
+| Buổi sáng | Ra ngoài trời, ăn sáng | Ngủ nướng trong phòng tối |
+| Buổi chiều | Vận động nhẹ ngoài trời | Uống cà phê lúc 16:00 |
+| Buổi tối | Đèn dịu, ăn tối vừa phải | Ăn no lúc 22:00, lướt điện thoại |
+| Lúc ngủ | Buồn ngủ đúng giờ quen | Tỉnh táo dù đã khuya |
 
-Nếu bạn phải làm việc theo ca hoặc thường xuyên buồn ngủ mất kiểm soát, khó ngủ kéo dài bất chấp đã điều chỉnh thói quen, hãy trao đổi với bác sĩ chuyên khoa giấc ngủ để được hướng dẫn phương án an toàn. [S87]''',
+Ngày thứ hai không có lỗi nào quá lớn. Nhưng mỗi tín hiệu lệch một chút, cộng lại khiến đồng hồ bên trong không biết đâu mới là ban ngày.
+
+## Lệch nhịp kéo dài thì ảnh hưởng gì?
+
+Thỉnh thoảng lệch nhịp vài ngày, như sau chuyến bay dài, là chuyện bình thường. Điều đáng lo là khi thiếu ngủ kéo dài và nhịp sinh học liên tục bị xáo trộn. Tình trạng này có thể làm tăng nguy cơ béo phì, tiểu đường, rối loạn tâm trạng, bệnh tim và huyết áp. [S86]
+
+Khi đồng hồ bên trong lệch hẳn với môi trường, người ta có thể gặp rối loạn nhịp sinh học. Biểu hiện thường gặp là buồn ngủ quá mức ban ngày, kém tỉnh táo, khó nhớ và khó ra quyết định, kèm nguy cơ tai nạn khi làm việc hoặc lái xe. [S87]
+
+## Làm gì tiếp theo?
+
+- Ra ngoài trời mỗi ngày khi có thể và giữ thói quen vận động. [S74]
+- Dùng một giờ trước khi ngủ cho hoạt động yên tĩnh, tránh ánh sáng mạnh từ TV hay máy tính. [S74]
+- Tránh bữa ăn lớn trong vài giờ trước khi ngủ; một bữa phụ nhẹ thì không sao. [S74]
+- Dùng <Tên App/> để đối chiếu những ngày bạn tỉnh táo nhất với giờ ra ngoài trời và giờ tắt màn hình.
+- Đừng tự dùng melatonin để "chỉnh đồng hồ". Nghiên cứu chưa chứng minh melatonin là cách điều trị mất ngủ hiệu quả, và nó có thể gây buồn ngủ ban ngày hoặc đau đầu. Hãy hỏi nhân viên y tế trước khi dùng thực phẩm bổ sung. [S47]
+
+## Khi nào cần đi khám?
+
+Nếu bạn thường xuyên buồn ngủ ban ngày đến mức ảnh hưởng công việc hay việc lái xe, hoặc lịch ngủ cứ trôi lệch dù đã điều chỉnh thói quen, hãy gặp bác sĩ. Bác sĩ có thể hỏi về thói quen ngủ và đề nghị đo giấc ngủ cùng một số kiểm tra khác. [S87] Người làm ca vẫn không ngủ được ban ngày dù đã thử nhiều cách cũng nên trao đổi với bác sĩ. [S74]''',
+        'body_en': '''Have you ever pulled an all-nighter to hit a deadline and noticed that 3 a.m. was when you felt sleepiest, yet by 7 a.m. you felt more awake? Or come back from a long trip and, for days afterwards, found your eyes drooping mid-afternoon even though you'd slept enough the night before?
+
+That's your body's internal clock speaking up. Understanding how it works helps explain why light, mealtimes and bedtimes affect how alert you feel each day.
+
+## What is a circadian rhythm?
+
+Circadian rhythms are physical, mental and behavioral changes that follow a cycle of roughly 24 hours. [S86] Almost every tissue and organ in the body has its own rhythm.
+
+Coordinating them all is a "master clock" in the brain called the suprachiasmatic nucleus (SCN). The SCN keeps the rhythms of different organs in sync, much like a conductor keeping an orchestra in time. [S86]
+
+Here's an interesting detail: in most people, this clock's natural cycle runs slightly longer than 24 hours. [S73] That means it needs to be "reset" every day.
+
+## How does light reset your body clock?
+
+Light and dark have the strongest influence on your circadian rhythm. [S86] Light coming in through your eyes tells your brain that it's daytime. [S73]
+
+- **Melatonin:** The SCN controls melatonin release based on how much light your eyes take in. In the evening, your brain makes more melatonin, which makes you sleepy. [S86] Melatonin levels in the blood rise from the evening and peak in the early hours before dawn. [S73]
+- **Cortisol:** This hormone is released as it gets light, helping your body get ready to wake up. [S73]
+
+Bright artificial light late in the evening can throw this process off. [S73] To your body clock, a bright screen at midnight is like a "false dawn".
+
+## Example: an in-sync day and an out-of-sync day
+
+The two days below are for illustration only. They show how the same person can send their body very different signals.
+
+| Time of day | In-sync day | Out-of-sync day |
+|---|---|---|
+| Morning | Goes outside, eats breakfast | Sleeps in a dark room |
+| Afternoon | Light activity outdoors | Coffee at 16:00 |
+| Evening | Soft lighting, a moderate dinner | Big meal at 22:00, scrolling on the phone |
+| Bedtime | Sleepy at the usual time | Wide awake even though it's late |
+
+Nothing on the second day is a big mistake. But each signal is a little off, and together they leave your internal clock unsure when daytime actually is.
+
+## What happens if your rhythm stays out of sync?
+
+Being out of sync for a few days now and then, such as after a long flight, is normal. What's concerning is long-term sleep loss combined with a circadian rhythm that's constantly disrupted. This can raise the risk of obesity, diabetes, mood disorders, heart disease and high blood pressure. [S86]
+
+When your internal clock gets badly out of step with your surroundings, you may develop a circadian rhythm disorder. Common signs include excessive daytime sleepiness, reduced alertness, trouble remembering things and making decisions, along with a higher risk of accidents at work or while driving. [S87]
+
+## What to do next
+
+- Get outside every day when you can, and keep up regular physical activity. [S74]
+- Spend the hour before bed on quiet activities and avoid bright light from the TV or computer. [S74]
+- Avoid large meals in the few hours before bed; a light snack is fine. [S74]
+- Use <Tên App/> to compare the days you feel most alert with when you went outside and when you switched off your screens.
+- Don't take melatonin on your own to "reset your clock". Research hasn't shown melatonin to be an effective treatment for insomnia, and it can cause daytime sleepiness or headaches. Ask a healthcare provider before taking any supplement. [S47]
+
+## When should you see a doctor?
+
+If you're often so sleepy during the day that it affects your work or driving, or your sleep schedule keeps drifting even after you've changed your habits, see a doctor. They may ask about your sleep habits and suggest a sleep study along with other tests. [S87] Shift workers who still can't sleep during the day despite trying many things should also talk to a doctor. [S74]''',
     },
     {
         'n': 48,
@@ -927,38 +2308,116 @@ Nếu bạn phải làm việc theo ca hoặc thường xuyên buồn ngủ mấ
         'category': 'Sleep',
         'sub_topic': 'Giấc ngủ',
         'metric': 'Khái niệm ngủ phục hồi',
-        'title_vi': 'Giấc ngủ phục hồi (Restorative Sleep): hiểu đúng vai trò của ngủ sâu và REM',
-        'title_en': 'What restorative sleep is and how deep and REM sleep work together',
-        'summary_vi': 'Giải thích khái niệm giấc ngủ phục hồi (gồm ngủ sâu SWS và REM), chức năng riêng của từng giai đoạn và giới hạn đo lường trên thiết bị đeo.',
-        'takeaway_vi': 'Ngủ phục hồi gồm ngủ sâu N3 giúp tái tạo thể chất và giấc ngủ REM hỗ trợ trí nhớ – cảm xúc; thiết bị đeo chỉ ước tính gián tiếp các giai đoạn này.',
+        'title_vi': 'Ngủ phục hồi là gì? Hiểu đúng về ngủ sâu, REM và con số trên màn hình',
+        'title_en': 'What restorative sleep is: deep sleep, REM and what your tracker can tell you',
+        'summary_vi': 'Ngủ phục hồi gồm ngủ sâu và REM; bài giải thích hai giai đoạn này khác nhau thế nào, thay đổi theo tuổi ra sao, và thiết bị đeo đo được đến đâu.',
+        'summary_en': 'Restorative sleep is made up of deep sleep and REM. This article explains how the two stages differ, how they change with age, and how much a wearable can really measure.',
+        'takeaway_vi': 'Ngủ phục hồi là cách nhóm ngủ sâu và REM để dễ theo dõi; hãy so với xu hướng của chính bạn và ưu tiên ngủ đủ giờ thay vì chạy theo từng con số.',
+        'takeaway_en': 'Restorative sleep is a way of grouping deep sleep and REM to make them easier to track. Compare it with your own trend, and put getting enough sleep ahead of chasing individual numbers.',
         'read_time': '5 phút',
-        'sources': ['S20', 'S25', 'S67', 'S75'],
+        'read_time_en': '5 min',
+        'sources': ['S20', 'S25', 'S56', 'S67', 'S72', 'S75'],
         'hero_ref': ('DM_SL_01', 'inline'),
-        'hero_caption_vi': 'Minh họa sóng chậm trên điện não đồ đặc trưng cho giai đoạn ngủ sâu N3; đây là một trong hai thành phần chính của nhóm ngủ phục hồi.',
-        'hero_caption_en': 'Illustration of slow delta brain waves during stage N3 deep sleep, one of the two components of restorative sleep.',
-        'body': '''Khi mở phần tổng kết giấc ngủ trên <Tên App/>, ngoài tổng số giờ ngủ, bạn thường thấy khái niệm **Restorative Sleep (giấc ngủ phục hồi)** — phần gộp giữa giấc ngủ sâu và giấc ngủ REM. Hiểu rõ cơ chế của nhóm giai đoạn này giúp bạn đọc dữ liệu chính xác mà không hiểu nhầm rằng ngủ nông là khoảng thời gian “vô ích”.
+        'hero_caption_vi': 'Bản ghi đa ký giấc ngủ ở giai đoạn N3: các kênh điện não hiện sóng chậm biên độ lớn, đặc trưng của ngủ sâu.',
+        'hero_caption_en': 'A polysomnography recording during stage N3: the EEG channels show the large slow waves typical of deep sleep.',
+        'body': '''Hai đêm liền bạn đều ngủ khoảng 7 tiếng. Thế nhưng sáng nay <Tên App/> báo phần "ngủ phục hồi" thấp hơn hôm qua, và bạn bắt đầu tự hỏi đêm qua mình ngủ "kém chất lượng" chăng.
 
-## Restorative Sleep gồm những giai đoạn nào?
+Trước khi lo lắng, hãy hiểu ngủ phục hồi gồm những gì, khoa học đã biết gì về nó, và thiết bị đeo đo được đến đâu.
 
-Theo phân loại của NHLBI, một đêm ngủ luân phiên qua các chu kỳ gồm giấc ngủ **NREM** (chia thành N1, N2, N3) và giấc ngủ **REM**. [S20] Trong một số hệ thống theo dõi thiết bị đeo, hai giai đoạn được gộp dưới tên gọi **Restorative Sleep** là: [S25]
+## Ngủ phục hồi là gì?
 
-1. **Ngủ sâu (NREM giai đoạn N3 / Slow-Wave Sleep):** Chiếm nhiều hơn ở nửa đầu đêm. Trong giai đoạn này nhịp tim và nhịp thở chậm lại sâu nhất, cơ thể ưu tiên sửa chữa mô, phục hồi thể chất và hỗ trợ hệ miễn dịch. [S20] [S67]
-2. **Giấc ngủ REM (Rapid Eye Movement):** Chiếm tỷ trọng lớn hơn ở nửa sau đêm, gắn với hoạt động não bộ cao, giấc mơ sinh động, xử lý cảm xúc và củng cố trí nhớ. [S20] [S67]
+Một đêm ngủ gồm hai nhóm lớn: NREM (gồm các giai đoạn N1, N2, N3) và REM. Các giai đoạn này luân phiên thành nhiều chu kỳ trong đêm. [S20]
 
-## Ngủ nông (N1, N2) có phải là ngủ kém?
+Một số hệ thống theo dõi gộp **ngủ sâu (N3, còn gọi là ngủ sóng chậm)** và **REM** thành một nhóm, gọi là ngủ phục hồi. [S25] Đây là cách nhóm của nhà sản xuất để tóm tắt báo cáo, không phải một giai đoạn ngủ riêng trong y khoa.
 
-Hoàn toàn không. Giai đoạn N1 và N2 chiếm khoảng một nửa hoặc hơn tổng thời gian ngủ bình thường của người trưởng thành. [S20] Chúng đóng vai trò cầu nối chuyển tiếp thiết yếu giữa thức – ngủ sâu – REM và cũng tham gia vào hoạt động ổn định trí nhớ và điều hòa nhịp tim trong đêm. Việc cố tìm cách đẩy phần trăm ngủ sâu lên thật cao bằng mọi giá là hiểu nhầm sinh lý học giấc ngủ.
+## Ngủ sâu và REM khác nhau thế nào?
 
-## Giới hạn của thiết bị đeo khi phân chia giai đoạn
-
-| Phương pháp | Tín hiệu đo | Độ tin cậy phân loại giai đoạn |
+| | Ngủ sâu (N3) | REM |
 |---|---|---|
-| **Đa ký giấc ngủ (Polysomnography)** | Sóng não (EEG), chuyển động mắt (EOG), trương lực cơ (EMG) | Tiêu chuẩn vàng trong lâm sàng |
-| **Thiết bị đeo cổ tay** | Nhịp tim quang học, HRV, chuyển động gia tốc kế | **Ước tính thuật toán**; có sai số giữa ngủ nông, sâu và REM [S75] |
+| Thường xuất hiện | Nhiều hơn ở đầu đêm [S20] | Nhiều hơn ở cuối đêm [S20] |
+| Hoạt động não | Tên gọi "sóng chậm" đến từ kiểu sóng não đặc trưng [S20] | Não hoạt động gần giống lúc thức, thường là lúc mơ [S20] |
+| Cơ thể | Trong giấc NREM, huyết áp và nhịp tim giảm [S67] | Hệ thần kinh giao cảm hoạt động mạnh hơn, cơ bắp thả lỏng hoàn toàn [S67] [S20] |
+| Theo tuổi | Đạt đỉnh ở trẻ nhỏ, giảm dần khi trưởng thành [S20] | Trẻ sơ sinh có tỷ lệ REM cao hơn [S20] |
 
-Báo cáo cập nhật của Viện Hàn lâm Y học Giấc ngủ Hoa Kỳ (AASM) lưu ý rằng thiết bị theo dõi giấc ngủ tiêu dùng hữu ích để quan sát xu hướng dài ngày nhưng chưa thay thế được đa ký giấc ngủ trong đánh giá cấu trúc giai đoạn hay chẩn đoán rối loạn giấc ngủ. [S75]
+Còn vai trò cụ thể của từng giai đoạn thì sao? Các nguồn y tế công cộng cho biết giấc ngủ nói chung giúp học tập, hình thành trí nhớ dài hạn và ảnh hưởng đến hệ miễn dịch. [S67] Khoa học vẫn đang tìm hiểu phần đóng góp riêng của ngủ sâu và REM. Vì vậy, hãy cẩn trọng với những lời khẳng định kiểu "ngủ sâu sửa cơ bắp, REM sửa trí nhớ" như thể đã được phân chia rạch ròi.
 
-Vì vậy, nếu một đêm biểu đồ trên <Tên App/> báo ít ngủ sâu hơn hôm trước nhưng sáng dậy bạn hoàn toàn tỉnh táo, đừng hoảng hốt. Hãy nhìn xu hướng nhiều tuần và đặt cảm giác tỉnh táo ban ngày lên trên từng con số phần trăm đơn lẻ. [S25] [S75]''',
+## Ngủ nông có phải là ngủ phí thời gian?
+
+Không. N1 là giai đoạn chuyển từ thức sang ngủ, còn khi đến N2 là bạn đã thực sự ngủ. [S20] Các giai đoạn này là một phần bình thường của mỗi chu kỳ, là cầu nối để đi vào ngủ sâu và REM.
+
+Cố tìm cách "cắt bớt" ngủ nông để tăng tỷ lệ phục hồi là hiểu sai cách giấc ngủ vận hành.
+
+## Ví dụ: vì sao không nên so với người khác?
+
+Hai người dưới đây chỉ là ví dụ minh họa. An 25 tuổi và bố An 60 tuổi cùng ngủ 7 tiếng. Trên báo cáo, phần ngủ sâu của người bố ít hơn hẳn.
+
+Điều này chưa chắc là dấu hiệu bất thường. Ngủ sóng chậm giảm dần trong suốt tuổi trưởng thành, và người lớn tuổi có thể gần như không còn giai đoạn này. [S20] Mốc so sánh có ý nghĩa nhất là xu hướng của chính bạn, không phải con số của người khác.
+
+## Thiết bị đeo đo được đến đâu?
+
+Ở phòng khám, giai đoạn ngủ được xác định bằng đa ký giấc ngủ, ghi sóng não, chuyển động mắt và hoạt động cơ. Thiết bị đeo tiêu dùng chỉ suy ra giai đoạn từ nhịp tim và chuyển động. Viện Hàn lâm Y học Giấc ngủ Hoa Kỳ lưu ý các công nghệ này cần được đánh giá riêng cho từng kết quả và có giới hạn khi phân loại giai đoạn ngủ. [S75]
+
+Nói cách khác, một đêm "ít ngủ sâu" trên màn hình có thể phản ánh cơ thể bạn, mà cũng có thể là sai số của thuật toán.
+
+## Làm gì tiếp theo?
+
+- Xem trung bình ngủ phục hồi của 2–4 tuần thay vì soi từng đêm.
+- Ưu tiên tổng thời lượng ngủ: người trưởng thành thường cần 7–9 giờ mỗi đêm. [S72] Có đủ thời gian ngủ thì các chu kỳ mới có chỗ diễn ra trọn vẹn.
+- Ghi một dòng cảm nhận mỗi sáng trên <Tên App/> (tỉnh táo, bình thường, uể oải) để đối chiếu với số liệu.
+- Nếu muốn thử thay đổi thói quen, mỗi lần chỉ đổi một điều và theo dõi vài tuần.
+
+## Khi nào cần đi khám?
+
+Hãy gặp bác sĩ nếu bạn ngủ đủ giờ mà vẫn thường xuyên buồn ngủ hoặc mệt mỏi ban ngày, hay người ngủ cùng thấy bạn ngáy to, có lúc như ngừng thở. Để chẩn đoán ngưng thở khi ngủ, bác sĩ cần đánh giá triệu chứng, bệnh sử và có thể chỉ định đo giấc ngủ. [S56] Dữ liệu từ thiết bị đeo không thay được quy trình này. [S75]''',
+        'body_en': '''Two nights in a row you slept about 7 hours. Yet this morning <Tên App/> shows your "restorative sleep" was lower than the day before, and you start wondering whether last night's sleep was somehow "poor quality".
+
+Before you worry, it helps to understand what restorative sleep includes, what science knows about it, and how much a wearable can actually measure.
+
+## What is restorative sleep?
+
+A night's sleep is made up of two broad types: NREM (stages N1, N2 and N3) and REM. These stages alternate across several cycles through the night. [S20]
+
+Some tracking systems combine **deep sleep (N3, also called slow-wave sleep)** and **REM** into one group and call it restorative sleep. [S25] This is a grouping the manufacturer uses to summarize its reports, not a separate medical sleep stage.
+
+## How do deep sleep and REM differ?
+
+| | Deep sleep (N3) | REM |
+|---|---|---|
+| When it usually happens | More in the first part of the night [S20] | More in the later part of the night [S20] |
+| Brain activity | The name "slow-wave" comes from its characteristic brain-wave pattern [S20] | The brain is almost as active as when awake; this is usually when you dream [S20] |
+| Body | During NREM sleep, blood pressure and heart rate drop [S67] | The sympathetic nervous system becomes more active, and the muscles go completely limp [S67] [S20] |
+| With age | Peaks in young children and declines through adulthood [S20] | Newborns spend a higher share of sleep in REM [S20] |
+
+So what exactly does each stage do? Public health sources say that sleep in general supports learning, helps form long-term memories and affects the immune system. [S67] Scientists are still working out what deep sleep and REM each contribute on their own. So be wary of claims like "deep sleep repairs your muscles, REM repairs your memory", as if the jobs were neatly divided.
+
+## Is light sleep wasted time?
+
+No. N1 is the transition from wakefulness to sleep, and by N2 you are genuinely asleep. [S20] These stages are a normal part of every cycle and act as a bridge into deep sleep and REM.
+
+Trying to "trim" light sleep to boost your restorative percentage misunderstands how sleep works.
+
+## Example: why you shouldn't compare yourself with others
+
+The two people below are just an illustration. An is 25, An's father is 60, and both sleep 7 hours. On their reports, An's father's deep sleep is noticeably lower.
+
+That isn't necessarily a sign of anything wrong. Slow-wave sleep declines steadily through adulthood, and older adults may have almost none of it. [S20] The most meaningful comparison is your own trend, not someone else's numbers.
+
+## How much can a wearable measure?
+
+In a sleep clinic, sleep stages are identified with polysomnography, which records brain waves, eye movements and muscle activity. Consumer wearables only infer stages from heart rate and movement. The American Academy of Sleep Medicine notes that these technologies need to be evaluated separately for each output and have limits when it comes to classifying sleep stages. [S75]
+
+In other words, a night of "low deep sleep" on the screen might reflect what your body did, or it might just be an error in the algorithm.
+
+## What to do next
+
+- Look at your average restorative sleep over 2–4 weeks instead of scrutinizing each night.
+- Put total sleep time first: adults generally need 7–9 hours a night. [S72] Only with enough time asleep do your sleep cycles have room to play out in full.
+- Log a quick note in <Tên App/> each morning (alert, normal, sluggish) to compare against the data.
+- If you want to try changing your habits, change one thing at a time and track it for a few weeks.
+
+## When should you see a doctor?
+
+See a doctor if you sleep enough hours but still often feel sleepy or tired during the day, or if a bed partner notices you snoring loudly and sometimes seeming to stop breathing. To diagnose sleep apnea, a doctor needs to assess your symptoms and medical history and may order a sleep study. [S56] Data from a wearable can't replace that process. [S75]''',
     },
     {
         'n': 49,
@@ -966,43 +2425,106 @@ Vì vậy, nếu một đêm biểu đồ trên <Tên App/> báo ít ngủ sâu 
         'category': 'Sleep',
         'sub_topic': 'Giấc ngủ',
         'metric': 'Hỗ trợ ngủ sâu và REM',
-        'title_vi': 'Ba thói quen hỗ trợ giấc ngủ sâu và REM dựa trên bằng chứng',
-        'title_en': 'Three practical habits to protect deep and REM sleep',
-        'summary_vi': 'Ba hướng điều chỉnh thực tế để tạo điều kiện cho ngủ sâu và REM: dành đủ thời gian ngủ, tránh rượu/caffeine muộn và tối ưu môi trường phòng ngủ.',
-        'takeaway_vi': 'Không có mẹo nào ép não tăng riêng một giai đoạn ngủ; cách hiệu quả nhất là bảo vệ đủ tổng thời gian ngủ và loại bỏ các yếu tố làm đứt giấc.',
+        'title_vi': 'Ba thói quen giúp bảo vệ ngủ sâu và REM, không cần mẹo thần kỳ',
+        'title_en': 'Three habits that protect deep and REM sleep, no magic tricks required',
+        'summary_vi': 'Không thể ép não tăng riêng ngủ sâu hay REM, nhưng bạn có thể gỡ bỏ ba thứ hay cản trở chúng: ngủ thiếu cuối đêm, rượu và caffeine sai giờ, phòng ngủ không phù hợp.',
+        'summary_en': "You can't force your brain to boost deep sleep or REM on their own, but you can remove three things that often get in their way: cutting the end of the night short, badly timed alcohol and caffeine, and a bedroom that isn't right for sleep.",
+        'takeaway_vi': 'Giữ trọn phần cuối đêm, tránh rượu bia trước khi ngủ, nhớ caffeine có thể tác dụng đến 8 giờ, và giữ phòng mát, tối, yên là nền tảng để ngủ sâu và REM diễn ra tự nhiên.',
+        'takeaway_en': "Protect the last part of the night, avoid alcohol before bed, remember that caffeine can last up to 8 hours, and keep your bedroom cool, dark and quiet. That's the foundation that lets deep sleep and REM happen naturally.",
         'read_time': '5 phút',
-        'sources': ['S20', 'S24', 'S47', 'S72', 'S74', 'S85'],
+        'read_time_en': '5 min',
+        'sources': ['S20', 'S47', 'S56', 'S72', 'S73', 'S74', 'S85'],
         'hero_ref': ('WH_20', 'hero'),
-        'hero_caption_vi': 'Sổ tay và bút trên bàn; ghi lại những thay đổi đơn giản trong thói quen buổi tối giúp kiểm chứng điều gì thực sự giúp bạn ngủ sâu hơn.',
-        'hero_caption_en': 'A notebook and pen on a white table; tracking simple evening changes helps see what genuinely supports better rest.',
-        'body': '''Nhiều bài quảng cáo hứa hẹn những “bí quyết” tăng gấp đôi giấc ngủ sâu hay REM chỉ sau một đêm. Thực tế sinh lý học không hoạt động như nút vặn âm lượng: bạn không thể ra lệnh cho não bỏ qua ngủ nông để nhảy thẳng vào ngủ sâu. Điều bạn có thể làm là **tạo điều kiện thuận lợi nhất để các chu kỳ ngủ tự nhiên diễn ra trọn vẹn và ít bị gián đoạn**.
+        'hero_caption_vi': 'Ngủ với bịt mắt trong phòng tối; phòng ngủ tối, mát và yên tĩnh giúp phần cuối đêm ít bị gián đoạn.',
+        'hero_caption_en': 'Sleeping with an eye mask in a dark room; a dark, cool, quiet bedroom protects the later part of the night.',
+        'body': '''Bạn từng nghe "một ly vang trước khi ngủ giúp ngủ ngon", hay "tối nay đi ngủ sớm để lấy lại ngủ sâu". Bạn làm theo, sáng ra mở <Tên App/> thì biểu đồ chẳng khác mấy, có khi còn tệ hơn.
 
-Dưới đây là ba thói quen nền tảng có cơ sở từ hướng dẫn giấc ngủ của NIH/NHLBI và nghiên cứu sinh lý, dễ áp dụng và theo dõi cùng <Tên App/>.
+Sự thật là không có nút nào bấm để tăng riêng ngủ sâu hay REM. Cách bạn làm được là gỡ bỏ những thứ đang cản trở các chu kỳ ngủ tự nhiên. Dưới đây là ba thói quen nhắm thẳng vào điều đó.
 
-## 1. Bảo vệ đủ tổng thời gian ngủ và giờ thức ổn định
+## 1. Đừng cắt mất phần cuối đêm
 
-Vì giấc ngủ sâu thường tập trung ở đầu đêm còn giấc ngủ REM kéo dài dần ở nửa sau đêm gần sáng, **việc cắt ngắn giấc ngủ từ 7–8 giờ xuống còn 5,5 giờ sẽ cắt thẳng vào các chu kỳ REM dài nhất ở cuối đêm**. [S20] [S24]
+Ngủ sâu thường dồn nhiều ở đầu đêm, còn REM thường nhiều hơn về cuối đêm. [S20] Vì thế, ngủ ngắn đi không làm mọi giai đoạn giảm đều nhau. Phần bị cắt thường là phần cuối, nơi có nhiều REM hơn.
 
-Người trưởng thành thường cần **7–9 giờ ngủ mỗi đêm**. [S72] Hãy thử dời thời điểm tắt thiết bị điện tử sớm hơn 20–30 phút để bảo vệ đủ quỹ thời gian nằm ngủ, đồng thời giữ giờ thức dậy tương đối đều giữa các ngày để đồng hồ sinh học vào pha tự nhiên hơn. [S74]
+**Ví dụ minh họa:** Bạn ngủ lúc 23:30. Hôm thường bạn dậy lúc 7:00, hôm có việc sớm thì dậy lúc 5:30. Khoảng 1,5 giờ bị mất nằm trọn ở cuối đêm. Mỗi chu kỳ ngủ thường kéo dài 80–100 phút [S20], nên chừng đó tương đương khoảng một chu kỳ, đúng vào lúc REM thường dài hơn.
 
-## 2. Dừng caffeine sớm và tránh rượu bia gần giờ ngủ
+Nếu buộc phải dậy sớm, hãy cố đi ngủ sớm hơn tương ứng thay vì chỉ cắt phần cuối. Người trưởng thành thường cần 7–9 giờ ngủ mỗi đêm. [S72]
 
-- **Caffeine** có thời gian bán thải nhiều giờ; uống cà phê hoặc trà đặc vào chiều muộn có thể làm giảm độ sâu của giấc ngủ và kéo dài thời gian trằn trọc. [S74]
-- **Rượu bia** dù tạo cảm giác buồn ngủ nhanh lúc đầu nhưng lại làm phân mảnh giấc ngủ nửa sau đêm, ức chế REM và làm tăng nhịp tim khi ngủ. [S85] Tránh rượu bia trong vòng 3–4 giờ trước giờ ngủ thường cải thiện rõ cảm giác tỉnh táo sáng hôm sau.
+## 2. Rượu bia và caffeine: canh giờ, không chỉ canh lượng
 
-## 3. Tối ưu nhiệt độ, ánh sáng và tiếng ồn phòng ngủ
+**Rượu bia** có thể giúp bạn thiếp đi nhanh hơn, nhưng lại khiến giấc ngủ nông hơn và dễ thức giấc giữa đêm. [S47]
 
-Trong giai đoạn đầu đêm khi cơ thể bước vào ngủ sâu, thân nhiệt trung tâm cần hạ xuống nhẹ một cách tự nhiên. Phòng ngủ quá nóng, bí khí hoặc có ánh sáng đèn đường, màn hình xanh rọi trực tiếp dễ gây vi thức giấc làm đứt gãy chu kỳ ngủ. [S74]
+Một nghiên cứu quan sát trên 4.098 người lao động Phần Lan đã theo dõi nhịp tim trong 3 giờ ngủ đầu tiên. Uống rượu liên quan đến khả năng hồi phục của hệ thần kinh tự chủ giảm theo mức uống, và hiện tượng này thấy cả khi chỉ uống ít. [S85] NHLBI khuyên tránh đồ uống có cồn trước khi ngủ. [S74]
 
-| Yếu tố môi trường | Mức gợi ý thực hành [S74] |
+**Caffeine** ngăn tác dụng của adenosine, chất tích tụ trong não khi bạn thức và tạo áp lực buồn ngủ. [S73] Tác dụng của caffeine có thể kéo dài đến 8 giờ. [S74] Ví dụ, một ly cà phê sữa lúc 15:00 vẫn có thể ảnh hưởng đến khoảng 23:00, đúng lúc bạn định đi ngủ. Đừng quên trà, nước ngọt có caffeine và sô-cô-la. [S74]
+
+## 3. Giữ phòng ngủ mát, tối và yên tĩnh
+
+NHLBI khuyên giữ phòng ngủ yên tĩnh, mát và tối; một đèn ngủ thật mờ thì không sao. [S74]
+
+Nhiệt độ phòng liên quan đặc biệt đến REM. Trong giai đoạn này, cơ thể không tự điều hòa thân nhiệt tốt như bình thường. [S20] Phòng quá nóng hay quá lạnh dễ làm bạn tỉnh giấc vào cuối đêm, đúng lúc REM thường nhiều hơn.
+
+| Yếu tố | Thử ngay tối nay |
 |---|---|
-| Nhiệt độ | Mát mẻ, thoáng khí (tùy cảm nhận thoải mái của từng người) |
-| Ánh sáng | Tối nhất có thể; hạn chế màn hình sáng 30–60 phút trước ngủ |
-| Tiếng ồn | Yên tĩnh hoặc dùng tiếng ồn nền nhẹ ổn định nếu khu vực ồn |
+| Nhiệt độ | Mặc đồ ngủ mỏng, chỉnh quạt hoặc điều hòa ở mức thấy mát dễ chịu |
+| Ánh sáng | Rèm cản sáng, che đèn báo của thiết bị điện, hoặc dùng bịt mắt |
+| Tiếng ồn | Nút tai hoặc âm thanh nền đều đặn nếu nhà gần đường lớn |
 
-## Khi khó ngủ kéo dài
+## Làm gì tiếp theo?
 
-Nếu bạn đã nằm ngủ đủ giờ nhưng vẫn thường xuyên trằn trọc kéo dài hoặc thức giấc mệt mỏi nhiều tuần, đừng tự dùng thực phẩm bổ sung liều cao. Hướng dẫn điều trị mất ngủ của NHLBI nêu **liệu pháp nhận thức – hành vi cho chứng mất ngủ (CBT-I)** thường là lựa chọn đầu tay hiệu quả và an toàn cần được trao đổi với chuyên gia. [S47]''',
+- Chọn **một** thói quen để thử trong 2 tuần, đừng đổi cả ba cùng lúc.
+- Ghi chú trên <Tên App/> những tối có uống rượu bia hoặc cà phê sau 15:00.
+- Sau 2 tuần, so tổng thời gian ngủ, ngủ sâu, REM và cảm giác buổi sáng giữa những đêm có và không có thói quen đó.
+- Nhớ rằng giai đoạn ngủ trên thiết bị là ước tính; hãy xem xu hướng thay vì từng đêm.
+
+## Khi nào cần đi khám?
+
+Nếu bạn khó ngủ hoặc hay thức giấc kéo dài dù đã chỉnh thói quen, hãy trao đổi với nhân viên y tế. Liệu pháp nhận thức hành vi cho mất ngủ (CBT-I), thường kéo dài 6–8 tuần, là lựa chọn đầu tiên thường dùng cho mất ngủ kéo dài. [S47] Đừng tự dùng thực phẩm bổ sung hay melatonin khi chưa hỏi ý kiến chuyên môn. [S47]
+
+Nếu bạn ngáy to, người ngủ cùng thấy bạn có lúc như ngừng thở, hoặc bạn thường xuyên cần rượu để ngủ được, hãy đi khám. Ngưng thở khi ngủ cần được chẩn đoán qua đánh giá triệu chứng và đo giấc ngủ. [S56]''',
+        'body_en': '''You've probably heard that "a glass of wine before bed helps you sleep", or "go to bed early tonight to get your deep sleep back". You give it a try, open <Tên App/> the next morning, and the chart looks much the same, or even worse.
+
+The truth is there's no button that boosts deep sleep or REM on its own. What you can do is remove the things getting in the way of your natural sleep cycles. Here are three habits aimed squarely at that.
+
+## 1. Don't cut off the end of the night
+
+Deep sleep tends to be concentrated early in the night, while REM is usually more plentiful toward the end. [S20] So sleeping less doesn't shrink every stage equally. The part that gets cut is usually the end, where there's more REM.
+
+**Illustrative example:** You go to bed at 23:30. On a normal day you get up at 7:00; when you have an early start, you get up at 5:30. The 1.5 hours you lose come entirely from the end of the night. Each sleep cycle usually lasts 80–100 minutes [S20], so that's roughly one full cycle, right when REM periods tend to be longer.
+
+If you have to get up early, try to go to bed correspondingly earlier rather than just cutting off the end. Adults generally need 7–9 hours of sleep a night. [S72]
+
+## 2. Alcohol and caffeine: watch the timing, not just the amount
+
+**Alcohol** may help you nod off faster, but it makes your sleep lighter and more likely to be broken up during the night. [S47]
+
+An observational study of 4,098 Finnish employees tracked heart rate during the first 3 hours of sleep. Drinking alcohol was linked to reduced recovery of the autonomic nervous system in proportion to how much was consumed, and the effect showed up even with small amounts. [S85] NHLBI recommends avoiding alcoholic drinks before bed. [S74]
+
+**Caffeine** blocks the effect of adenosine, a substance that builds up in your brain while you're awake and creates the pressure to sleep. [S73] Caffeine's effects can last up to 8 hours. [S74] For example, a milky coffee at 15:00 can still be affecting you around 23:00, just as you're planning to go to bed. Don't forget tea, caffeinated soft drinks and chocolate. [S74]
+
+## 3. Keep your bedroom cool, dark and quiet
+
+NHLBI recommends keeping your bedroom quiet, cool and dark; a very dim night-light is fine. [S74]
+
+Room temperature matters especially for REM. During this stage, your body doesn't regulate its temperature as well as usual. [S20] A room that's too hot or too cold can easily wake you toward the end of the night, just when REM tends to be more plentiful.
+
+| Factor | Try it tonight |
+|---|---|
+| Temperature | Wear light sleepwear, and set the fan or air conditioning to a comfortably cool level |
+| Light | Blackout curtains, cover the standby lights on electronics, or use an eye mask |
+| Noise | Earplugs or steady background sound if you live near a busy road |
+
+## What to do next
+
+- Pick **one** habit to try for 2 weeks; don't change all three at once.
+- Make a note in <Tên App/> on evenings when you drink alcohol or have coffee after 15:00.
+- After 2 weeks, compare total sleep time, deep sleep, REM and how you feel in the morning on nights with and without that habit.
+- Remember that the sleep stages on your device are estimates; look at the trend rather than individual nights.
+
+## When should you see a doctor?
+
+If you still have trouble falling asleep or keep waking up for long stretches despite adjusting your habits, talk to a healthcare provider. Cognitive behavioral therapy for insomnia (CBT-I), which usually lasts 6–8 weeks, is the usual first choice for long-term insomnia. [S47] Don't start supplements or melatonin on your own without professional advice. [S47]
+
+If you snore loudly, your bed partner notices you sometimes seem to stop breathing, or you regularly need alcohol to get to sleep, see a doctor. Sleep apnea needs to be diagnosed through an assessment of your symptoms and a sleep study. [S56]''',
     },
     {
         'n': 50,
@@ -1010,45 +2532,120 @@ Nếu bạn đã nằm ngủ đủ giờ nhưng vẫn thường xuyên trằn tr
         'category': 'Sleep',
         'sub_topic': 'Giấc ngủ',
         'metric': 'Giấc ngủ REM',
-        'title_vi': 'Giấc ngủ REM là gì? Vì sao thức dậy quá sớm dễ làm bạn thiếu REM',
-        'title_en': 'What REM sleep is and why early wake-ups often reduce it',
-        'summary_vi': 'Giải thích đặc điểm sinh lý của giấc ngủ chuyển động mắt nhanh (REM), chức năng với trí nhớ – cảm xúc và phân bố của REM trong các chu kỳ đêm.',
-        'takeaway_vi': 'Giấc ngủ REM giúp xử lý cảm xúc và củng cố trí nhớ; phần lớn thời gian REM tập trung vào nửa sau đêm nên ngủ quá ngắn dễ hụt giai đoạn này.',
+        'title_vi': 'Giấc ngủ REM là gì và vì sao dậy quá sớm dễ khiến bạn hụt REM?',
+        'title_en': 'What REM sleep is and why waking too early tends to cut it short',
+        'summary_vi': 'REM có những đặc điểm gì, thường xuất hiện vào lúc nào trong đêm, khoa học biết gì về vai trò của nó, và cách đọc con số REM trên thiết bị đeo.',
+        'summary_en': 'What sets REM apart, when it usually happens during the night, what science knows about its role, and how to read the REM figure on your wearable.',
+        'takeaway_vi': 'REM thường nhiều hơn về cuối đêm, nên dậy sớm hơn hẳn thường lấy đi phần REM; hãy theo dõi xu hướng thay vì chạy theo số phút của từng đêm.',
+        'takeaway_en': "REM tends to be more plentiful toward the end of the night, so waking up much earlier than usual often eats into it. Follow the trend rather than chasing each night's minutes.",
         'read_time': '5 phút',
+        'read_time_en': '5 min',
         'sources': ['S20', 'S67', 'S75', 'S77'],
         'hero_ref': ('LM_SL_02', 'inline'),
-        'hero_caption_vi': 'Biểu đồ chu kỳ giấc ngủ (Hypnogram) minh họa các đoạn ngủ REM có xu hướng dài hơn về cuối đêm.',
-        'hero_caption_en': 'A sleep hypnogram illustrating how REM sleep episodes lengthen toward the second half of the night.',
-        'body': '''Hầu hết những giấc mơ sống động mà bạn nhớ được khi tỉnh dậy đều xảy ra trong **giấc ngủ REM (Rapid Eye Movement — chuyển động mắt nhanh)**. Dù cơ thể nằm bất động trên giường, não bộ trong giai đoạn REM lại hoạt động gần như tương đương lúc bạn đang thức.
+        'hero_caption_vi': 'Biểu đồ các giai đoạn giấc ngủ (hypnogram): các đoạn REM thường dài hơn về cuối đêm.',
+        'hero_caption_en': 'A sleep hypnogram: REM periods tend to lengthen toward the end of the night.',
+        'body': '''Chuông báo thức reo lúc 5:00 để kịp chuyến bay sớm. Bạn bật dậy giữa một giấc mơ rất thật, rồi cả buổi sáng đầu óc cứ lơ mơ. Chuyện này không hẳn ngẫu nhiên: những giờ gần sáng thường là lúc giấc ngủ REM xuất hiện nhiều.
 
-Trên <Tên App/>, hiểu cách REM phân bố trong suốt đêm giúp bạn lý giải vì sao những hôm phải đặt báo thức dậy quá sớm lại khiến đầu óc nặng nề và khó tập trung hơn hẳn.
+Hiểu REM là gì và nằm ở đâu trong đêm giúp bạn giải thích những buổi sáng như vậy, và đọc số liệu REM trên <Tên App/> đúng cách hơn.
 
-## Đặc điểm sinh lý nổi bật của giấc ngủ REM
+## Giấc ngủ REM là gì?
 
-Theo tài liệu của NHLBI về các giai đoạn giấc ngủ, giai đoạn REM có những biểu hiện đặc trưng rất khác với ngủ NREM: [S20]
+REM là viết tắt của *Rapid Eye Movement*, nghĩa là chuyển động mắt nhanh. Trong giai đoạn này, mắt giật nhanh dưới mí, não hoạt động gần giống lúc thức, và phần lớn giấc mơ diễn ra ở đây. [S20]
 
-1. **Chuyển động mắt nhanh:** Nhãn cầu đảo nhanh qua lại dưới mí mắt khép kín.
-2. **Hoạt động não mạnh và mơ:** Sóng não gần giống trạng thái thức; nhịp tim và nhịp thở cũng dao động nhiều hơn so với ngủ sâu N3.
-3. **Mất trương lực cơ tạm thời:** Hệ thần kinh tạm thời ức chế các cơ vận động tự chủ lớn ở tay chân để bạn không thực hiện hành động theo nội dung giấc mơ. [S20]
+Có ba đặc điểm khiến REM khác hẳn ngủ sâu:
 
-## Vai trò với trí nhớ, học tập và cảm xúc
+- **Cơ bắp thả lỏng hoàn toàn.** Đây là cơ chế bình thường để bạn không "diễn" lại giấc mơ. [S20]
+- **Hệ thần kinh giao cảm hoạt động mạnh hơn**, khác với giấc NREM, khi nhịp tim và huyết áp giảm. [S67]
+- **Cơ thể không điều hòa thân nhiệt tốt** như lúc bình thường. [S20]
 
-Nếu ngủ sâu (N3) thiên về phục hồi thể chất và năng lượng tế bào, thì giấc ngủ REM đóng vai trò thiết yếu trong việc **sắp xếp thông tin học tập, củng cố trí nhớ kỹ năng và điều hòa phản ứng cảm xúc**. [S67] Thiếu ngủ kéo dài làm giảm khả năng tập trung, dễ cáu gắt và phản ứng chậm chạp trong sinh hoạt ban ngày. [S67]
+## REM nằm ở đâu trong đêm?
 
-## Vì sao REM tập trung vào nửa sau của đêm?
+Mỗi đêm thường có 4–6 chu kỳ ngủ, mỗi chu kỳ kéo dài khoảng 80–100 phút. [S20] Đầu đêm, ngủ sâu chiếm nhiều hơn; càng về cuối đêm, REM càng nhiều. [S20]
 
-Một đêm ngủ bình thường lặp lại 4–6 chu kỳ, mỗi chu kỳ dài khoảng 80–110 phút. [S20]
+**Ví dụ minh họa:** Bạn ngủ lúc 23:00.
 
-| Thời điểm trong đêm | Tỷ trọng điển hình | Ý nghĩa thực tế |
+| Giờ thức | Thời gian ngủ | Số chu kỳ ước tính (80–100 phút mỗi chu kỳ) |
 |---|---|---|
-| **Nửa đầu đêm (Chu kỳ 1–2)** | Ngủ sâu N3 chiếm ưu thế; đoạn REM ngắn (chỉ ~10 phút) [S20] | Ngủ muộn quá khuya dễ rút ngắn phần ngủ sâu đầu đêm |
-| **Nửa sau đêm (Chu kỳ 3–5)** | Ngủ sâu giảm dần; **các đoạn REM dài dần lên** [S20] | Ngủ 5–5,5 giờ và dậy sớm cắt mất đoạn REM dài nhất |
+| 7:00 | 8 giờ (480 phút) | Khoảng 5–6 |
+| 5:00 | 6 giờ (360 phút) | Khoảng 3,5–4,5 |
 
-## Đọc dữ liệu REM trên thiết bị đeo đúng bối cảnh
+Dậy lúc 5:00 không chỉ làm bạn ngủ ít hơn 2 tiếng. Hai tiếng bị mất nằm trọn ở cuối đêm, đúng phần thường có nhiều REM hơn. Bạn cũng dễ bị đánh thức giữa một chu kỳ, nên cảm giác lơ mơ là điều dễ hiểu.
 
-Các ứng dụng theo dõi sức khỏe phân loại REM dựa trên thuật toán từ nhịp tim, HRV và chuyển động (tương tự chuẩn phân loại trạng thái trong Apple HealthKit hoặc các vòng đeo tay). [S75] [S77] Vì không đo trực tiếp sóng não hay chuyển động mắt như đa ký giấc ngủ ở bệnh viện, tỷ lệ REM hiển thị chỉ mang tính ước tính tham khảo. [S75]
+## REM giúp gì cho bạn?
 
-Cách tốt nhất để hỗ trợ giấc ngủ REM là ngủ đủ **7–9 giờ** theo nhu cầu cá nhân, tránh rượu bia buổi tối và hạn chế để báo thức cắt ngang giấc ngủ quá sớm. Nếu bạn thường xuyên có biểu hiện cử động mạnh, la hét hoặc đánh đấm theo giấc mơ trong lúc ngủ, hãy đi khám chuyên khoa thần kinh – giấc ngủ để được kiểm tra.''',
+Giấc ngủ giúp học tập và hình thành trí nhớ dài hạn. [S67] Ngủ không đủ hoặc ngủ kém có thể khiến bạn khó tập trung và khó suy nghĩ mạch lạc. [S67]
+
+REM thường được nhắc đến cùng trí nhớ và cảm xúc. Tuy vậy, các nguồn y tế công cộng hiện mô tả lợi ích này cho giấc ngủ nói chung, và các nhà khoa học vẫn đang tìm hiểu vai trò riêng của từng giai đoạn. Vì thế, đừng xem REM như một "ô nhớ" có thể nạp đầy bằng mẹo.
+
+REM cũng thay đổi theo tuổi: trẻ sơ sinh dành nhiều thời gian cho REM hơn người lớn. [S20]
+
+## Đọc con số REM trên màn hình thế nào?
+
+Thiết bị đeo không đo sóng não hay chuyển động mắt như đa ký giấc ngủ ở phòng khám. Nó ước tính giai đoạn ngủ từ nhịp tim và chuyển động, nên có giới hạn khi phân loại giai đoạn. [S75] Một số nền tảng, như Apple Health, còn có nhãn "đang ngủ, chưa xác định giai đoạn" bên cạnh REM, Core và Deep. [S77] Vì vậy, khi dữ liệu đến từ nhiều nguồn, tổng REM có thể khác nhau.
+
+Hãy xem REM như một xu hướng nhiều tuần, đặt cạnh tổng thời gian ngủ và cảm giác tỉnh táo ban ngày.
+
+## Làm gì tiếp theo?
+
+- Mở <Tên App/>, so REM của những đêm dậy sớm với những đêm ngủ đủ giấc.
+- Khi buộc phải dậy sớm, cố gắng đi ngủ sớm hơn tương ứng thay vì chỉ cắt phần cuối đêm.
+- Đừng đặt mục tiêu theo số phút REM của người khác.
+- Nếu muốn có thêm cách bảo vệ ngủ sâu và REM, hãy xem bài về ba thói quen hỗ trợ ngủ phục hồi.
+
+## Khi nào cần đi khám?
+
+Bình thường, cơ bắp thả lỏng trong lúc REM để bạn không cử động theo giấc mơ. [S20] Nếu bạn hoặc người ngủ cùng thấy bạn thường la hét, đấm đá hay ngã khỏi giường khi đang mơ, hãy đi khám chuyên khoa giấc ngủ hoặc thần kinh. Bạn cũng nên đi khám nếu ác mộng lặp lại làm bạn sợ đi ngủ, hoặc nếu ngủ đủ giờ mà vẫn buồn ngủ nhiều ban ngày.''',
+        'body_en': '''Your alarm goes off at 5:00 so you can catch an early flight. You jolt awake in the middle of a vivid dream, and your head feels foggy all morning. That's not entirely a coincidence: the hours just before dawn are often when REM sleep is most plentiful.
+
+Understanding what REM is and where it falls in the night helps explain mornings like that, and helps you read the REM data in <Tên App/> more accurately.
+
+## What is REM sleep?
+
+REM stands for *Rapid Eye Movement*. During this stage, your eyes dart quickly beneath your eyelids, your brain is almost as active as when you're awake, and most dreaming happens here. [S20]
+
+Three features set REM clearly apart from deep sleep:
+
+- **Your muscles go completely limp.** This is a normal mechanism that stops you from "acting out" your dreams. [S20]
+- **Your sympathetic nervous system is more active**, unlike during NREM sleep, when heart rate and blood pressure drop. [S67]
+- **Your body doesn't regulate its temperature** as well as it normally does. [S20]
+
+## Where does REM fall in the night?
+
+A typical night has 4–6 sleep cycles, each lasting about 80–100 minutes. [S20] Early in the night, deep sleep takes up more of each cycle; the closer you get to morning, the more REM there is. [S20]
+
+**Illustrative example:** You go to bed at 23:00.
+
+| Wake time | Time asleep | Estimated cycles (80–100 minutes each) |
+|---|---|---|
+| 7:00 | 8 hours (480 minutes) | About 5–6 |
+| 5:00 | 6 hours (360 minutes) | About 3.5–4.5 |
+
+Getting up at 5:00 doesn't just mean 2 hours less sleep. Those 2 hours come entirely from the end of the night, the part that usually holds more REM. You're also more likely to be woken mid-cycle, so it's no surprise you feel groggy.
+
+## How does REM help you?
+
+Sleep helps you learn and form long-term memories. [S67] Not getting enough sleep, or sleeping poorly, can make it hard to concentrate and think clearly. [S67]
+
+REM is often mentioned in connection with memory and emotions. However, public health sources currently describe these benefits for sleep as a whole, and scientists are still working out the specific role of each stage. So don't think of REM as a "memory tank" you can top up with tricks.
+
+REM also changes with age: newborns spend more time in REM than adults do. [S20]
+
+## How should you read the REM number on your screen?
+
+A wearable doesn't measure brain waves or eye movements the way polysomnography does in a sleep clinic. It estimates sleep stages from heart rate and movement, so it has limits when classifying stages. [S75] Some platforms, such as Apple Health, also have an "asleep, unspecified" label alongside REM, Core and Deep. [S77] So when your data comes from several sources, your REM totals may not match.
+
+Treat REM as a trend over several weeks, alongside your total sleep time and how alert you feel during the day.
+
+## What to do next
+
+- Open <Tên App/> and compare your REM on early-start nights with nights when you got a full night's sleep.
+- When you have to get up early, try to go to bed correspondingly earlier rather than just cutting off the end of the night.
+- Don't set goals based on someone else's REM minutes.
+- For more ways to protect deep sleep and REM, see the article on three habits that support restorative sleep.
+
+## When should you see a doctor?
+
+Normally, your muscles go limp during REM so you don't move along with your dreams. [S20] If you or a bed partner notice that you often shout, punch, kick or fall out of bed while dreaming, see a sleep specialist or neurologist. You should also see a doctor if recurring nightmares make you afraid to go to sleep, or if you sleep enough hours but are still very sleepy during the day.''',
     },
     {
         'n': 51,
@@ -1056,44 +2653,117 @@ Cách tốt nhất để hỗ trợ giấc ngủ REM là ngủ đủ **7–9 gi�
         'category': 'Sleep',
         'sub_topic': 'Giấc ngủ',
         'metric': 'Ba bước cải thiện giấc ngủ',
-        'title_vi': 'Ba bước thực tế cải thiện hiệu suất và chất lượng giấc ngủ mỗi đêm',
-        'title_en': 'Three practical steps to improve sleep efficiency and overall sleep quality',
-        'summary_vi': 'Ba nguyên tắc hành vi cốt lõi để ngủ dễ và ít trằn trọc hơn: tạo vùng đệm thư giãn, rời giường nếu khó ngủ kéo dài và giữ nhịp ban ngày.',
-        'takeaway_vi': 'Nằm trằn trọc quá lâu trên giường làm giảm hiệu suất ngủ; hãy giữ vùng đệm thư giãn trước ngủ và rời giường làm việc nhẹ nhàng nếu mãi chưa ngủ được.',
+        'title_vi': 'Ba bước giúp vào giấc dễ hơn và bớt trằn trọc trên giường',
+        'title_en': 'Three steps to fall asleep more easily and spend less time lying awake',
+        'summary_vi': 'Nằm lâu không đồng nghĩa với ngủ nhiều. Ba bước hành vi giúp giường ngủ gắn lại với giấc ngủ: lên giường khi buồn ngủ, một giờ yên tĩnh trước khi ngủ, và chuẩn bị từ ban ngày.',
+        'summary_en': "More time in bed doesn't mean more sleep. Three behavioral steps help your bed become linked with sleep again: go to bed only when you're sleepy, take a quiet hour before sleep, and prepare during the day.",
+        'takeaway_vi': 'Chỉ lên giường khi buồn ngủ, rời giường nếu trằn trọc, tắt màn hình trước giờ ngủ và ngủ trưa không quá 20 phút giúp bạn bớt thời gian nằm thức trên giường.',
+        'takeaway_en': "Go to bed only when you're sleepy, get up if you're tossing and turning, switch off screens before bedtime and keep naps to 20 minutes or less, and you'll spend less time lying awake in bed.",
         'read_time': '5 phút',
-        'sources': ['S47', 'S72', 'S73', 'S74', 'S88'],
+        'read_time_en': '5 min',
+        'sources': ['S47', 'S49', 'S56', 'S72', 'S74', 'S88'],
         'hero_ref': ('MW_SXO_01', 'hero'),
-        'hero_caption_vi': 'Tách trà thảo mộc không caffeine trên bàn; thiết lập khoảng thời gian thư giãn dịu nhẹ trước giờ ngủ giúp cơ thể dễ chuyển vào trạng thái nghỉ.',
-        'hero_caption_en': 'A clear cup of caffeine-free tea on a table; establishing a calm evening wind-down routine helps ease the transition to sleep.',
-        'body': '''Nhiều người cố cải thiện giấc ngủ bằng cách đi nằm thật sớm — ví dụ lên giường từ 21:30 dù chưa buồn ngủ, rồi trằn trọc lướt điện thoại đến tận nửa đêm. Hệ quả là thời gian trên giường kéo dài tới 10 tiếng nhưng thời gian thực sự ngủ chỉ được 6,5 tiếng, khiến **hiệu suất ngủ (Sleep Efficiency)** giảm thấp và bản thân càng thêm mệt mỏi, lo âu về giấc ngủ.
+        'hero_caption_vi': 'Đọc sách trên giường dưới ánh đèn dịu; một thói quen thư giãn nhẹ trước giờ ngủ giúp dễ vào giấc hơn.',
+        'hero_caption_en': 'Reading in bed under soft light; a calm pre-sleep routine makes it easier to fall asleep.',
+        'body': '''21:30 bạn đã lên giường cho "chắc ăn", dù chưa hề buồn ngủ. Lướt điện thoại một lúc, trằn trọc một lúc, gần 0:30 mới thiếp đi, rồi 6:30 báo thức reo. Bạn nằm trên giường 9 tiếng mà chỉ ngủ được khoảng 6 tiếng.
 
-Kết hợp các khuyến nghị từ CDC và NHLBI, dưới đây là ba bước hành vi rõ ràng giúp cải thiện cả khả năng vào giấc lẫn chất lượng đêm ngủ trên <Tên App/>.
+Nằm lâu không đồng nghĩa với ngủ nhiều. Bài này tập trung vào chuyện **vào giấc và ngủ liền mạch**, với ba bước hành vi dễ thử ngay tuần này.
 
-## 1. Tạo “vùng đệm thư giãn” 30–60 phút trước khi ngủ
+## Hiệu suất ngủ cho bạn biết điều gì?
 
-Bộ não không thể tắt cái công tắc từ trạng thái xử lý email căng thẳng sang trạng thái ngủ sâu trong vòng 5 phút. Hãy dành nửa giờ cuối ngày cho những hoạt động tĩnh, ánh sáng dịu như đọc sách giấy, nghe âm thanh nhẹ nhàng, giãn cơ nhẹ hoặc tắm nước ấm. [S74] [S88]
+Hiệu suất ngủ là tỷ lệ giữa thời gian thực sự ngủ và thời gian nằm trên giường. [S49] Theo ví dụ minh họa trên: 6 ÷ 9 × 100 ≈ 67%. Nghĩa là gần một phần ba thời gian trên giường bạn đang thức.
 
-Đặt điện thoại ra xa tầm với giúp giảm cả ánh sáng xanh lẫn thói quen kiểm tra tin tức hay mạng xã hội gây kích thích cảm xúc vào đêm khuya. [S74]
+Con số này không phải điểm số chẩn đoán. Nó chỉ gợi ý giường ngủ đang dần gắn với việc thức và lo lắng, thay vì gắn với giấc ngủ.
 
-## 2. Đừng nằm trằn trọc quá lâu trên giường (Kiểm soát kích thích)
+## Bước 1: Chỉ lên giường khi thật sự buồn ngủ
 
-Một nguyên tắc quan trọng trong liệu pháp CBT-I được NHLBI khuyến nghị là giúp não bộ gắn kết hình ảnh chiếc giường với giấc ngủ chứ không phải sự bực bội khi mất ngủ: [S47]
+Kiểm soát kích thích là một phần của liệu pháp nhận thức hành vi cho mất ngủ (CBT-I). Nguyên tắc rất đơn giản: chỉ đi ngủ khi buồn ngủ, và rời giường nếu không ngủ được. [S47]
 
-- Nếu nằm khoảng **20 phút mà vẫn hoàn toàn tỉnh táo và bắt đầu sốt ruột** (không cần nhìn đồng hồ liên tục), hãy rời khỏi giường.
-- Sang một góc tối dịu, đọc vài trang sách nhẹ hoặc ngồi thư giãn yên tĩnh đến khi thấy mí mắt nặng dần rồi mới quay lại giường. [S47]
+- Thấy mình trằn trọc và bắt đầu sốt ruột thì ra khỏi giường; không cần canh đồng hồ từng phút.
+- Sang chỗ ánh sáng dịu, làm việc nhẹ nhàng như đọc sách giấy, rồi quay lại khi thấy buồn ngủ.
+- Dù đêm qua ngủ ít, sáng vẫn dậy đúng giờ quen.
 
-## 3. Nuôi dưỡng giấc ngủ ngay từ thói quen ban ngày
+## Bước 2: Dành một giờ yên tĩnh trước khi ngủ
 
-Giấc ngủ ban đêm phản ánh trực tiếp nhịp sinh hoạt ban ngày của bạn: [S73] [S88]
+NHLBI khuyên dùng giờ cuối cùng trước khi ngủ cho hoạt động yên tĩnh, tránh tập luyện cường độ cao và ánh sáng nhân tạo mạnh từ TV hay máy tính. Tắm nước ấm hoặc tập thư giãn cũng có ích. [S74] CDC khuyên tắt thiết bị điện tử ít nhất 30 phút trước giờ ngủ. [S88]
 
-| Thời điểm | Việc nên làm | Tác dụng với giấc ngủ |
-|---|---|---|
-| **Buổi sáng** | Đón ánh sáng tự nhiên và thức dậy đúng giờ ổn định | Cài đặt lại đồng hồ sinh học để tối buồn ngủ đúng lúc [S73] |
-| **Ban ngày** | Vận động thể chất đều đặn [S74] | Tăng áp lực ngủ tự nhiên vào buổi tối |
-| **Chiều – Tối** | Hạn chế caffeine muộn và ngủ trưa quá dài (>30 phút hoặc quá trễ) [S74] | Tránh làm giảm cơn buồn ngủ chính vào ban đêm |
+Mẹo nhỏ: sạc điện thoại ở ngoài phòng ngủ. Khi không có điện thoại trong tầm tay, bạn khó "lướt thêm năm phút" hơn nhiều.
 
-## Khi nào cần tìm chuyên gia?
+## Bước 3: Chuẩn bị cho giấc ngủ từ ban ngày
 
-Phần lớn người trưởng thành cần khoảng **7–9 giờ ngủ mỗi đêm** để duy trì sức khỏe và sự tỉnh táo. [S72] Nếu bạn thường xuyên mất ngủ từ 3 đêm mỗi tuần kéo dài trên 3 tháng, ngáy rất to kèm nghẹt thở, hoặc buồn ngủ gật ban ngày ảnh hưởng an toàn lái xe và công việc, hãy mang lịch ngủ từ <Tên App/> đến trao đổi với bác sĩ chuyên khoa giấc ngủ thay vì tự chịu đựng. [S47]''',
+| Ban ngày | Nên làm |
+|---|---|
+| Buổi sáng, buổi trưa | Ra ngoài trời khi có thể và vận động thường xuyên [S74] [S88] |
+| Ngủ trưa | Không quá 20 phút; nếu khó vào giấc buổi tối thì ngủ trưa sớm hơn hoặc bỏ hẳn [S74] |
+| Buổi tối | Tránh tập nặng sát giờ ngủ [S74] |
+
+## Ví dụ: sau hai tuần thay đổi
+
+Ví dụ minh họa: bạn chỉ lên giường lúc khoảng 23:00 khi đã buồn ngủ, rời giường nếu trằn trọc, và dậy 6:30 đều đặn. Thời gian trên giường còn 7,5 giờ, trong đó ngủ được khoảng 6,75 giờ: 6,75 ÷ 7,5 × 100 = 90%.
+
+Hiệu suất tăng rõ, nhưng hãy nhìn cả tổng giờ ngủ. Người trưởng thành thường cần 7–9 giờ mỗi đêm. [S72] Khi vào giấc đã dễ hơn, bạn có thể lùi giờ lên giường sớm dần, mỗi lần một ít. Đừng tự cắt mạnh thời gian trên giường: phương pháp giới hạn giờ nằm trong CBT-I nên được thực hiện với chuyên gia. [S47]
+
+## Làm gì tiếp theo?
+
+- Xem hiệu suất ngủ và thời gian trên giường của 2 tuần gần nhất trên <Tên App/>.
+- Chọn giờ thức cố định và chỉ lên giường khi buồn ngủ.
+- Đặt "giờ tắt màn hình" ít nhất 30 phút trước khi ngủ.
+- Ghi ngắn trên <Tên App/> những tối bạn phải rời giường, để thấy tình hình có cải thiện dần không.
+
+## Khi nào cần đi khám?
+
+Hãy trao đổi với nhân viên y tế nếu bạn thường xuyên khó ngủ, hoặc có dấu hiệu của các rối loạn giấc ngủ phổ biến. [S88] CBT-I thường kéo dài 6–8 tuần và là lựa chọn đầu tiên thường dùng cho mất ngủ kéo dài. [S47]
+
+Nếu bạn ngáy to, có lúc như ngừng thở hoặc thở hắt khi ngủ, hay buồn ngủ đến mức gà gật khi lái xe, đừng chờ thêm. Ngưng thở khi ngủ cần được bác sĩ đánh giá và có thể cần đo giấc ngủ. [S56]''',
+        'body_en': '''You're in bed by 21:30 "just to be safe", even though you're not the least bit sleepy. You scroll on your phone for a while, toss and turn for a while, finally drop off around 0:30, and then the alarm goes off at 6:30. You spent 9 hours in bed but only slept about 6.
+
+More time in bed doesn't mean more sleep. This article focuses on **falling asleep and staying asleep**, with three behavioral steps you can try this week.
+
+## What does sleep efficiency tell you?
+
+Sleep efficiency is the ratio between the time you actually spend asleep and the time you spend in bed. [S49] Using the example above: 6 ÷ 9 × 100 ≈ 67%. In other words, you're awake for nearly a third of your time in bed.
+
+This number isn't a diagnostic score. It simply suggests that your bed is becoming linked with being awake and worrying, rather than with sleep.
+
+## Step 1: Go to bed only when you're truly sleepy
+
+Stimulus control is part of cognitive behavioral therapy for insomnia (CBT-I). The principle is simple: go to bed only when you're sleepy, and get out of bed if you can't sleep. [S47]
+
+- If you notice you're tossing and turning and starting to get frustrated, get out of bed; there's no need to watch the clock minute by minute.
+- Go somewhere with soft lighting, do something calm like reading a paper book, and come back when you feel sleepy.
+- Even if you slept badly, still get up at your usual time in the morning.
+
+## Step 2: Set aside a quiet hour before bed
+
+NHLBI recommends spending the last hour before bed on quiet activities and avoiding intense exercise and bright artificial light from the TV or computer. A warm bath or relaxation exercises can also help. [S74] CDC recommends turning off electronic devices at least 30 minutes before bedtime. [S88]
+
+A small tip: charge your phone outside the bedroom. When it's not within arm's reach, it's much harder to "scroll for five more minutes".
+
+## Step 3: Prepare for sleep during the day
+
+| During the day | What to do |
+|---|---|
+| Morning and midday | Get outside when you can and stay physically active [S74] [S88] |
+| Naps | No more than 20 minutes; if you struggle to fall asleep at night, nap earlier or skip it altogether [S74] |
+| Evening | Avoid hard exercise close to bedtime [S74] |
+
+## Example: after two weeks of changes
+
+Illustrative example: you go to bed around 23:00, only once you're sleepy, get up if you're tossing and turning, and get up at 6:30 every day. Your time in bed drops to 7.5 hours, of which you sleep about 6.75 hours: 6.75 ÷ 7.5 × 100 = 90%.
+
+Your efficiency has clearly improved, but look at your total sleep time too. Adults generally need 7–9 hours a night. [S72] Once falling asleep becomes easier, you can gradually move your bedtime earlier, a little at a time. Don't sharply cut your time in bed on your own: the sleep restriction technique in CBT-I should be done with a specialist. [S47]
+
+## What to do next
+
+- Look at your sleep efficiency and time in bed for the last 2 weeks in <Tên App/>.
+- Choose a fixed wake time and go to bed only when you're sleepy.
+- Set a "screens-off time" at least 30 minutes before bed.
+- Make a quick note in <Tên App/> on nights you have to get out of bed, so you can see whether things are gradually improving.
+
+## When should you see a doctor?
+
+Talk to a healthcare provider if you often have trouble sleeping or show signs of common sleep disorders. [S88] CBT-I usually lasts 6–8 weeks and is the usual first choice for long-term insomnia. [S47]
+
+If you snore loudly, sometimes seem to stop breathing or gasp in your sleep, or feel so sleepy that you nod off while driving, don't wait. Sleep apnea needs to be assessed by a doctor and may require a sleep study. [S56]''',
     },
 ]

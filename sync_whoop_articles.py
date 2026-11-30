@@ -275,6 +275,18 @@ def sync_video_articles():
     from data.video_articles_catalog import NEW_SOURCES, VIDEO_ARTICLES
     records = read(BASE/'data/whoop_article_records.json')[:29]
     assert len(records) == 29
+    # Full English editions for ART-01..29 (Vietnamese text and sources unchanged).
+    en_path = BASE/'data/whoop_en_01_29.json'
+    if en_path.exists():
+        english = read(en_path)
+        for rec in records:
+            en = english.get(rec['id'])
+            if not en:
+                continue
+            rec.update(title=en['title'], description=en['description'], takeaway=en['takeaway'],
+                       reading_time=en['reading_time'], content=en['content'],
+                       available_languages=['en', 'vi'],
+                       evidence_limitations_en=rec.get('evidence_limitations_en', '').replace('This Vietnamese education article', 'This education article'))
     sources_list = read(BASE/'data/whoop_sources.json')
     sources = {s['id']: s for s in sources_list}
     labels_path = BASE.parent / 'WHOOP_Content_Research' / 'public_source_labels.json'
@@ -291,6 +303,10 @@ def sync_video_articles():
     reviewed_images = read(BASE/'data/whoop_image_manifest.json')
     if isinstance(reviewed_images, list):
         reviewed_images = {x['id']: x for x in reviewed_images}
+    heroes_path = BASE/'data/video_article_heroes.json'
+    video_heroes = read(heroes_path) if heroes_path.exists() else {}
+    sources_en_path = BASE/'data/video_sources_en.json'
+    sources_en = read(sources_en_path) if sources_en_path.exists() else {}
 
     for item in VIDEO_ARTICLES:
         n = item['n']
@@ -320,8 +336,12 @@ def sync_video_articles():
         body += ('\n> Bài biên soạn độc lập bởi Pulse & Vitality. Nội dung biên soạn ngày 30/11/2026; '
                  'nguồn đối chiếu 2026-11-30. Liên kết được đặt tên theo chủ đề; tên tài liệu gốc và đơn vị phát hành có trên trang nguồn.\n')
 
-        source_art, role = item['hero_ref']
-        hero = deepcopy(next(x for x in legacy[source_art]['image_attributions'] if x['role'] == role))
+        if aid in video_heroes:
+            # Article-specific licensed photo (not shared with any other article).
+            hero = deepcopy(video_heroes[aid])
+        else:
+            source_art, role = item['hero_ref']
+            hero = deepcopy(next(x for x in legacy[source_art]['image_attributions'] if x['role'] == role))
         hero.update(
             article_id=aid, role='hero',
             caption_vi=item['hero_caption_vi'], caption_en=item['hero_caption_en'],
@@ -334,18 +354,35 @@ def sync_video_articles():
 
         category = item['category']
         limitation = 'Điểm số và ước tính của thiết bị cần được đọc đúng bối cảnh; bài viết không xác nhận khả năng chẩn đoán hoặc điều trị.'
-        en_body = '> **Vietnamese edition:** This article is currently available in Vietnamese. The English heading is an editorial title, not a full English translation.\n\n' + body
+        bilingual = bool(item.get('body_en'))
+        if bilingual:
+            # Full English edition with its own English reference list.
+            en_body = cite(item['body_en'], sources)
+            en_body += '\n\n## References and scope of support\n\n'
+            for sid, ref in zip(item['sources'], ref_list):
+                s = sources[sid]
+                en_src = sources_en[sid]
+                ref.update(display_label_en=en_src['label_en'], support_en=en_src['supports_en'])
+                bibliography = s.get('bibliographic_citation', '')
+                ids = (' PMID ' + s['pmid'] + '.') if s.get('pmid') else ''
+                ids += (' DOI ' + s['doi'] + '.') if s.get('doi') else ''
+                scope = re.sub('WHOOP', 'the device maker', en_src['supports_en'], flags=re.I)
+                en_body += f'- **{sid}** — {bibliography} [{en_src["label_en"]}]({s["url"]}).{ids} Scope: {scope}\n'
+            en_body += ('\n> Independently written by Pulse & Vitality. Written 30 November 2026; '
+                        'sources checked 2026-11-30. Links are named by topic; original document titles and publishers are on the source pages.\n')
+        else:
+            en_body = '> **Vietnamese edition:** This article is currently available in Vietnamese. The English heading is an editorial title, not a full English translation.\n\n' + body
         records.append(dict(
             id=aid, type='Learn more', category=category, sub_topic=item['sub_topic'],
             gender='All', screen=category + ' Screen', metric=item['metric'],
             trigger='Educational reading on wearable metrics',
             title=item['title_en'], title_vi=item['title_vi'],
-            description='Vietnamese edition: ' + item['title_en'] + '.',
+            description=item['summary_en'] if bilingual else 'Vietnamese edition: ' + item['title_en'] + '.',
             description_vi=item['summary_vi'],
             content=en_body, content_vi=body,
-            takeaway='Vietnamese edition. ' + item['title_en'] + '.',
+            takeaway=item['takeaway_en'] if bilingual else 'Vietnamese edition. ' + item['title_en'] + '.',
             takeaway_vi=item['takeaway_vi'],
-            reading_time=item['read_time'], reading_time_vi=item['read_time'],
+            reading_time=item['read_time_en'] if bilingual else item['read_time'], reading_time_vi=item['read_time'],
             thumbnail=hero.get('asset', ''), hero_image=hero.get('asset', ''),
             hero_image_fit=hero.get('fit', 'cover'),
             hero_image_source_url=hero.get('source_page', ''),
@@ -353,10 +390,14 @@ def sync_video_articles():
             inline_image='', inline_image_source_url='', inline_caption='', inline_caption_vi='',
             source_name=source_labels[item['sources'][0]], source_url=ref_list[0]['url'],
             references=ref_list, source_checked_date='2026-11-30', published_on='2026-11-30',
-            editorial_review_status='Independent Vietnamese rewrite; sources and limitations checked',
-            clinical_review_status='Not recorded', available_languages=['vi'], content_language='vi',
+            editorial_review_status=('Independent Vietnamese rewrite with full English edition; sources and limitations checked'
+                                     if bilingual else 'Independent Vietnamese rewrite; sources and limitations checked'),
+            clinical_review_status='Not recorded',
+            available_languages=['en', 'vi'] if bilingual else ['vi'], content_language='vi',
             evidence_limitations_vi=limitation,
-            evidence_limitations_en='Device estimates require context. This Vietnamese education article does not establish diagnostic or treatment capability.',
+            evidence_limitations_en=('Device estimates require context. This education article does not establish diagnostic or treatment capability.'
+                                     if bilingual else
+                                     'Device estimates require context. This Vietnamese education article does not establish diagnostic or treatment capability.'),
             image_attributions=[hero],
             image_provenance='Selected licensed illustration only where useful; text-card diagrams replaced with prose and tables.',
             image_review_status='Subject-specific media retained with credits; no decorative text-card diagrams',
@@ -374,6 +415,18 @@ def sync_video_articles():
             'source_ids': item['sources'], 'third_party_pixels': False,
             'is_measured_data': False, 'png_matches_current_svg': False, 'png_path': None,
         }
+
+    # English UI labels for bilingual records.
+    sub_topic_en = {'Vận động': 'Activity', 'Giấc ngủ': 'Sleep', 'Phục hồi và stress': 'Recovery & stress',
+                    'Tim mạch và huyết áp': 'Heart & blood pressure', 'Chỉ số sức khỏe dài hạn': 'Long-term health metrics'}
+    for rec in records:
+        if rec.get('available_languages') != ['en', 'vi']:
+            continue
+        rec['sub_topic_en'] = sub_topic_en[rec['sub_topic']]
+        labels = [m for m in re.findall(r'\[([^\]]+)\]\(' + re.escape(rec['source_url']) + r'\)', rec['content'])
+                  if not re.fullmatch(r'S\d+', m)]
+        assert labels, (rec['id'], 'English label for primary source missing')
+        rec['source_name_en'] = labels[0]
 
     ordered_sources = [sources[k] for k in sorted(sources.keys(), key=lambda x: int(x[1:]))]
     save(BASE/'data/whoop_article_records.json', records)

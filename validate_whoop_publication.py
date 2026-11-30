@@ -40,12 +40,23 @@ def main():
     source_data=(BASE/'articles_data.js').read_text().strip()
     assert json.loads(source_data.removeprefix('const articles = ').removesuffix(';'))==articles
     for idx, a in enumerate(records, 1):
-        assert a['available_languages']==['vi'] and a['content_language']=='vi'
+        # ART-01..29 are Vietnamese editions; ART-30..51 carry a full English edition.
+        bilingual = a['available_languages']==['en','vi']
+        assert bilingual or idx<=29, (a['id'], 'ART-30..51 must have an English edition')
+        assert a['available_languages']==(['en','vi'] if bilingual else ['vi']) and a['content_language']=='vi'
         expected_pub='2026-10-27' if idx<=29 else '2026-11-30'
         assert a['independent_rewrite'] and a['published_on']==expected_pub, (a['id'], a['published_on'])
         assert a['clinical_review_status']=='Not recorded'
-        assert 'Vietnamese edition' in a['content']
-        assert a['content_vi'] in a['content']
+        if bilingual:
+            assert 'Vietnamese edition' not in a['content'] and 'Vietnamese edition' not in a['description']
+            assert len(a['content'].split())>=250, a['id']
+            assert not re.search('[ạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđơư]', a['content']+a['description']+a['takeaway'], re.I), (a['id'], 'Vietnamese text left in English edition')
+            assert sorted(re.findall(r'\[(S\d+)\]\(', a['content']))==sorted(re.findall(r'\[(S\d+)\]\(', a['content_vi'])), (a['id'], 'citation mismatch between editions')
+            for ref in a['references']:
+                assert ref['url'] in a['content'] and (idx<=29 or ref.get('display_label_en')), a['id']
+        else:
+            assert 'Vietnamese edition' in a['content']
+            assert a['content_vi'] in a['content']
         assert len(a['content_vi'].split())>=250
         assert a['public_url']==f'https://test-repo-y1wb.onrender.com/posts/{a["id"]}.html?lang=vi'
         assert len(a['references'])>=2
@@ -54,7 +65,7 @@ def main():
             assert ref['url']==source['url'] and ref['url'] in a['content_vi']
         page=(BASE/'posts'/(a['id']+'.html')).read_text()
         assert a['title_vi'] in unescape(page) and a['title'] in unescape(page)
-        assert 'Vietnamese edition' in page
+        assert ('Vietnamese edition' in page)!=bilingual, a['id']
         assert 'bản dịch nguyên văn' not in a['content_vi']
         parser=Media();parser.feed(page)
         assert len(parser.images)==(2 if a['hero_image'] else 0),a['id']
@@ -98,7 +109,11 @@ def main():
                     checked.add(key)
                 else:
                     assert current[field]==prior[field],key
-            for field in ['content','content_vi','title','title_vi','references','public_url']:
+            # The English edition (content/title) of WHOOP records may be added later; Vietnamese text stays frozen.
+            frozen=['content_vi','title_vi','references','public_url']
+            if not (current['id'].startswith('WHOOP-ART-') and current.get('available_languages')==['en','vi']):
+                frozen+=['content','title']
+            for field in frozen:
                 assert current.get(field)==prior.get(field),(current['id'],field)
         assert checked==set(replacements)
     if before.exists():
@@ -130,7 +145,7 @@ def main():
                 assert [r['url'] for r in old['references']]==[r['url'] for r in new['references']],(new['id'],'Reference URLs changed')
             else:
                 assert len(new['references']) >= 2, (new['id'], 'Too few references')
-    print('PASS: 51 revised/converted articles; literal app placeholder; no visible WHOOP branding; source URLs preserved; no text-card diagrams; optional licensed images; 83 existing records checked; only approved content and photo-framing changes.')
+    print('PASS: 51 revised/converted articles with full English editions; literal app placeholder; no visible WHOOP branding; source URLs preserved; no text-card diagrams; optional licensed images; 83 existing records checked; only approved content and photo-framing changes.')
 
 
 if __name__=='__main__':

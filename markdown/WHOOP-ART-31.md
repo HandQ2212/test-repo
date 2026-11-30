@@ -1,40 +1,60 @@
-# Tải tập (Strain) là gì? Phân biệt tải cả ngày và tải từng buổi
+# Tải tập (Strain) là gì? Đọc đúng điểm cả ngày và điểm từng buổi
 
-Khi bắt đầu sử dụng thiết bị theo dõi vận động, nhiều người hay nhầm lẫn tải tập (Strain) với quãng đường, số phút tập hoặc lượng calo tiêu hao. Thực chất, đây là một chỉ số tóm tắt **mức độ gắng sức mà hệ tim mạch và cơ thể phải đáp ứng** trong một khoảng thời gian.
+Hôm nay bạn đi bộ khá nhiều, tối tập thêm 45 phút yoga, nhưng điểm tải trên &lt;Tên App/&gt; vẫn ở mức thấp. Đồng nghiệp chạy 30 phút thì điểm cao hơn hẳn. Vậy ai đã tập "tốt" hơn?
 
-Trên &lt;Tên App/&gt;, việc phân biệt rõ tải của từng hoạt động với tải tích lũy suốt cả ngày giúp bạn đọc biểu đồ chính xác hơn và không tự tạo áp lực phải đạt cùng một con số mỗi ngày.
+Câu hỏi này không có đáp án, vì điểm tải không chấm điểm buổi tập. Nó cho biết cơ thể bạn đã phải gắng sức đến đâu. Hiểu đúng điều đó, bạn sẽ đọc biểu đồ nhẹ nhõm hơn nhiều.
 
-## Tải của từng buổi (Activity Strain) và tải cả ngày (Day Strain)
+## Điểm tải tập đo cái gì?
 
-Trong tài liệu tham khảo của hệ thống sử dụng thang Strain 0–21, **Activity Strain** phản ánh mức gắng sức riêng của một phiên vận động cụ thể, còn **Day Strain** tổng hợp toàn bộ gánh nặng thể lực từ lúc bắt đầu chu kỳ ngày đến khi kết thúc. [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/) [S02](https://developer.whoop.com/docs/whoop-101/)
+Theo tài liệu của nhà sản xuất, điểm tải (Strain) nằm trên thang 0–21, dựa trên thang cảm nhận gắng sức Borg, và được tính theo mức nền của từng người. [S02](https://developer.whoop.com/docs/whoop-101/) Điểm phản ánh cả tải lên tim mạch lẫn tải lên cơ bắp. [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/)
 
-Điểm đáng chú ý là các buổi vận động nhẹ xen kẽ như dọn nhà, leo cầu thang, bế con hoặc đi bộ nhanh giữa giờ làm việc đều góp phần vào tải cả ngày, dù bạn không bấm bắt đầu một bài tập nào. [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/)
+Thang được chia thành bốn nhóm: nhẹ (0–9), vừa (10–13), cao (14–17) và hết sức (18–21). [S02](https://developer.whoop.com/docs/whoop-101/) Đây là cách nhà sản xuất mô tả thiết bị, không phải tiêu chuẩn y khoa.
 
-## Cường độ tương đối quyết định mức gắng sức
+Điểm tải *không* phải số calo đã đốt, quãng đường đã đi hay mức độ đau mỏi cơ ngày hôm sau.
 
-Theo hướng dẫn đo lường cường độ vận động của CDC, cùng một tốc độ đi bộ có thể là nhẹ với người chạy bộ lâu năm nhưng lại là mức gắng sức đáng kể với người mới bắt đầu tập luyện. [S58](https://www.cdc.gov/physical-activity-basics/measuring/index.html) Vì thế, hai người cùng chạy 5 km trong 35 phút có thể ghi nhận mức tải rất khác nhau tùy theo nhịp tim nền và thể lực tim mạch của từng người.
+## Điểm cả ngày khác điểm từng buổi thế nào?
 
-| Khái niệm | Nội dung chính | Điều chỉ số không nói lên |
+| | Điểm từng buổi (Activity Strain) | Điểm cả ngày (Day Strain) |
 |---|---|---|
-| Tải từng buổi | Mức gắng sức trong một phiên tập cụ thể | Chất lượng kỹ thuật hay độ đúng động tác |
-| Tải cả ngày | Tổng hợp gắng sức tim mạch và vận động suốt 24 giờ | Mức độ căng thẳng tinh thần thuần túy |
-| Khuyến nghị vận động | Tối thiểu 150 phút mức vừa hoặc 75 phút mức mạnh/tuần cho người lớn [S63](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) | Một con số Strain cố định phải đạt hằng ngày |
+| Ghi khi nào | Trong một buổi tập được ghi lại | Liên tục suốt ngày [S02](https://developer.whoop.com/docs/whoop-101/) |
+| Gồm những gì | Gắng sức của riêng buổi đó | Cả buổi tập lẫn đi lại, việc nhà, leo cầu thang [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/) |
+| Dùng để | Xem buổi tập đã nặng đến đâu | Xem cả ngày đòi hỏi cơ thể nhiều hay ít |
 
-## Dùng chỉ số tải tập thế nào cho hợp lý?
+Lưu ý: điểm cả ngày không phải phép cộng thẳng các buổi tập. Lý do nằm ở cách thang đo được xây dựng, được giải thích trong bài về cách tính tải tập.
 
-1. **Nhìn xu hướng theo tuần:** CDC khuyến nghị người trưởng thành tích lũy tối thiểu 150 phút hoạt động hiếu khí cường độ vừa (hoặc 75 phút cường độ mạnh) cùng ít nhất 2 ngày tập sức mạnh mỗi tuần. [S63](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) Hãy dùng tải tập để kiểm tra xem nhịp vận động cả tuần có phân bố đều và xen kẽ ngày hồi phục hay không.
-2. **Không đồng nhất điểm cao với buổi tập tốt:** Một buổi tập kỹ thuật, giãn cơ hoặc đi bộ phục hồi vẫn rất có giá trị dù điểm tải thấp.
-3. **Kiểm tra cách đeo khi số liệu bất thường:** Nếu dây đeo lỏng hoặc đặt sai vị trí trong lúc cử động cổ tay mạnh, cảm biến nhịp tim có thể ghi nhận thiếu ổn định làm sai lệch ước tính tải.
+## Vì sao hai người cùng bài tập lại có điểm khác nhau?
 
-## Dấu hiệu cần lưu ý
+CDC gợi ý tự chấm cường độ trên thang 0–10, trong đó mức vừa khoảng 5–6 và mức mạnh bắt đầu từ 7–8. [S58](https://www.cdc.gov/physical-activity-basics/measuring/index.html) Đây là cường độ *tương đối*: cùng một tốc độ, người này thấy nhẹ, người kia thấy nặng.
 
-Tải tập không thay thế đánh giá chấn thương cơ xương khớp hay tình trạng tim mạch. Nếu xuất hiện đau ngực, choáng váng, buồn nôn khi gắng sức hoặc đau khớp tăng dần qua nhiều buổi, hãy dừng tập và trao đổi với nhân viên y tế.
+Ví dụ minh họa: Lan và Minh cùng chạy 5 km trong 35 phút. Lan chạy bộ nhiều năm, thấy buổi chạy khá nhẹ. Minh mới tập được hai tháng, gần như phải gắng hết sức. Vì điểm tải tính theo mức nền của từng người [S02](https://developer.whoop.com/docs/whoop-101/), điểm của Minh nhiều khả năng cao hơn Lan, dù hai người đi cùng quãng đường.
+
+## Điểm cao hơn có phải là buổi tập tốt hơn?
+
+Không nhất thiết. Một buổi tập kỹ thuật, giãn cơ hay đi bộ phục hồi vẫn có giá trị dù điểm thấp.
+
+Khuyến nghị của CDC cho người trưởng thành tính theo phút và cường độ trong cả tuần: ít nhất 150 phút mức vừa hoặc 75 phút mức mạnh, cùng 2 ngày tập tăng cường cơ bắp. [S63](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) Không có khuyến nghị nào yêu cầu bạn đạt một điểm tải cố định mỗi ngày.
+
+## Làm gì tiếp?
+
+- **Xem xu hướng theo tuần:** Tuần của bạn có xen kẽ ngày nặng và ngày nhẹ không?
+- **Đặt mục tiêu theo mục đích buổi tập:** Buổi phục hồi mà điểm thấp nghĩa là bạn đã làm đúng.
+- **Ghi đúng loại hoạt động:** Giúp bạn đọc lại lịch sử rõ ràng hơn.
+- **Kiểm tra cách đeo khi số liệu bất thường:** Độ vừa của dây, vị trí đeo và chuyển động mạnh đều có thể ảnh hưởng dữ liệu. [S48](https://support.whoop.com/s/article/What-Affects-WHOOP-Accuracy?language=en_US)
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Điểm tải không thay thế việc đánh giá chấn thương hay tình trạng tim mạch. Nếu đau khớp tăng dần qua nhiều buổi, hãy trao đổi với nhân viên y tế.
+
+Dừng tập ngay nếu bạn đau ngực, choáng váng, buồn nôn khi gắng sức hoặc khó thở nặng. Đau ngực dữ dội và khó thở nặng đột ngột là những tình huống cần gọi cấp cứu. [S71](https://www.nhs.uk/symptoms/shortness-of-breath/) [S81](https://www.nhs.uk/conditions/heart-attack/)
 
 ## Nguồn tham khảo và phạm vi hỗ trợ
 
 - **S01** —  [Cách tính điểm tải vận động Strain](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/). Phạm vi tài liệu: Thang Strain phi tuyến 0–21; Day Strain và Activity Strain; tải tim mạch và cơ bắp.
 - **S02** —  [Phân biệt tải trong ngày và tải từng hoạt động](https://developer.whoop.com/docs/whoop-101/). Phạm vi tài liệu: Định nghĩa Sleep, Recovery, Strain và tính phi tuyến của Strain.
+- **S48** —  [Cách đeo và những yếu tố ảnh hưởng chất lượng tín hiệu](https://support.whoop.com/s/article/What-Affects-WHOOP-Accuracy?language=en_US). Phạm vi tài liệu: Độ vừa dây, vị trí đeo và nhiễu đo ảnh hưởng dữ liệu.
 - **S58** —  [CDC: cường độ vận động và khả năng trò chuyện](https://www.cdc.gov/physical-activity-basics/measuring/index.html). Phạm vi tài liệu: Cường độ tương đối, cảm giác gắng sức và talk test; không đồng nhất talk test với vùng HRR đo bằng thiết bị.
 - **S63** —  [CDC: vận động aerobic và tập sức mạnh cho người lớn](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html). Phạm vi tài liệu: Người lớn: ít nhất 150 phút mức vừa hoặc75 phút mức mạnh mỗi tuần, kết hợp tương đương và ít nhất2 ngày tăng sức mạnh; chia nhỏ thời gian.
+- **S71** —  [NHS: khó thở và khi nào cần trợ giúp](https://www.nhs.uk/symptoms/shortness-of-breath/). Phạm vi tài liệu: Dấu hiệu khó thở cần chăm sóc khẩn; triệu chứng nặng hoặc ảnh hưởng hoạt động cần đánh giá thay vì tự chẩn đoán.
+- **S81** —  [NHS: dấu hiệu cần cấp cứu do nhồi máu cơ tim](https://www.nhs.uk/conditions/heart-attack/). Phạm vi tài liệu: Đau ngực nghiêm trọng và các triệu chứng nhồi máu cơ tim cần được xử trí khẩn cấp.
 
 > Bài biên soạn độc lập bởi Pulse & Vitality. Nội dung biên soạn ngày 30/11/2026; nguồn đối chiếu 2026-11-30. Liên kết được đặt tên theo chủ đề; tên tài liệu gốc và đơn vị phát hành có trên trang nguồn.

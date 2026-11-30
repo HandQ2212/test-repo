@@ -340,7 +340,7 @@ for i, art in enumerate(articles):
       <span class="sep">/</span>
       <a href="../index.html?lang=en">{cat}</a>
       <span class="sep">/</span>
-      <span class="current">{art['sub_topic']}</span>
+      <span class="current">{art.get('sub_topic_en', art['sub_topic'])}</span>
     </nav>
 
     <header class="article-page-header">
@@ -348,7 +348,7 @@ for i, art in enumerate(articles):
         <span class="badge" style="background: {bg_pill}; color: {text_pill}; font-weight: 700;">
           {icon} {cat}
         </span>
-        <span class="badge badge-sub">{art['sub_topic']}</span>
+        <span class="badge badge-sub">{art.get('sub_topic_en', art['sub_topic'])}</span>
         <span class="badge badge-type">{art['type']}</span>
         <span class="article-read-time">⏱ {readtime_en} read</span>
       </div>
@@ -366,7 +366,7 @@ for i, art in enumerate(articles):
         <div class="meta-content">
           <div class="meta-author">Pulse & Vitality • Health education</div>
           <div class="meta-details">
-            <span>Primary reference: <a href="{art['source_url']}" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; font-weight: 700;">{art['source_name']} ↗</a></span>
+            <span>Primary reference: <a href="{art['source_url']}" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; font-weight: 700;">{art.get('source_name_en', art['source_name'])} ↗</a></span>
             <span class="meta-dot">•</span>
             <span>Updated: <strong>{art['source_checked_date']}</strong></span>
             <span class="meta-dot">•</span>
@@ -392,10 +392,10 @@ for i, art in enumerate(articles):
       <div class="citation-icon">📚</div>
       <div class="citation-body">
         <h4>References and evidence limits</h4>
-        <p>Primary reference: <strong>{art['source_name']}</strong>. Additional sources and their scope appear in the article. Updated 26 October 2026; clinical sign-off has not been recorded.</p>
+        <p>Primary reference: <strong>{art.get('source_name_en', art['source_name'])}</strong>. Additional sources and their scope appear in the article. Updated 26 October 2026; clinical sign-off has not been recorded.</p>
         <div class="citation-actions">
           <a href="{art['source_url']}" target="_blank" rel="noopener noreferrer" class="btn-canonical-study">
-            Access Original Source ({art['source_name'][:40]}...) ↗
+            Access Original Source ({art.get('source_name_en', art['source_name'])[:40]}...) ↗
           </a>
         </div>
       </div>

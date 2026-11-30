@@ -1,0 +1,190 @@
+{
+  "S01": {
+    "label_en": "How the strain score is calculated",
+    "supports_en": "The non-linear 0–21 strain scale; day strain and activity strain; cardiovascular and muscular load."
+  },
+  "S02": {
+    "label_en": "Day strain versus per-activity strain",
+    "supports_en": "Definitions of sleep, recovery and strain, and the non-linear nature of strain."
+  },
+  "S04": {
+    "label_en": "WHO physical activity recommendations",
+    "supports_en": "Some activity is better than none; strengthen major muscle groups on at least 2 days a week; aerobic activity."
+  },
+  "S06": {
+    "label_en": "Heart rate zones explained",
+    "supports_en": "HRR and the Karvonen formula; Zone 1 40–60%, Zone 2 60–70%, Zone 3 70–80%, Zone 4 80–90%, Zone 5 90–100% HRR."
+  },
+  "S07": {
+    "label_en": "Setting maximum heart rate and heart rate zones",
+    "supports_en": "HRR is the default; customisation is available; RHR uses a rolling baseline; HRmax is estimated and updated from your data."
+  },
+  "S12": {
+    "label_en": "Guide to the recovery score and sleep data in the reference system",
+    "supports_en": "Describes the new recovery score; HRV is a weighted average across the night; sleep performance has four components."
+  },
+  "S14": {
+    "label_en": "Expert recommendations on measuring HRV",
+    "supports_en": "Definitions of HRV, rMSSD and SDNN; measurement conditions and limits on comparison."
+  },
+  "S15": {
+    "label_en": "How respiratory rate during sleep is estimated",
+    "supports_en": "The device maker estimates respiratory rate during sleep from heart signals and compares it with a personal baseline."
+  },
+  "S17": {
+    "label_en": "Reading changes in respiratory rate against your baseline",
+    "supports_en": "Context for a rising respiratory rate and tracking the trend."
+  },
+  "S18": {
+    "label_en": "MedlinePlus: rapid, shallow breathing",
+    "supports_en": "Adult resting respiratory rate of 12–20 breaths per minute; causes and signs that need emergency care."
+  },
+  "S20": {
+    "label_en": "NHLBI: how sleep works and the stages of sleep",
+    "supports_en": "NREM includes N1, N2 and N3; REM; N1 counts as sleep, not wakefulness."
+  },
+  "S22": {
+    "label_en": "How regular your sleep schedule is",
+    "supports_en": "Regularity of sleep and wake times; not the same as Time in Bed."
+  },
+  "S25": {
+    "label_en": "How a reference product groups deep sleep and REM time",
+    "supports_en": "The device maker combines SWS and REM into Restorative Sleep; promotional percentages are not diagnostic thresholds."
+  },
+  "S27": {
+    "label_en": "NIDDK: changing your habits for better health",
+    "supports_en": "Small behaviour goals, self-monitoring, overcoming barriers and sustaining habits."
+  },
+  "S30": {
+    "label_en": "NIH: nutrition and supplements for exercise",
+    "supports_en": "Basics of sports nutrition: energy, carbohydrate, protein and fat; supplements are not required."
+  },
+  "S34": {
+    "label_en": "NIMH: stress, anxiety and when to seek help",
+    "supports_en": "Stress, anxiety, coping strategies and when to seek professional help."
+  },
+  "S36": {
+    "label_en": "Trial of structured breathing exercises and mood",
+    "supports_en": "Remote randomised trial: 5 minutes a day of structured breathing for 1 month; mood and breathing-rate outcomes; does not show it treats any condition."
+  },
+  "S40": {
+    "label_en": "How cardiovascular and muscular load are estimated",
+    "supports_en": "Automatic muscular load by activity type/duration; linking post-workout sessions; Strength Trainer logs sets, reps and weights."
+  },
+  "S47": {
+    "label_en": "NHLBI: insomnia treatment and CBT-I",
+    "supports_en": "Sleep hygiene, stimulus control; CBT-I is the usual first-line option for long-term insomnia."
+  },
+  "S48": {
+    "label_en": "Wearing the device and what affects signal quality",
+    "supports_en": "Strap fit, wearing position and measurement noise affect the data."
+  },
+  "S49": {
+    "label_en": "Sleep time, wake events and how naps are handled in a reference system",
+    "supports_en": "Time in Bed, Hours of Sleep, wake events, Efficiency; latency is sometimes available when sleep is logged manually; naps affect Sleep Need but do not count directly toward Sleep Debt or Recovery."
+  },
+  "S50": {
+    "label_en": "Activities counted for muscular load and strength time",
+    "supports_en": "An asterisk marks activities with automatically estimated muscular strain; ^ marks activities counted toward strength activity time; the two lists are not the same."
+  },
+  "S56": {
+    "label_en": "NHLBI: evaluating and diagnosing sleep apnea",
+    "supports_en": "Assessment of symptoms, medical history and a sleep study to diagnose sleep apnea; a wristband's wake-event count does not replace that process."
+  },
+  "S58": {
+    "label_en": "CDC: exercise intensity and the talk test",
+    "supports_en": "Relative intensity, perceived exertion and the talk test; the talk test is not the same as device-measured HRR zones."
+  },
+  "S59": {
+    "label_en": "AHA: resting, maximum and exercise heart rates",
+    "supports_en": "Resting heart rate and age-based HRmax are average guidelines; medication and heart conditions affect heart rate targets."
+  },
+  "S60": {
+    "label_en": "Original study on monitoring training load with session-RPE",
+    "supports_en": "Session-RPE for monitoring load across types of training; perceived-effort scores and heart-rate scores do not have the same absolute value."
+  },
+  "S61": {
+    "label_en": "Expert consensus on recovery and performance in sport",
+    "supports_en": "Balancing training load, other stressors and recovery; variation in response between people and within the same person."
+  },
+  "S63": {
+    "label_en": "CDC: aerobic and strength activity for adults",
+    "supports_en": "Adults: at least 150 minutes of moderate or 75 minutes of vigorous activity a week, or an equivalent combination, plus at least 2 days of muscle-strengthening; time can be split into shorter bouts."
+  },
+  "S67": {
+    "label_en": "NHLBI: why sleep matters for the brain and body",
+    "supports_en": "Sleep supports brain function, the heart and circulation, and overall health; too little sleep affects attention and daytime functioning."
+  },
+  "S68": {
+    "label_en": "Expert overview of calculating and reading HRV",
+    "supports_en": "SDNN, RMSSD, recording conditions and length; there is no HRV normal range that applies to every measurement."
+  },
+  "S69": {
+    "label_en": "Apple: SDNN-based HRV in health data",
+    "supports_en": "The HRV data type in HealthKit uses SDNN, in units of time; this data should not be called RMSSD."
+  },
+  "S70": {
+    "label_en": "NHLBI: the lungs, gas exchange and breathing control",
+    "supports_en": "Oxygen and CO2 exchange; the brain regulates breathing; structure of the lungs and respiratory system."
+  },
+  "S71": {
+    "label_en": "NHS: shortness of breath and when to get help",
+    "supports_en": "Signs of breathlessness that need urgent care; severe symptoms or those affecting daily activities need assessment rather than self-diagnosis."
+  },
+  "S72": {
+    "label_en": "NHLBI: how much sleep you need by age",
+    "supports_en": "The usual recommended sleep range for adults is 7–9 hours; extra sleep may be appropriate when recovering from sleep loss or illness."
+  },
+  "S73": {
+    "label_en": "NHLBI: sleep pressure and your body clock",
+    "supports_en": "Sleep pressure, adenosine, caffeine, and circadian rhythms driven by light and routine."
+  },
+  "S74": {
+    "label_en": "NHLBI: healthy sleep habits and shift work",
+    "supports_en": "Regular sleep schedule, opportunity to sleep, environment and caffeine; support for shift workers."
+  },
+  "S75": {
+    "label_en": "AASM: evaluating sleep-tracking technologies",
+    "supports_en": "Distinguishes consumer sleep technology from clinical assessment; each output needs validation; limits on inferring sleep/wake and sleep stages."
+  },
+  "S77": {
+    "label_en": "Apple: time in bed, asleep, awake and sleep stages",
+    "supports_en": "In-bed, awake, core, deep, REM and asleep-unspecified; awake data between sleep samples and limits on interpreting latency and number of awakenings."
+  },
+  "S80": {
+    "label_en": "NHS: atrial fibrillation and assessment",
+    "supports_en": "Atrial fibrillation is an arrhythmia linked to stroke risk; it needs assessment and treatment suited to the individual."
+  },
+  "S81": {
+    "label_en": "NHS: heart attack signs that need emergency care",
+    "supports_en": "Severe chest pain and heart attack symptoms need emergency treatment."
+  },
+  "S83": {
+    "label_en": "Study on age-based maximum heart rate formulas",
+    "supports_en": "An age-based equation for estimating HRmax (208 − 0.7 × age) and considerable variation between individuals."
+  },
+  "S84": {
+    "label_en": "Study of overnight respiratory rate trends during respiratory infection",
+    "supports_en": "Respiratory rate during sleep is usually stable in healthy people and can rise during a respiratory infection; tracking the trend does not replace testing or medical diagnosis."
+  },
+  "S85": {
+    "label_en": "Study of alcohol's effect on HRV and heart rate during sleep",
+    "supports_en": "Observational study finding that alcohol before sleep is linked to lower HRV and higher resting heart rate in the first hours of sleep, depending on the amount consumed."
+  },
+  "S86": {
+    "label_en": "NIGMS / NIH: circadian rhythm basics",
+    "supports_en": "Defines the 24-hour circadian rhythm and the role of the suprachiasmatic nucleus (SCN), light and hormones such as melatonin in regulating the sleep-wake cycle."
+  },
+  "S87": {
+    "label_en": "NHLBI: circadian rhythm disorders and their health effects",
+    "supports_en": "Circadian rhythm disorders occur when the body clock is out of step with daily schedules (shift work, jet lag), and when medical evaluation is needed."
+  },
+  "S88": {
+    "label_en": "CDC: an overview of sleep and healthy sleep habits",
+    "supports_en": "The role of sufficient, regular sleep in recovery and daytime attention, and sleep hygiene habits."
+  },
+  "S89": {
+    "label_en": "Reference-system guide to the daily habit journal",
+    "supports_en": "How daily behaviours are logged in the habit journal to compare statistical associations with sleep and recovery; correlation does not prove causation."
+  }
+}

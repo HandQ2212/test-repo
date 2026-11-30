@@ -8,6 +8,10 @@ let isAppModalMode = false;
 let currentArticle = null;
 let currentLang = localStorage.getItem('pv_lang') || 'vi';
 
+// English labels for records that carry them (WHOOP collection); others are already English.
+function getSubTopic(art) { return (currentLang === 'en' && art.sub_topic_en) ? art.sub_topic_en : art.sub_topic; }
+function getSourceName(art) { return (currentLang === 'en' && art.source_name_en) ? art.source_name_en : art.source_name; }
+
 // Check URL query parameter ?lang=en or ?lang=vi
 const urlParams = new URLSearchParams(window.location.search);
 if (urlParams.get('lang') === 'en' || urlParams.get('lang') === 'vi') {
@@ -438,7 +442,7 @@ function filterArticles() {
       const haystacks = [
         art.title, art.title_vi,
         art.description, art.description_vi,
-        art.sub_topic, art.metric, art.id
+        art.sub_topic, art.sub_topic_en, art.metric, art.id
       ].filter(Boolean).map(s => s.toLowerCase());
       if (!haystacks.some(h => h.includes(q))) return false;
     }
@@ -483,7 +487,7 @@ function render() {
 
         <div class="card-content">
           <div class="card-meta">
-            <span class="card-subtopic">${textHTML(art.sub_topic)}</span>
+            <span class="card-subtopic">${textHTML(getSubTopic(art))}</span>
             <span class="card-time">⏱ ${readTime}</span>
           </div>
 
@@ -496,7 +500,7 @@ function render() {
           </div>
 
           <div class="card-footer">
-            <span class="card-source">${art.source_name}</span>
+            <span class="card-source">${getSourceName(art)}</span>
             <span class="card-read-action">${t.readFullBlog}</span>
           </div>
         </div>
@@ -534,7 +538,7 @@ function openFullArticleView(art, updateHash = true) {
 
   // Set breadcrumbs
   document.getElementById('article-view-cat-breadcrumb').textContent = catLabel;
-  document.getElementById('article-view-subtopic-breadcrumb').textContent = art.sub_topic;
+  document.getElementById('article-view-subtopic-breadcrumb').textContent = getSubTopic(art);
 
   // Set Header Badges
   const catBadge = document.getElementById('art-view-category');
@@ -542,7 +546,7 @@ function openFullArticleView(art, updateHash = true) {
   catBadge.style.background = colors.bg;
   catBadge.style.color = colors.text;
 
-  document.getElementById('art-view-subtopic').textContent = art.sub_topic;
+  document.getElementById('art-view-subtopic').textContent = getSubTopic(art);
   document.getElementById('art-view-type').textContent = art.type;
   document.getElementById('art-view-readtime').textContent = `⏱ ${readTime}`;
 
@@ -572,7 +576,7 @@ function openFullArticleView(art, updateHash = true) {
   // Set Meta details
   const srcEl = document.getElementById('art-view-source');
   if (srcEl) {
-    srcEl.innerHTML = `<a href="${art.source_url}" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; font-weight: 700;">${art.source_name} ↗</a>`;
+    srcEl.innerHTML = `<a href="${art.source_url}" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; font-weight: 700;">${getSourceName(art)} ↗</a>`;
   }
   document.getElementById('art-view-screen').textContent = art.source_checked_date;
   document.getElementById('art-view-metric').textContent = currentLang === 'vi' ? 'Chưa có xác nhận' : 'Not recorded';
@@ -613,10 +617,11 @@ function openFullArticleView(art, updateHash = true) {
   renderMermaidNodes('#art-view-body');
 
   // Set Canonical Citation
-  document.getElementById('art-view-citation-desc').innerHTML = t.citationDesc(art.source_name);
+  document.getElementById('art-view-citation-desc').innerHTML = t.citationDesc(getSourceName(art));
   const canonicalLink = document.getElementById('art-view-canonical-link');
   canonicalLink.href = art.source_url;
-  const shortSource = art.source_name.length > 40 ? art.source_name.slice(0, 38) + '...' : art.source_name;
+  const srcName = getSourceName(art);
+  const shortSource = srcName.length > 40 ? srcName.slice(0, 38) + '...' : srcName;
   canonicalLink.textContent = currentLang === 'vi' 
     ? `Truy Cập Nguồn Gốc (${shortSource}) ↗` 
     : `Access Original Source (${shortSource}) ↗`;
@@ -751,7 +756,7 @@ function openInAppModal(art) {
   inappContentBody.innerHTML = parsed;
   window.refreshArticleFigures(inappContentBody);
   renderMermaidNodes('#inapp-content-body');
-  inappSource.textContent = `Source: ${art.source_name}`;
+  inappSource.textContent = `Source: ${getSourceName(art)}`;
   inappModal.classList.remove('hidden');
 }
 

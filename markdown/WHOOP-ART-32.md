@@ -1,42 +1,61 @@
-# Tải tập được tính thế nào? Vì sao thang đo không cộng tuyến tính
+# Tải tập được tính thế nào? Vì sao hai buổi 8 điểm không thành 16
 
-Một thắc mắc rất phổ biến là: “Tại sao sáng tập đạt 8 điểm, chiều tập thêm một buổi 8 điểm nữa mà tổng cả ngày lại chỉ quanh 11–12 điểm chứ không phải 16?”. Câu trả lời nằm ở bản chất **phi tuyến (logarit)** của thang đo tải trong các hệ thống tham khảo.
+Buổi sáng bạn chạy, &lt;Tên App/&gt; báo điểm tải buổi đó là 8. Buổi chiều bạn đạp xe thêm một buổi tương tự, cũng khoảng 8 điểm. Tối mở app, điểm cả ngày không phải 16, mà thấp hơn.
 
-Khi theo dõi trên &lt;Tên App/&gt;, hiểu cách kết hợp thời lượng, vùng nhịp tim và tải cơ sẽ giúp bạn tránh đọc sai ý nghĩa các con số.
+App không tính sai. Thang đo được thiết kế như vậy. Hiểu cách nó hoạt động sẽ giúp bạn không đọc nhầm các con số.
 
-## Ba đầu vào cốt lõi của phép tính tải
+## Thang 0–21 "khó dần" ở phía trên nghĩa là gì?
 
-1. **Thời gian tim hoạt động ở các vùng nhịp tim cao:** Thời gian duy trì ở Zone 3–5 đóng góp trọng số lớn hơn nhiều so với thời gian ở Zone 1–2. [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/)
-2. **Mức dự trữ nhịp tim cá nhân:** Hệ thống đối chiếu nhịp tim ghi được với nhịp tim nghỉ và nhịp tim tối đa của chính bạn để ước tính mức gắng sức tương đối. [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/) [S02](https://developer.whoop.com/docs/whoop-101/)
-3. **Ước tính tải cơ (Muscular Load):** Với những bài tập có lực kháng như nâng tạ mà nhịp tim không duy trì cao liên tục, một số hệ thống tính thêm tải cơ dựa trên gia tốc kế hoặc nhật ký bài tập (hiệp, lần lặp, mức tạ). [S40](https://support.whoop.com/s/article/WHOOP-Strain?language=en_US)
+Theo tài liệu của nhà sản xuất, thang tải không tuyến tính: để lên từ 16 lên 17 cần nhiều gắng sức hơn so với lên từ 4 lên 5. [S02](https://developer.whoop.com/docs/whoop-101/)
 
-## Vì sao thang 0–21 không cộng thẳng?
+Hãy hình dung một con dốc càng lên càng dựng đứng. Ở chân dốc, vài bước đã lên thêm một nấc. Gần đỉnh, bạn phải đi rất lâu mới lên thêm được một nấc. Vì vậy, một buổi 8 điểm thứ hai không đẩy điểm cả ngày lên gấp đôi.
 
-Trong mô hình tham khảo, mức tải được thiết kế theo đường cong phi tuyến: việc tăng từ mức 5 lên mức 6 đòi hỏi ít công sức tim mạch hơn rất nhiều so với việc tăng từ mức 15 lên mức 16. [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/) [S02](https://developer.whoop.com/docs/whoop-101/)
+Nhà sản xuất không công bố công thức đầy đủ, nên bạn không thể tự tính chính xác điểm cả ngày từ điểm các buổi. Điều chắc chắn duy nhất là phép cộng thẳng không áp dụng.
 
-| Hình thức so sánh | Cách tính cộng tuyến tính (như sRPE AU) | Thang thuật toán phi tuyến 0–21 |
-|---|---|---|
-| Hai buổi bằng nhau | 120 AU + 120 AU = 240 AU [S60](https://pubmed.ncbi.nlm.nih.gov/11708692/) | Buổi 8 + Buổi 8 ≈ 11–12 điểm (không bằng 16) [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/) |
-| Đặc điểm | Tỷ lệ thuận với phút × RPE [S60](https://pubmed.ncbi.nlm.nih.gov/11708692/) | Càng lên cao càng khó tăng thêm từng điểm [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/) |
-| Điểm mạnh | Dễ tính thủ công với mọi môn tập | Tóm tắt mức quá tải tim mạch cực đại rõ rệt hơn |
+## Thiết bị dựa vào những thông tin nào?
 
-Do khác biệt đơn vị và cấu trúc toán học này, bạn không nên chia tỷ lệ để quy đổi điểm sRPE (AU) sang thang 0–21 hoặc ngược lại. [S60](https://pubmed.ncbi.nlm.nih.gov/11708692/)
+1. **Nhịp tim so với mức nền của bạn:** Điểm tải được tính theo mức nền từng người [S02](https://developer.whoop.com/docs/whoop-101/), dựa trên nhịp tim dự trữ (HRR), tức khoảng giữa nhịp tim nghỉ và nhịp tim tối đa của bạn. [S07](https://www.whoop.com/us/en/thelocker/why-whoop-uses-heart-rate-reserve-not-max-heart-rate/)
+2. **Mức và thời gian tim làm việc:** Điểm phản ánh tải tim mạch tích lũy trong buổi tập và suốt ngày. [S01](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/)
+3. **Tải cơ bắp:** Với một số hoạt động, tải cơ được ước tính tự động theo loại và thời lượng hoạt động; bạn cũng có thể ghi số hiệp, số lần lặp và mức tạ. [S40](https://support.whoop.com/s/article/WHOOP-Strain?language=en_US) Không phải hoạt động nào cũng có ước tính tải cơ tự động. [S50](https://support.whoop.com/s/article/List-of-WHOOP-Activities)
 
-## Vì sao nâng tạ nặng đôi khi vẫn ra điểm tim mạch thấp?
+## Vì sao không nên quy đổi sang các cách tính khác?
 
-Khi tập sức mạnh với thời gian nghỉ giữa các hiệp từ 2–3 phút, nhịp tim có thể vọt lên ngắn rồi hạ nhanh khi bạn nghỉ ngơi. Nếu chỉ dựa vào cảm biến quang học trên cổ tay, phần áp lực lớn lên cơ bắp và hệ thần kinh vận động có thể bị đánh giá thấp hơn thực tế. [S40](https://support.whoop.com/s/article/WHOOP-Strain?language=en_US)
+Một cách tính tải phổ biến trong thể thao là **session-RPE**: lấy số phút nhân với điểm cảm nhận gắng sức 0–10. [S60](https://pubmed.ncbi.nlm.nih.gov/11708692/)
 
-Vì vậy, ghi chú lại số hiệp, số lần lặp và cảm giác gắng sức (RPE) ngay sau buổi tập sức mạnh trên &lt;Tên App/&gt; là cách bù đắp khoảng trống dữ liệu rất hữu ích. [S40](https://support.whoop.com/s/article/WHOOP-Strain?language=en_US) [S60](https://pubmed.ncbi.nlm.nih.gov/11708692/)
+Ví dụ minh họa: hai buổi, mỗi buổi 40 phút, điểm cảm nhận 6. Mỗi buổi được 40 × 6 = 240 đơn vị, hai buổi là 480 đơn vị. Cách này cộng thẳng, rất dễ tính tay.
 
-## Lưu ý sai số và an toàn
+Thang 0–21 thì không cộng thẳng. Hai hệ thống có đơn vị và cấu trúc khác nhau, nên đừng chia tỷ lệ để đổi điểm từ thang này sang thang kia. Điểm cảm nhận và điểm dựa trên nhịp tim cũng không mang cùng giá trị tuyệt đối. [S60](https://pubmed.ncbi.nlm.nih.gov/11708692/)
 
-Cử động gập cổ tay mạnh khi chống đẩy, kéo xà hoặc cầm tạ dễ tạo nhiễu lên cảm biến quang học. Đeo dây chắc chắn cao hơn xương cổ tay 1–2 cm giúp cải thiện tín hiệu, nhưng thiết bị đeo vẫn chỉ cung cấp ước tính tham khảo. Nếu có đau ngực, choáng hoặc mệt kiệt bất thường, cần dừng tập và kiểm tra y tế.
+## Vì sao nâng tạ nặng mà điểm tải lại thấp?
+
+Khi tập tạ, bạn thường nghỉ vài phút giữa các hiệp. Nhịp tim tăng lên trong hiệp tập rồi hạ xuống lúc nghỉ, nên phần gắng sức tim mạch có thể trông thấp, dù cơ bắp đã làm việc rất nặng.
+
+Gập cổ tay mạnh khi chống đẩy, kéo xà hay cầm tạ cũng có thể gây nhiễu tín hiệu. Độ vừa của dây và vị trí đeo đều ảnh hưởng đến dữ liệu. [S48](https://support.whoop.com/s/article/What-Affects-WHOOP-Accuracy?language=en_US)
+
+Vì vậy, ghi lại số hiệp, số lần lặp và mức tạ là cách bổ sung dữ liệu hữu ích cho buổi tập sức mạnh. [S40](https://support.whoop.com/s/article/WHOOP-Strain?language=en_US)
+
+## Làm gì tiếp?
+
+- **Đọc điểm cả ngày như một tổng thể,** đừng cộng điểm các buổi để kiểm tra app.
+- **Ghi nhật ký buổi tạ** (hiệp, lần lặp, mức tạ) ngay sau khi tập.
+- **Ghi thêm điểm cảm nhận 0–10** cho mỗi buổi để có góc nhìn thứ hai.
+- **Đeo đúng theo hướng dẫn của thiết bị,** nhất là khi tập các bài gập cổ tay nhiều.
+- **So sánh điểm của bạn với chính bạn** theo thời gian, không so với người khác.
+
+## Khi nào cần dừng tập hoặc đi khám?
+
+Điểm tải là ước tính tham khảo, không cho biết cơ hay khớp có bị tổn thương. Đau tăng dần qua nhiều buổi tập là lý do nên gặp nhân viên y tế.
+
+Dừng tập ngay nếu có đau ngực, choáng, khó thở bất thường hoặc mệt kiệt bất thường, dù điểm tải trên màn hình đang thấp.
 
 ## Nguồn tham khảo và phạm vi hỗ trợ
 
 - **S01** —  [Cách tính điểm tải vận động Strain](https://www.whoop.com/us/en/thelocker/how-does-whoop-strain-work-101/). Phạm vi tài liệu: Thang Strain phi tuyến 0–21; Day Strain và Activity Strain; tải tim mạch và cơ bắp.
 - **S02** —  [Phân biệt tải trong ngày và tải từng hoạt động](https://developer.whoop.com/docs/whoop-101/). Phạm vi tài liệu: Định nghĩa Sleep, Recovery, Strain và tính phi tuyến của Strain.
+- **S07** —  [Cách đặt nhịp tim tối đa và vùng nhịp tim](https://www.whoop.com/us/en/thelocker/why-whoop-uses-heart-rate-reserve-not-max-heart-rate/). Phạm vi tài liệu: HRR mặc định; có tùy chỉnh; RHR theo nền trượt; HRmax ước tính và cập nhật từ dữ liệu.
 - **S40** —  [Các cách ước tính tải tim mạch và tải cơ](https://support.whoop.com/s/article/WHOOP-Strain?language=en_US). Phạm vi tài liệu: Tải cơ tự động theo loại/thời lượng; liên kết bài sau tập; Strength Trainer ghi sets, reps, weights.
+- **S48** —  [Cách đeo và những yếu tố ảnh hưởng chất lượng tín hiệu](https://support.whoop.com/s/article/What-Affects-WHOOP-Accuracy?language=en_US). Phạm vi tài liệu: Độ vừa dây, vị trí đeo và nhiễu đo ảnh hưởng dữ liệu.
+- **S50** —  [Danh sách hoạt động được tính tải cơ và thời gian sức mạnh trong nguồn](https://support.whoop.com/s/article/List-of-WHOOP-Activities). Phạm vi tài liệu: Ký hiệu * chỉ hoạt động tự ước tính Muscular Strain; ^ chỉ hoạt động tính vào Strength Activity Time; hai danh sách không đồng nhất.
 - **S60** — Foster C, Florhaug JA, Franklin J, et al. J Strength Cond Res. 2001;15(1):109–115. [Nghiên cứu gốc về theo dõi tải bằng session-RPE](https://pubmed.ncbi.nlm.nih.gov/11708692/). PMID 11708692. Phạm vi tài liệu: Session-RPE để theo dõi tải trong các hình thức tập; điểm cảm nhận và điểm nhịp tim không cùng giá trị tuyệt đối.
 
 > Bài biên soạn độc lập bởi Pulse & Vitality. Nội dung biên soạn ngày 30/11/2026; nguồn đối chiếu 2026-11-30. Liên kết được đặt tên theo chủ đề; tên tài liệu gốc và đơn vị phát hành có trên trang nguồn.

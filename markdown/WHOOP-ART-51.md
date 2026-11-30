@@ -1,41 +1,62 @@
-# Ba bước thực tế cải thiện hiệu suất và chất lượng giấc ngủ mỗi đêm
+# Ba bước giúp vào giấc dễ hơn và bớt trằn trọc trên giường
 
-Nhiều người cố cải thiện giấc ngủ bằng cách đi nằm thật sớm — ví dụ lên giường từ 21:30 dù chưa buồn ngủ, rồi trằn trọc lướt điện thoại đến tận nửa đêm. Hệ quả là thời gian trên giường kéo dài tới 10 tiếng nhưng thời gian thực sự ngủ chỉ được 6,5 tiếng, khiến **hiệu suất ngủ (Sleep Efficiency)** giảm thấp và bản thân càng thêm mệt mỏi, lo âu về giấc ngủ.
+21:30 bạn đã lên giường cho "chắc ăn", dù chưa hề buồn ngủ. Lướt điện thoại một lúc, trằn trọc một lúc, gần 0:30 mới thiếp đi, rồi 6:30 báo thức reo. Bạn nằm trên giường 9 tiếng mà chỉ ngủ được khoảng 6 tiếng.
 
-Kết hợp các khuyến nghị từ CDC và NHLBI, dưới đây là ba bước hành vi rõ ràng giúp cải thiện cả khả năng vào giấc lẫn chất lượng đêm ngủ trên &lt;Tên App/&gt;.
+Nằm lâu không đồng nghĩa với ngủ nhiều. Bài này tập trung vào chuyện **vào giấc và ngủ liền mạch**, với ba bước hành vi dễ thử ngay tuần này.
 
-## 1. Tạo “vùng đệm thư giãn” 30–60 phút trước khi ngủ
+## Hiệu suất ngủ cho bạn biết điều gì?
 
-Bộ não không thể tắt cái công tắc từ trạng thái xử lý email căng thẳng sang trạng thái ngủ sâu trong vòng 5 phút. Hãy dành nửa giờ cuối ngày cho những hoạt động tĩnh, ánh sáng dịu như đọc sách giấy, nghe âm thanh nhẹ nhàng, giãn cơ nhẹ hoặc tắm nước ấm. [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) [S88](https://www.cdc.gov/sleep/about/index.html)
+Hiệu suất ngủ là tỷ lệ giữa thời gian thực sự ngủ và thời gian nằm trên giường. [S49](https://support.whoop.com/s/article/WHOOP-Sleep?language=en_US) Theo ví dụ minh họa trên: 6 ÷ 9 × 100 ≈ 67%. Nghĩa là gần một phần ba thời gian trên giường bạn đang thức.
 
-Đặt điện thoại ra xa tầm với giúp giảm cả ánh sáng xanh lẫn thói quen kiểm tra tin tức hay mạng xã hội gây kích thích cảm xúc vào đêm khuya. [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits)
+Con số này không phải điểm số chẩn đoán. Nó chỉ gợi ý giường ngủ đang dần gắn với việc thức và lo lắng, thay vì gắn với giấc ngủ.
 
-## 2. Đừng nằm trằn trọc quá lâu trên giường (Kiểm soát kích thích)
+## Bước 1: Chỉ lên giường khi thật sự buồn ngủ
 
-Một nguyên tắc quan trọng trong liệu pháp CBT-I được NHLBI khuyến nghị là giúp não bộ gắn kết hình ảnh chiếc giường với giấc ngủ chứ không phải sự bực bội khi mất ngủ: [S47](https://www.nhlbi.nih.gov/health/insomnia/treatment)
+Kiểm soát kích thích là một phần của liệu pháp nhận thức hành vi cho mất ngủ (CBT-I). Nguyên tắc rất đơn giản: chỉ đi ngủ khi buồn ngủ, và rời giường nếu không ngủ được. [S47](https://www.nhlbi.nih.gov/health/insomnia/treatment)
 
-- Nếu nằm khoảng **20 phút mà vẫn hoàn toàn tỉnh táo và bắt đầu sốt ruột** (không cần nhìn đồng hồ liên tục), hãy rời khỏi giường.
-- Sang một góc tối dịu, đọc vài trang sách nhẹ hoặc ngồi thư giãn yên tĩnh đến khi thấy mí mắt nặng dần rồi mới quay lại giường. [S47](https://www.nhlbi.nih.gov/health/insomnia/treatment)
+- Thấy mình trằn trọc và bắt đầu sốt ruột thì ra khỏi giường; không cần canh đồng hồ từng phút.
+- Sang chỗ ánh sáng dịu, làm việc nhẹ nhàng như đọc sách giấy, rồi quay lại khi thấy buồn ngủ.
+- Dù đêm qua ngủ ít, sáng vẫn dậy đúng giờ quen.
 
-## 3. Nuôi dưỡng giấc ngủ ngay từ thói quen ban ngày
+## Bước 2: Dành một giờ yên tĩnh trước khi ngủ
 
-Giấc ngủ ban đêm phản ánh trực tiếp nhịp sinh hoạt ban ngày của bạn: [S73](https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle) [S88](https://www.cdc.gov/sleep/about/index.html)
+NHLBI khuyên dùng giờ cuối cùng trước khi ngủ cho hoạt động yên tĩnh, tránh tập luyện cường độ cao và ánh sáng nhân tạo mạnh từ TV hay máy tính. Tắm nước ấm hoặc tập thư giãn cũng có ích. [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) CDC khuyên tắt thiết bị điện tử ít nhất 30 phút trước giờ ngủ. [S88](https://www.cdc.gov/sleep/about/index.html)
 
-| Thời điểm | Việc nên làm | Tác dụng với giấc ngủ |
-|---|---|---|
-| **Buổi sáng** | Đón ánh sáng tự nhiên và thức dậy đúng giờ ổn định | Cài đặt lại đồng hồ sinh học để tối buồn ngủ đúng lúc [S73](https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle) |
-| **Ban ngày** | Vận động thể chất đều đặn [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) | Tăng áp lực ngủ tự nhiên vào buổi tối |
-| **Chiều – Tối** | Hạn chế caffeine muộn và ngủ trưa quá dài (>30 phút hoặc quá trễ) [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) | Tránh làm giảm cơn buồn ngủ chính vào ban đêm |
+Mẹo nhỏ: sạc điện thoại ở ngoài phòng ngủ. Khi không có điện thoại trong tầm tay, bạn khó "lướt thêm năm phút" hơn nhiều.
 
-## Khi nào cần tìm chuyên gia?
+## Bước 3: Chuẩn bị cho giấc ngủ từ ban ngày
 
-Phần lớn người trưởng thành cần khoảng **7–9 giờ ngủ mỗi đêm** để duy trì sức khỏe và sự tỉnh táo. [S72](https://www.nhlbi.nih.gov/health/sleep/how-much-sleep) Nếu bạn thường xuyên mất ngủ từ 3 đêm mỗi tuần kéo dài trên 3 tháng, ngáy rất to kèm nghẹt thở, hoặc buồn ngủ gật ban ngày ảnh hưởng an toàn lái xe và công việc, hãy mang lịch ngủ từ &lt;Tên App/&gt; đến trao đổi với bác sĩ chuyên khoa giấc ngủ thay vì tự chịu đựng. [S47](https://www.nhlbi.nih.gov/health/insomnia/treatment)
+| Ban ngày | Nên làm |
+|---|---|
+| Buổi sáng, buổi trưa | Ra ngoài trời khi có thể và vận động thường xuyên [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) [S88](https://www.cdc.gov/sleep/about/index.html) |
+| Ngủ trưa | Không quá 20 phút; nếu khó vào giấc buổi tối thì ngủ trưa sớm hơn hoặc bỏ hẳn [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) |
+| Buổi tối | Tránh tập nặng sát giờ ngủ [S74](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) |
+
+## Ví dụ: sau hai tuần thay đổi
+
+Ví dụ minh họa: bạn chỉ lên giường lúc khoảng 23:00 khi đã buồn ngủ, rời giường nếu trằn trọc, và dậy 6:30 đều đặn. Thời gian trên giường còn 7,5 giờ, trong đó ngủ được khoảng 6,75 giờ: 6,75 ÷ 7,5 × 100 = 90%.
+
+Hiệu suất tăng rõ, nhưng hãy nhìn cả tổng giờ ngủ. Người trưởng thành thường cần 7–9 giờ mỗi đêm. [S72](https://www.nhlbi.nih.gov/health/sleep/how-much-sleep) Khi vào giấc đã dễ hơn, bạn có thể lùi giờ lên giường sớm dần, mỗi lần một ít. Đừng tự cắt mạnh thời gian trên giường: phương pháp giới hạn giờ nằm trong CBT-I nên được thực hiện với chuyên gia. [S47](https://www.nhlbi.nih.gov/health/insomnia/treatment)
+
+## Làm gì tiếp theo?
+
+- Xem hiệu suất ngủ và thời gian trên giường của 2 tuần gần nhất trên &lt;Tên App/&gt;.
+- Chọn giờ thức cố định và chỉ lên giường khi buồn ngủ.
+- Đặt "giờ tắt màn hình" ít nhất 30 phút trước khi ngủ.
+- Ghi ngắn trên &lt;Tên App/&gt; những tối bạn phải rời giường, để thấy tình hình có cải thiện dần không.
+
+## Khi nào cần đi khám?
+
+Hãy trao đổi với nhân viên y tế nếu bạn thường xuyên khó ngủ, hoặc có dấu hiệu của các rối loạn giấc ngủ phổ biến. [S88](https://www.cdc.gov/sleep/about/index.html) CBT-I thường kéo dài 6–8 tuần và là lựa chọn đầu tiên thường dùng cho mất ngủ kéo dài. [S47](https://www.nhlbi.nih.gov/health/insomnia/treatment)
+
+Nếu bạn ngáy to, có lúc như ngừng thở hoặc thở hắt khi ngủ, hay buồn ngủ đến mức gà gật khi lái xe, đừng chờ thêm. Ngưng thở khi ngủ cần được bác sĩ đánh giá và có thể cần đo giấc ngủ. [S56](https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis)
 
 ## Nguồn tham khảo và phạm vi hỗ trợ
 
 - **S47** —  [NHLBI: điều trị mất ngủ và CBT-I](https://www.nhlbi.nih.gov/health/insomnia/treatment). Phạm vi tài liệu: Vệ sinh giấc ngủ, kiểm soát kích thích; CBT-I là lựa chọn đầu tay thường dùng cho mất ngủ kéo dài.
+- **S49** —  [Thời gian ngủ, lần thức và cách xử lý ngủ trưa trong hệ thống tham khảo](https://support.whoop.com/s/article/WHOOP-Sleep?language=en_US). Phạm vi tài liệu: Time in Bed, Hours of Sleep, wake events, Efficiency; latency có khi ghi ngủ thủ công; naps ảnh hưởng Sleep Need, không trực tiếp tính vào Sleep Debt hoặc Recovery.
+- **S56** —  [NHLBI: đánh giá và chẩn đoán ngưng thở khi ngủ](https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis). Phạm vi tài liệu: Đánh giá triệu chứng, bệnh sử và sleep study để chẩn đoán ngưng thở khi ngủ; số wake events của vòng tay không thay quy trình đó.
 - **S72** —  [NHLBI: thời lượng ngủ theo tuổi](https://www.nhlbi.nih.gov/health/sleep/how-much-sleep). Phạm vi tài liệu: Khoảng thời lượng ngủ thườngkhuyếnnghịngười lớn7–9giờ; ngủ thêm cóthểphù hợp khi hồi phục thiếu ngủ/bệnh.
-- **S73** —  [NHLBI: áp lực ngủ và đồng hồ sinh học](https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle). Phạm vi tài liệu: Áp lực ngủ, adenosine, caffeine và nhịp sinh học theo ánh sáng/lịch.
 - **S74** —  [NHLBI: thói quen hỗ trợ ngủ và lịch làm ca](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits). Phạm vi tài liệu: Lịch ngủ đều, cơ hội ngủ, môi trường và caffeine; hỗ trợ người làmca.
 - **S88** —  [CDC: tổng quan về giấc ngủ và thói quen ngủ lành mạnh](https://www.cdc.gov/sleep/about/index.html). Phạm vi tài liệu: Vai trò của giấc ngủ đủ và đều đặn đối với phục hồi, chú ý ban ngày và thói quen vệ sinh giấc ngủ.
 

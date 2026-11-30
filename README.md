@@ -6,7 +6,7 @@ The audit found unrelated canonical PubMed identifiers in at least 29 articles, 
 
 Production: [test-repo-y1wb.onrender.com](https://test-repo-y1wb.onrender.com/). Render tracks the existing GitHub repository `HandQ2212/test-repo`, branch `main`.
 
-WHOOP collection: [29 guides](https://test-repo-y1wb.onrender.com/?collection=whoop&lang=vi). Individual article links use `/posts/WHOOP-ART-01.html?lang=vi` through `/posts/WHOOP-ART-29.html?lang=vi`. These are independently written educational articles, not copies of WHOOP articles or statements endorsed by WHOOP.
+WHOOP collection: [51 guides](https://test-repo-y1wb.onrender.com/?collection=whoop&lang=vi). Individual article links use `/posts/WHOOP-ART-01.html?lang=vi` through `/posts/WHOOP-ART-51.html?lang=vi`. ART-01 to 29 are Vietnamese editions; ART-30 to 51 (converted from the Video cards, revised 30 November 2026) have full Vietnamese and English editions and article-specific licensed hero photos. These are independently written educational articles, not copies of WHOOP articles or statements endorsed by WHOOP.
 
 ## Edit and rebuild
 
@@ -20,7 +20,8 @@ WHOOP collection: [29 guides](https://test-repo-y1wb.onrender.com/?collection=wh
 - `generate_posts.py`: regenerate standalone HTML from the current JSON only.
 - `data/whoop_article_records.json`, `whoop_sources.json`, `whoop_image_manifest.json`: portable snapshot of the 29 Vietnamese app education records, original source register and retired-diagram decisions. Source titles retain their real identities internally; the UI uses descriptive link labels and unchanged URLs.
 - `sync_whoop_articles.py`: merge the WHOOP snapshot into the published catalog, retaining the 83 original records. The full editorial rebuild calls this before generating posts. Use `--import-research /absolute/path/to/WHOOP_Content_Research` only when importing an updated research edition from the workspace.
-- `validate_whoop_publication.py`: check all 29 records, citations, page paths, literal app placeholder, absence of visible source branding, optional licensed images, unchanged reference URLs and removal of text-card diagrams.
+- `data/video_articles_catalog.py`, `video_article_heroes.json`, `video_sources_en.json`: source text (VI + EN) for ART-30 to 51, their dedicated Pexels hero photos with credits, and English source labels. Apply with `python3 sync_whoop_articles.py --sync-videos` then `python3 generate_posts.py`.
+- `validate_whoop_publication.py`: check all 51 records (English editions for ART-30 to 51), citations, page paths, literal app placeholder, absence of visible source branding, optional licensed images, unchanged reference URLs and removal of text-card diagrams.
 - `article_figures.js`: show captions after image loading succeeds, discard broken inline figures, and remove retired summary figures embedded in article HTML.
 - `validate_editorial.py`: coverage, references, images, bibliographic identity and parity across outputs.
 
